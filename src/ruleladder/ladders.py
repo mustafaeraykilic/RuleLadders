@@ -106,11 +106,12 @@ SOURCES: dict[str, dict[str, str]] = {
         ),
     },
     "KDIGO_SGLT2": {
-        "line": ("the KDIGO 2024 chronic kidney disease guideline (practice point on the eGFR fall after starting an "
-                 "SGLT2 inhibitor) and a published expert review on managing that fall"),
-        "ref": ("KDIGO 2024 CKD guideline, practice point on SGLT2 inhibitors (it gives no numeric cut-off); "
-                "expert review that gives the 30% figure, PMC10103214"),
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10103214/table/T2",
+        "line": ("the KDIGO 2024 chronic kidney disease guideline (practice points on the GFR fall after starting a "
+                 "hemodynamically active therapy such as an SGLT2 inhibitor)"),
+        "ref": ("KDIGO 2024 CKD guideline, practice points 2.1.4 (GFR reductions of more than 30% after starting a "
+                "hemodynamically active therapy warrant evaluation) and 3.7.3 (SGLT2 inhibitors); Kidney Int "
+                "2024;105(4S):S117-S314"),
+        "url": "https://doi.org/10.1016/j.kint.2023.10.018",
         "passage": (
             "KDIGO chronic kidney disease guideline, practice point on SGLT2 inhibitors: a reversible decrease in eGFR "
             "when an SGLT2 inhibitor is started is expected and is generally not a reason to stop treatment. Expert "
@@ -122,7 +123,9 @@ SOURCES: dict[str, dict[str, str]] = {
     "QT_STATEMENTS": {
         "line": ("the AHA/ACCF/HRS recommendations on QT measurement (2009) and the AHA/ACCF statement on preventing "
                  "torsade de pointes in hospital (2010)"),
-        "ref": "AHA/ACCF/HRS ECG standardization part IV (2009); AHA/ACCF torsade de pointes statement (2010)",
+        "ref": ("AHA/ACCF/HRS ECG standardization part IV (Rautaharju 2009, Circulation 2009;119:e241-e250); "
+                "AHA/ACCF torsade de pointes statement (Drew 2010, Circulation 2010;121:1047-1060, PMC3056123)"),
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3056123/",
         "passage": (
             "AHA/ACCF/HRS recommendations for the standardization and interpretation of the ECG, part IV: for rate "
             "correction of the QT interval, linear regression functions rather than Bazett's formula are recommended, "
@@ -227,7 +230,8 @@ SOURCES: dict[str, dict[str, str]] = {
     },
     "ACC_AHA_HF_2022": {
         "line": "the 2022 AHA/ACC/HFSA guideline for the management of heart failure",
-        "ref": "2022 AHA/ACC/HFSA heart failure guideline, section 7.3.3",
+        "ref": "2022 AHA/ACC/HFSA heart failure guideline, section 7.3.3 (Circulation 2022;145:e895-e1032)",
+        "url": "https://doi.org/10.1161/CIR.0000000000001063",
         "passage": (
             "2022 AHA/ACC/HFSA heart failure guideline: in patients with HFrEF and NYHA class II to IV symptoms, a "
             "mineralocorticoid receptor antagonist is recommended if eGFR is above 30 mL/min/1.73 m2 and serum "

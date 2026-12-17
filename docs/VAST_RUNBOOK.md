@@ -54,9 +54,18 @@ Requests in flight: E4B ran with 16 (1,445 output tokens per second, GPU at 100%
 - Automatic stop and download: with `AUTO_STOP=1` the instance stops as soon as the run ends, and a stopped instance needs new clicks before its files can be fetched. For the main run either download each model's results while the next model runs, or set `AUTO_STOP=0` and destroy the instance by hand after the download.
 - Cost of the pilot: $6.75 in all (GPU 4.15 hours $4.87, disk $0.40, weights download 108 GB $1.44, upload $0.04).
 
-## Short path for the main run
+## Short path for the main run (`scripts/vast_main.sh`, version 1.5.5)
 
 1. Rent with the template (step 1), wait for "running", owner clicks Open and Launch Application once and closes the pop-ups.
-2. In the terminal: start the weights download in tmux; upload and unpack the zip; `pip install --no-deps -e .`.
-3. `bash scripts/vast_pilot.sh preflight`, then the run command in tmux with `AUTO_STOP=1`.
-4. Check progress with `bash scripts/vast_pilot.sh status`; download the packed results; destroy the instance.
+2. Upload `ruleladder_v1.5.5_main.zip` (it holds the locked case file, which is not in the Git repository); `unzip`;
+   `pip install --no-deps -e .`.
+3. `bash scripts/vast_main.sh preflight`: checks access to the four models, the GPU, the disk, and that
+   `data/vignettes_full.jsonl` matches the manifest and that all 14 passages are exact wording; then downloads the
+   weights (about 125 GB).
+4. `bash scripts/vast_main.sh smoke` (Gemma 4 E4B had never been served: about 10 minutes, on the pilot file only).
+5. `tmux new -d -s main 'AUTO_STOP=1 bash scripts/vast_main.sh run'`. Models run one after another: MedGemma 2 26B,
+   Gemma 4 26B, MedGemma 2 E4B, Gemma 4 E4B; 36,312 calls per MedGemma 2 model and 26,292 per Gemma 4 model. Each
+   model's results are packed to `/workspace/<name>.tar.gz` as soon as it finishes, so they can be downloaded while
+   the next model runs. `ONLY="main_medgemma2_26b main_gemma4_26b"` runs a subset; a rerun skips saved replies.
+6. Progress: `bash scripts/vast_main.sh status`. Expected GPU time from the pilot's speeds: 5.3, 3.3, 15.5 and 2.6
+   to 11.2 hours of generation, plus about 1.5 hours of downloads and loading.

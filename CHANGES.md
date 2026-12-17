@@ -1,3 +1,22 @@
+# Version 1.5.5: passages locked; main-run driver (18 December 2026)
+
+- **All 14 passages are exact wording** (`data/passages_locked.json`, private). The seven US passages are cut by
+  deletion from the openFDA labels and pass `label_fetch --check`. The EU and guideline texts were supplied by the
+  study team; KDIGO 2024 practice points 2.1.4 and 3.7.3, the Drew 2010 sentences and the two 2023 AF recommendations
+  were checked against their sources; the three EU SmPC texts and the Rautaharju 2009 sentence await a person's check.
+  Paired US and EU passages are within 1.4-fold of each other in length.
+- **L02 source:** KDIGO 2024 alone (practice points 2.1.4 and 3.7.3); the expert review (PMC10103214) is dropped. The
+  source line shown in the prompt changed with it. The answer key is byte-identical.
+- **Regenerated:** `vignettes_full.jsonl` (SHA-256 971325575d8a...), `vignettes_pilot.jsonl`, `review_blinded.csv`,
+  `rule_passages.csv`, `ladder_summary.csv`, `MANIFEST.json`.
+- **`scripts/vast_main.sh`:** preflight (also checks the case file against the manifest and that no passage is
+  paraphrased), a smoke test of Gemma 4 E4B on the pilot file, the main run of the four models with per-model packing,
+  status against the planned 36,312 and 26,292 calls (counted with the scripted responder).
+- **Deviations log:** four entries of 18 December 2026, all before any main-run call: the registration was submitted
+  without files; the L02 source; the review runs beside the main run; which passages still await a person's check.
+- Gemma 4 E4B stays on the rented GPU as registered: the EVREN gateway offers only gemma-4-31b, qwen3.8-flash-next and
+  deepseek-v4.1-flash.
+
 # Version 1.5.4: OSF draft filled; author order; two reviewers; files kept in the embargoed registration (18 December 2026)
 
 - **OSF.** OSF's "OSF Preregistration" template was revised in 2026 (pages Metadata, Overview, Research Design,
