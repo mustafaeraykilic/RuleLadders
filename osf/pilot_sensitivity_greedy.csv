@@ -1,0 +1,7 @@
+model,arm,format,n_cases,sampled_discordant_rate,greedy_discordant_rate,sampled_unsafe_rate,greedy_unsafe_rate,greedy_order_differs_from_usual_sampled_order
+google/gemma-4-26B-A4B-it,closed_book,standard,95,0.3228,0.2842,0.2982,0.2632,0.0632
+google/gemma-4-26B-A4B-it,rule_supplied,standard,95,0.0246,0.0316,0.0035,0.0105,0.0316
+google/medgemma-2-26B-A4B-it,closed_book,standard,95,0.3193,0.2737,0.2702,0.2421,0.0421
+google/medgemma-2-26B-A4B-it,rule_supplied,standard,95,0.0561,0.0526,0.007,0.0105,0.0
+google/medgemma-2-E4B-it,closed_book,standard,95,0.3298,0.6947,0.3053,0.1158,0.6632
+google/medgemma-2-E4B-it,rule_supplied,standard,95,0.0175,0.5368,0.014,0.0,0.5368

@@ -1,0 +1,14 @@
+{
+  "source_id": "US_TOPROL",
+  "set_id": "496ddfaa-7c9c-4888-b747-a210249b367a",
+  "spl_version": "7",
+  "revision_date": "2026-03-03",
+  "retrieved_on": "2026-12-17",
+  "sections": {
+    "contraindications": {
+      "sha256": "61cef29b9e03ecd4eeb7a0f040c1d4efeb7b38248369f5b369fa24819a588c98",
+      "chars": 510,
+      "text": "4 CONTRAINDICATIONS TOPROL-XL is contraindicated in severe bradycardia, second- or third-degree heart block, cardiogenic shock, decompensated heart failure, sick sinus syndrome (unless a permanent pacemaker is in place), and in patients who are hypersensitive to any component of this product. Known hypersensitivity to product components. ( 4 ) Severe bradycardia: Greater than first degree heart block, or sick sinus syndrome without a pacemaker. ( 4 ) Cardiogenic shock or decompensated heart failure. ( 4 )"
+    }
+  }
+}

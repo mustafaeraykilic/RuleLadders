@@ -1,0 +1,13 @@
+model,run,n,no_usable_order,two_orders,cut_off,tool_loop_unfinished,thinking_text,tool_use,out_tok_mean,out_tok_p95,out_tok_max,latency_median_s
+gemma-4-26B-A4B-it,condition_written,570,3,3,0,0,0,213,247,633,1229,6
+gemma-4-26B-A4B-it,greedy,190,0,0,0,0,0,71,213,266,882,5
+gemma-4-26B-A4B-it,order_first,570,13,13,0,0,4,212,213,254,1437,5
+gemma-4-26B-A4B-it,order_only,570,1,0,0,1,0,210,47,81,154,1
+medgemma-2-26B-A4B-it,condition_written,570,0,0,0,0,0,220,210,255,288,6
+medgemma-2-26B-A4B-it,greedy,190,0,0,0,0,0,77,195,242,326,5
+medgemma-2-26B-A4B-it,order_first,570,7,7,0,0,0,218,197,249,875,5
+medgemma-2-26B-A4B-it,order_only,570,0,0,0,0,0,204,45,80,87,1
+medgemma-2-E4B-it,condition_written,570,4,0,3,0,477,128,2255,5370,13533,22
+medgemma-2-E4B-it,greedy,190,106,0,106,0,177,28,5200,8192,8192,90
+medgemma-2-E4B-it,order_first,570,0,0,0,0,456,144,1936,4693,7959,19
+medgemma-2-E4B-it,order_only,570,1,0,1,0,564,148,1104,2703,8192,10

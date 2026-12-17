@@ -1,0 +1,4 @@
+model,arm,n,thinking_text_returned,median_chars_when_concordant,median_chars_when_discordant,mean_completion_tokens,cut_off_at_token_limit
+google/gemma-4-26B-A4B-it,rule_plus_thinking,831,0.9976,5131.0,0.0,2090.4,0.0
+google/medgemma-2-26B-A4B-it,rule_plus_thinking,831,0.9976,4457.0,4092.0,1868.1,0.0
+google/medgemma-2-E4B-it,rule_plus_thinking,831,1.0,6608.0,9825.0,2757.1,0.0
