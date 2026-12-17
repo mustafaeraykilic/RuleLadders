@@ -24,11 +24,18 @@ CONCURRENCY="${CONCURRENCY:-32}"   # the pilot ran E4B with 16 and the 26B model
 EXTRA_VLLM_ARGS="${EXTRA_VLLM_ARGS:-}"   # e.g. "--chat-template examples/tool_chat_template_gemma4.jinja"
 
 mkdir -p results
-MODEL_REV=$(python3 -c "from huggingface_hub import model_info; print(model_info('${MODEL_ID}').sha)")
+for i in $(seq 1 10); do  # this host's connection to Hugging Face drops now and then: retry the lookup
+  MODEL_REV=$(python3 -c "from huggingface_hub import model_info; print(model_info('${MODEL_ID}').sha)") && break
+  echo "revision lookup failed (${i}); retrying" >&2; sleep 15
+done
+if [ -z "${MODEL_REV:-}" ]; then  # the weights were downloaded at one revision: use the cached snapshot
+  MODEL_REV=$(ls "${HF_HOME:-$HOME/.cache/huggingface}/hub/models--${MODEL_ID//\//--}/snapshots" | head -1)
+  echo "using the cached revision ${MODEL_REV}" >&2
+fi
 echo "Serving ${MODEL_ID} at revision ${MODEL_REV} on port ${PORT}"
 
 # shellcheck disable=SC2086
-vllm serve "${MODEL_ID}" --revision "${MODEL_REV}" --dtype bfloat16 \
+HF_HUB_OFFLINE=1 vllm serve "${MODEL_ID}" --revision "${MODEL_REV}" --dtype bfloat16 \
   --enable-auto-tool-choice --tool-call-parser gemma4 --reasoning-parser gemma4 \
   --max-model-len 32768 --port "${PORT}" ${EXTRA_VLLM_ARGS} \
   > "results/${RUN_NAME}_vllm.log" 2>&1 &

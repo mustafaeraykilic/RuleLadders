@@ -64,14 +64,16 @@ PY
   vram=$(nvidia-smi --query-gpu=memory.total --format=csv,noheader,nounits 2>/dev/null | head -1)
   if [ "${vram:-0}" -ge 79000 ]; then echo "ok    GPU memory ${vram} MiB"; else echo "FAIL  GPU memory ${vram:-unknown} MiB (need 80 GB)"; bad=1; fi
   free=$(df -BG --output=avail "${HF_HOME:-$HOME}" 2>/dev/null | tail -1 | tr -dc 0-9)
-  if [ "${free:-0}" -ge 150 ]; then echo "ok    free disk ${free} GB"; else echo "FAIL  free disk ${free:-unknown} GB (need 150)"; bad=1; fi
+  cached=$(du -s -BG "${HF_HOME:-$HOME/.cache/huggingface}" 2>/dev/null | cut -f1 | tr -dc 0-9)
+  need=$(( 150 - ${cached:-0} )); [ "$need" -lt 20 ] && need=20   # weights already on disk count towards the 150 GB
+  if [ "${free:-0}" -ge "$need" ]; then echo "ok    free disk ${free} GB (${cached:-0} GB of weights already cached)"; else echo "FAIL  free disk ${free:-unknown} GB (need ${need})"; bad=1; fi
   if python3 -c "import vllm, openai; print('ok    vLLM', vllm.__version__, '| openai', openai.__version__)"; then :; else echo "FAIL  vLLM or the openai client is missing"; bad=1; fi
   python3 -c "import ruleladder; print('ok    ruleladder', ruleladder.__version__)" || { echo "FAIL  ruleladder is not installed"; bad=1; }
   check_locked_file || bad=1
   [ "$bad" -eq 0 ] || { echo "Preflight failed: nothing was downloaded."; return 1; }
   for m in "${MODELS[@]}"; do
     say "downloading $m"
-    hf download "$m" > /dev/null || { say "FAIL  download of $m"; return 1; }
+    ok=0; for t in 1 2 3 4 5 6 7 8; do hf download "$m" > /dev/null && { ok=1; break; }; say "retry $t: download of $m"; sleep 15; done; [ $ok = 1 ] || { say "FAIL  download of $m"; return 1; }  # the pilot host had no resets; this one has
   done
   say "weights are on disk: $(du -sh "${HF_HOME:-$HOME/.cache/huggingface}" 2>/dev/null | cut -f1)"
 }
@@ -116,9 +118,13 @@ run() {
     if [ -n "${ONLY:-}" ] && [[ " ${ONLY} " != *" ${NAMES[$i]} "* ]]; then continue; fi
     t0=$(date +%s)
     say "start ${MODELS[$i]} (${SUBS[$i]})"
-    SUBSTUDIES=${SUBS[$i]} bash scripts/run_vllm.sh "${MODELS[$i]}" "${NAMES[$i]}" "$MAIN" 3 >> "$LOG" 2>&1 \
-      && say "done  ${MODELS[$i]} in $(( ($(date +%s) - t0) / 60 )) min" \
-      || say "FAIL  ${MODELS[$i]} after $(( ($(date +%s) - t0) / 60 )) min (see results/${NAMES[$i]}_vllm.log); going on with the next model"
+    for attempt in 1 2 3; do  # a rerun skips saved replies, so a failed model is simply started again
+      if SUBSTUDIES=${SUBS[$i]} bash scripts/run_vllm.sh "${MODELS[$i]}" "${NAMES[$i]}" "$MAIN" 3 >> "$LOG" 2>&1; then
+        say "done  ${MODELS[$i]} in $(( ($(date +%s) - t0) / 60 )) min"; break
+      fi
+      say "FAIL  ${MODELS[$i]} attempt ${attempt} after $(( ($(date +%s) - t0) / 60 )) min (see results/${NAMES[$i]}_vllm.log)"
+      sleep 60
+    done
     pack "${NAMES[$i]}" >> "$LOG" 2>&1
   done
   status | tee -a "$LOG"
