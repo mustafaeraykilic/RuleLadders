@@ -1,0 +1,4 @@
+model,n,parsed_v150,parsed_v151,two_orders,cut_off,tool_loop,unreadable_v151,share_v150,share_v151
+gemma-4-26B-A4B-it,5224,5088,5177,18,0,27,2,0.974,0.991
+medgemma-2-26B-A4B-it,5224,5204,5207,7,0,0,10,0.9962,0.9967
+medgemma-2-E4B-it,5224,5098,5112,0,111,0,1,0.9759,0.9786

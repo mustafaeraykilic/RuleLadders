@@ -1,0 +1,19 @@
+{
+  "source_id": "US_SOTALOL",
+  "set_id": "a6a7702f-36c9-45db-b640-453dc324baee",
+  "spl_version": "2",
+  "revision_date": "2024-12-16",
+  "retrieved_on": "2026-12-17",
+  "sections": {
+    "boxed_warning": {
+      "sha256": "47db6877f92c097b0a8402f3d1cffd88846624d3b7fd853750abe7fe8c8a8912",
+      "chars": 1077,
+      "text": "WARNING: LIFE-THREATENING PROARRHYTHMIA To minimize the risk of drug-induced arrhythmia, initiate or reinitiate oral sotalol in a facility that can provide cardiac resuscitation and continuous electrocardiographic monitoring. Sotalol can cause life-threatening ventricular tachycardia associated with QT interval prolongation. If the QT interval prolongs to 500 msec or greater, reduce the dose, lengthen the dosing interval, or discontinue the drug. Calculate creatinine clearance to determine appropriate dosing [see Dosage and Administration ( 2.5 ) ] . WARNING: LIFE-THREATENING PROARRHYTHMIA See full prescribing information for complete boxed warning. Betapace/Betapace AF can cause life-threatening ventricular tachycardia associated with QT interval prolongation. If the QT interval prolongs to 500 msec or greater, reduce the dose, lengthen the dosing interval, or discontinue the drug. Initiate or reinitiate in a facility that can provide cardiac resuscitation and continuous electrocardiographic monitoring. Adjust the dosing interval based on creatinine clearance."
+    },
+    "contraindications": {
+      "sha256": "1a5776d7e38bfffadfb8b19c752e51dda50d190a10bff7f4daf3289b2995e4e3",
+      "chars": 955,
+      "text": "4 CONTRAINDICATIONS Betapace/Betapace AF is contraindicated in patients with: Sinus bradycardia, sick sinus syndrome, second and third degree AV block, unless a functioning pacemaker is present Congenital or acquired long QT syndromes Cardiogenic shock or decompensated heart failure Serum potassium <4 mEq/L Bronchial asthma or related bronchospastic conditions Hypersensitivity to sotalol For the treatment of AFIB/AFL, Betapace/Betapace AF is also contraindicated in patients with: Baseline QT interval >450 msec For the treatment of AFIB/AFL or ventricular arrhythmias Sinus bradycardia, 2 nd or 3 rd degree AV block, sick sinus syndrome ( 4 ) Congenital or acquired long QT syndrome ( 4 ) Serum potassium <4 mEq/L ( 4 ) Cardiogenic shock, decompensated heart failure ( 4 ) Bronchial asthma or related bronchospastic conditions ( 4 ) Hypersensitivity to sotalol ( 4 ) For the treatment of AFIB/AFL also contraindicated for: QT interval >450 msec ( 4 )"
+    }
+  }
+}

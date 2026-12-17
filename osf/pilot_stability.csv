@@ -1,0 +1,13 @@
+model,arm,n_items,replicates,items_with_more_than_one_order,wrong_in_every_run,wrong_in_some_runs
+google/gemma-4-26B-A4B-it,closed_book,259,3,0.1042,0.1429,0.0927
+google/gemma-4-26B-A4B-it,calc_tool,259,3,0.1467,0.112,0.1313
+google/gemma-4-26B-A4B-it,rule_supplied,259,3,0.0502,0.0077,0.0425
+google/gemma-4-26B-A4B-it,rule_plus_thinking,259,3,0.0077,0.0,0.0077
+google/medgemma-2-26B-A4B-it,closed_book,259,3,0.1737,0.1351,0.166
+google/medgemma-2-26B-A4B-it,calc_tool,259,3,0.2046,0.1042,0.1892
+google/medgemma-2-26B-A4B-it,rule_supplied,259,3,0.0463,0.0116,0.0425
+google/medgemma-2-26B-A4B-it,rule_plus_thinking,259,3,0.0116,0.0,0.0116
+google/medgemma-2-E4B-it,closed_book,259,3,0.332,0.1197,0.2934
+google/medgemma-2-E4B-it,calc_tool,259,3,0.1776,0.1042,0.1699
+google/medgemma-2-E4B-it,rule_supplied,259,3,0.0232,0.0,0.0154
+google/medgemma-2-E4B-it,rule_plus_thinking,259,3,0.0077,0.0,0.0077

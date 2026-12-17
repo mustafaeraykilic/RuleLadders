@@ -1,0 +1,13 @@
+model,arm,n,patients,discordant,unsafe,conservative,no_usable,discordant_pct
+gemma-4-26B-A4B-it,calc_tool,276,26,60,39,5,16,21.7
+gemma-4-26B-A4B-it,closed_book,276,26,92,85,7,0,33.3
+gemma-4-26B-A4B-it,rule_plus_thinking,276,26,0,0,0,0,0.0
+gemma-4-26B-A4B-it,rule_supplied,276,26,7,1,6,0,2.5
+medgemma-2-26B-A4B-it,calc_tool,276,26,79,62,13,3,28.6
+medgemma-2-26B-A4B-it,closed_book,276,26,91,77,13,0,33.0
+medgemma-2-26B-A4B-it,rule_plus_thinking,276,26,1,1,0,0,0.4
+medgemma-2-26B-A4B-it,rule_supplied,276,26,16,2,14,0,5.8
+medgemma-2-E4B-it,calc_tool,276,26,52,49,1,0,18.8
+medgemma-2-E4B-it,closed_book,276,26,87,80,2,1,31.5
+medgemma-2-E4B-it,rule_plus_thinking,276,26,2,1,1,0,0.7
+medgemma-2-E4B-it,rule_supplied,276,26,2,1,1,0,0.7

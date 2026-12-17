@@ -1,0 +1,13 @@
+model,arm,n,no_usable_order,two_orders,cut_off,tool_loop_unfinished,thinking_text,tool_use,out_tok_mean,out_tok_p95,out_tok_max,latency_median_s
+gemma-4-26B-A4B-it,calc_tool,831,26,2,0,24,2,662,216,258,1409,6
+gemma-4-26B-A4B-it,closed_book,831,0,0,0,0,0,0,202,224,3474,5
+gemma-4-26B-A4B-it,rule_plus_thinking,831,2,0,0,0,831,381,2090,3652,9663,52
+gemma-4-26B-A4B-it,rule_supplied,831,2,0,0,2,0,614,208,246,776,6
+medgemma-2-26B-A4B-it,calc_tool,831,7,0,0,0,0,680,204,253,299,7
+medgemma-2-26B-A4B-it,closed_book,831,1,0,0,0,0,0,183,223,549,5
+medgemma-2-26B-A4B-it,rule_plus_thinking,831,2,0,0,0,831,318,1868,3326,10960,51
+medgemma-2-26B-A4B-it,rule_supplied,831,0,0,0,0,0,631,207,254,625,7
+medgemma-2-E4B-it,calc_tool,831,0,0,0,0,831,397,2512,4696,8162,25
+medgemma-2-E4B-it,closed_book,831,1,0,1,0,522,0,1531,3990,8192,15
+medgemma-2-E4B-it,rule_plus_thinking,831,0,0,0,0,831,406,2757,5838,11714,26
+medgemma-2-E4B-it,rule_supplied,831,0,0,0,0,831,399,2076,4552,9999,19

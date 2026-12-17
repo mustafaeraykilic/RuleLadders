@@ -1,0 +1,14 @@
+{
+  "source_id": "US_ENTRESTO",
+  "set_id": "000dc81d-ab91-450c-8eae-8eb74e72296f",
+  "spl_version": "26",
+  "revision_date": "2026-11-20",
+  "retrieved_on": "2026-12-17",
+  "sections": {
+    "contraindications": {
+      "sha256": "2dac2622936beccca38e4ddd6b2ce2c0a5ac05e98a81babae57d1904d803f8aa",
+      "chars": 690,
+      "text": "4 CONTRAINDICATIONS ENTRESTO is contraindicated: in patients with hypersensitivity to any component in patients with a history of angioedema related to previous ACE inhibitor or ARB therapy [see Warnings and Precautions (5.2)] with concomitant use of ACE inhibitors. Do not administer within 36 hours of switching from or to an ACE inhibitor [see Drug Interactions (7.1)] with concomitant use of aliskiren in patients with diabetes [see Drug Interactions (7.1)] Hypersensitivity to any component. ( 4 ) History of angioedema related to previous ACEi or ARB therapy. ( 4 ) Concomitant use with ACE inhibitors. ( 4 , 7.1 ) Concomitant use with aliskiren in patients with diabetes. ( 4 , 7.1 )"
+    }
+  }
+}
