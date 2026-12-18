@@ -379,3 +379,9 @@ Version 1.2 was the plan made between them and was never released.
 
 - Cost and GPU-time figures: not measured. Estimate them from the pilot.
 - "Verbatim label text": the passages were paraphrases.
+
+## After the main run (19 December 2026)
+
+- `run_eval.py`: after a fatal answer (credit, key, quota) the runner now stops with its usual message instead of a `CancelledError` traceback; the jobs it cancelled were never sent and a rerun picks them up. Replies and their fields are unchanged.
+- `run_vllm.sh`: FORMAT and a pinned MODEL_REV can be passed (used for the exploratory runs).
+- `scripts/verify_vast.py`: checks result files against the registered design (bookkeeping fields only).
