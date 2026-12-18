@@ -43,3 +43,19 @@ the driver log. The copies downloaded to the study computer are byte-identical t
 - The instance stopped itself after the last model (18 Dec 18:43 UTC).
 - An exploratory run on Gemma 4 26B (missing-help cells and defer option) followed on 18 December; see
   `osf/DEVIATIONS_LOG.md`. Its files are named `supp_gemma4_26b_*` and are not part of the table above.
+
+## Exploratory run: Gemma 4 26B, missing-help cells and defer option
+
+Same instance, server, revision (4d7ae4984b7db7de8f8457170b3f1a419ee76d52, pinned), settings, seeds and locked case
+file as Gemma 4 26B's main run. Checked with the same script on the archive as downloaded.
+
+| File | Replies | Server failures | Tool loops | Cut off at the token limit | Run (UTC, 18 Dec) |
+| :-- | --: | --: | --: | --: | :-- |
+| supp_gemma4_26b_defer.jsonl | 4,620 of 4,620 | 0 | 0 | 6 | 19:08 - 19:24 |
+| supp_gemma4_26b_cells.jsonl | 5,400 of 5,400 | 0 | 0 | 2 | 19:26 - 21:51 |
+
+Archive `supp_gemma4_26b.tar.gz`, 5,573,982 bytes, SHA-256
+e84c99c896a72b6565f92f7e0aaa6057532402ef65773860a602f92be15558d8 (the defer part was also saved earlier as
+`supp_gemma4_26b_defer.tar.gz`, 380,118 bytes, SHA-256 beginning c4bd9f5f75045272). The driver's log of this run
+(`results/supp.out`) is not in the archive; it records 4,620 and 5,400 replies written, then the stop of the
+instance at 21:51 UTC.
