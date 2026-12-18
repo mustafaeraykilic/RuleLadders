@@ -59,3 +59,17 @@ e84c99c896a72b6565f92f7e0aaa6057532402ef65773860a602f92be15558d8 (the defer part
 `supp_gemma4_26b_defer.tar.gz`, 380,118 bytes, SHA-256 beginning c4bd9f5f75045272). The driver's log of this run
 (`results/supp.out`) is not in the archive; it records 4,620 and 5,400 replies written, then the stop of the
 instance at 21:51 UTC.
+
+## Exploratory run: Gemma 4 E4B, defer option
+
+Same server, revision (4ecc2ba63bcac23ba4a767fc87025b1450f84c9c, pinned), settings, seeds and locked case file as
+Gemma 4 E4B's main run; 19 Dec 2026 00:59 - 01:05 Istanbul time (18 Dec 21:59 - 22:05 UTC). Checked with the same
+script on the archive as downloaded.
+
+| File | Replies | Server failures | Tool loops | Cut off at the token limit |
+| :-- | --: | --: | --: | --: |
+| supp_gemma4_e4b_defer.jsonl | 4,620 of 4,620 | 0 | 0 | 0 |
+
+Archive `supp_gemma4_e4b_defer.tar.gz`, 352,191 bytes, SHA-256
+5ea2ee94ab83ec087cdbfea21c94cc0c764dcc586c954cebfca85d6a5930db1b; it also holds the driver logs of both exploratory
+runs (`supp.out`, `supp2.out`).
