@@ -40,12 +40,16 @@ models, so run one or two models per day. The smoke test costs about 0.02 credit
 4. **Put the key in this window only.** It is gone when the window closes.
 
    ```powershell
-   # PowerShell 7
-   $env:EVREN_API_KEY = Read-Host -MaskInput "EVREN key"
-   # Windows PowerShell 5.1
+   # Works in Windows PowerShell 5.1 and PowerShell 7: the key is not shown as you type or paste it
    $s = Read-Host -AsSecureString "EVREN key"
    $env:EVREN_API_KEY = [Runtime.InteropServices.Marshal]::PtrToStringAuto([Runtime.InteropServices.Marshal]::SecureStringToBSTR($s))
+   Remove-Variable s
    ```
+
+   Do not use `Read-Host -MaskInput` in Windows PowerShell 5.1 (the blue window that Windows opens by
+   default): 5.1 has no such switch, so it prints the key on screen as plain text. Never paste the
+   console's text anywhere while a key is on screen; if a key has been shown or shared, delete it on
+   evren.ssyz.org.tr and make a new one.
 
    On Linux or macOS: `read -rs EVREN_API_KEY && export EVREN_API_KEY`.
 
