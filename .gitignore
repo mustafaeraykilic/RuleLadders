@@ -24,6 +24,7 @@ pilot_results*
 osf_bundle_*/
 *.zip
 *.tar.gz
+*.tar
 
 # Python and editor clutter
 __pycache__/
