@@ -1114,3 +1114,15 @@ def test_gateway_smoke_against_a_local_fake_gateway(tmp_path, monkeypatch):
     assert len(seen["bodies"]) == 5  # one 429, waited out, then four replies
     assert (tmp_path / "ref" / "model_cards" / "gemma-4-31b.json").exists()
     assert "test-key" not in (tmp_path / "ref" / "smoke_gemma-4-31b.jsonl.meta.json").read_text()
+
+
+def test_gateway_keeps_exploratory_runs_apart():
+    from pathlib import Path
+    from ruleladder import gateway
+    d = Path("results/reference")
+    assert gateway.out_path(d, "gemma-4-31b", False) == d / "full_gemma-4-31b.jsonl"
+    assert gateway.out_path(d, "gemma-4-31b", True) == d / "smoke_gemma-4-31b.jsonl"
+    assert gateway.out_path(d, "glm-5.3", False) == d / "supp_full_glm-5.3.jsonl"
+    assert gateway.out_path(d, "deepseek-v4.1-flash", False, "order_first") == d / "supp_deepseek-v4.1-flash_order_first.jsonl"
+    args = gateway.build_parser().parse_args(["run", "--models", "gemma-4-31b", "--format", "condition_written"])
+    assert args.format == "condition_written"
