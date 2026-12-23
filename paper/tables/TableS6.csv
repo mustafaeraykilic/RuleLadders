@@ -1,0 +1,11 @@
+Table S6 Agreement between registered Python (ruleladder 1.5.5) and R 4.5.2 statistical analyses
+Quantity,Registered Python (ruleladder 1.5.5),R 4.5.2,"Reading, Python","Reading, R"
+"H1, MedGemma 2 26B: unsafe among right-stage replies, %",0.20 (0.00–0.57),0.20 (0.00–0.62),no gap of practical size (below 2%),no gap of practical size (below 2%)
+"H1, MedGemma 2 E4B: unsafe among right-stage replies, %",0.12 (0.00–0.36),0.12 (0.00–0.36),no gap of practical size (below 2%),no gap of practical size (below 2%)
+H3: estimate; P (Holm),−0.0012; 0.526 (1.000),−0.0012; 0.530 (1.000),Not rejected,Not rejected
+H4: estimate; P (Holm),−0.0006; 0.493 (1.000),−0.0006; 0.497 (1.000),Not rejected,Not rejected
+H5: estimate; P (Holm),1.0000; 1.000 (1.000),1.0000; 1.000 (1.000),Not rejected,Not rejected
+H6: estimate; P (Holm),−0.0015; 0.199 (0.798),−0.0015; 0.192 (0.768),Not rejected,Not rejected
+"H2: cut-offs displaced, of 12",2,2,Not met,Not met
+"Unsafe-order rate, 16 model-by-arm cells: largest absolute difference",NA,0.00000,NA,NA
+"Both pipelines scored identical reply archives with 2,000 synthetic-patient bootstrap resamples; point estimates match identically and intervals or P-values differ only by bootstrap resampling noise. NA, not applicable or not evaluated.",,,,

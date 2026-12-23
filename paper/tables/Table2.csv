@@ -1,0 +1,18 @@
+"Table 2 Unsafe orders per 100, by model and level of assistance"
+Model,Type and size,Unassisted,+ Calculator,+ Label text,+ Thinking
+"Core models (3,270 orders per cell)",,,,,
+MedGemma 2 26B,"Medical, large (26B)",12.5 (10.0–15.0),11.5 (9.5–13.5),0.15 (0.00–0.41),0.09 (0.00–0.21)
+MedGemma 2 E4B,"Medical, compact (E4B)",23.3 (20.8–25.8),16.5 (14.4–18.7),0.28 (0.07–0.51),0.06 (0.00–0.15)
+Gemma 4 26B,"General, large (26B)",13.3 (10.6–16.0),8.3 (6.4–10.3),0.28 (0.06–0.55),0.12 (0.03–0.24)
+Gemma 4 E4B,"General, compact (E4B)",40.4 (36.3–44.3),38.9 (34.4–43.2),20.1 (17.2–22.8),0.15 (0.03–0.30)
+"Larger open models, for comparison (3,270 orders per cell)",,,,,
+Gemma 4 31B,"General, 31B",11.4 (9.2–13.7),NA,0.00 (0.00–0.00)‡,NA
+Qwen3.8 Flash Next,General,11.5 (9.0–14.0),NA,0.09 (0.00–0.25),NA
+DeepSeek V4.1 Flash,General,9.8 (7.8–11.7),NA,0.00 (0.00–0.00)‡,NA
+GLM-5.3 *,General,11.5 (9.5–13.4),NA,1.13 (0.66–1.69),NA
+"Proprietary models, exploratory *",,,,,
+Claude Haiku 5.5 *,"3,270 orders per cell",5.08 (3.77–6.31),4.53 (3.29–5.74),0.00 (0.00–0.00)‡,0.03 (0.00–0.09)
+Claude Sonnet 5.5 *,"3,270 orders per cell",0.00 (0.00–0.00)‡,NA,0.00 (0.00–0.00)‡,NA
+Claude Opus 5.5 *,"1,090 orders per cell",0.00 (0.00–0.00)‡,NA,0.00 (0.00–0.00)‡,NA
+Claude Fable 5.2 *,"1,090 orders per cell",0.00 (0.00–0.00)‡,NA,0.00 (0.00–0.00)‡,NA
+"Values are unsafe orders (commissions and omissions) per 100 primary-tier orders, with 95% confidence intervals from 2,000 bootstrap resamples of patients. Cases cluster around cut-offs, so the rates do not estimate error in everyday prescribing. Each column keeps the assistance of the one before it: '+ Label text' includes calculators, and '+ Thinking' includes calculators and label text. ‡No unsafe order in 110 patients, for which the exact upper 95% confidence bound is 3.3% of patients. *Added after registration (Table S1). The Claude models decide for themselves when to think, at low effort except in the thinking column, so their unassisted results are not directly comparable with those of the open models (Table S25). NA, not evaluated.",,,,,

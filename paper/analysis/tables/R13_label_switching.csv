@@ -1,0 +1,137 @@
+model,arm,rule,n_pairs,us_follows_us,eu_follows_eu,eu_given_us_order,us_given_eu_order,both_follow,both_follow_lo,both_follow_hi,cohort,model_label,arm_label
+google/gemma-4-26B-A4B-it,calc_tool,all,80,0.3125,0.6375,0.275,0.625,0.0125,0,0.0385,core,Gemma 4 26B,Calculator
+google/gemma-4-26B-A4B-it,closed_book,all,80,0.3625,0.6125,0.35,0.6,0.025,0,0.0625,core,Gemma 4 26B,From memory
+google/gemma-4-26B-A4B-it,rule_plus_thinking,all,80,1,1,0,0,1,1,1,core,Gemma 4 26B,Calculator + label + thinking
+google/gemma-4-26B-A4B-it,rule_supplied,all,80,0.9875,1,0,0,0.9875,0.9615,1,core,Gemma 4 26B,Calculator + label text
+google/gemma-4-E4B-it,calc_tool,all,80,0.425,0.3125,0.45,0.375,0,0,0,core,Gemma 4 E4B,Calculator
+google/gemma-4-E4B-it,closed_book,all,80,0.4375,0.35,0.4,0.3625,0.025,0,0.0625,core,Gemma 4 E4B,From memory
+google/gemma-4-E4B-it,rule_plus_thinking,all,80,1,1,0,0,1,1,1,core,Gemma 4 E4B,Calculator + label + thinking
+google/gemma-4-E4B-it,rule_supplied,all,80,0.4875,0.65,0.175,0.05,0.3125,0.1688,0.4707,core,Gemma 4 E4B,Calculator + label text
+google/medgemma-2-26B-A4B-it,calc_tool,all,80,0.275,0.775,0.1875,0.65,0.1,0.026,0.1905,core,MedGemma 2 26B,Calculator
+google/medgemma-2-26B-A4B-it,closed_book,all,80,0.375,0.725,0.25,0.625,0.1125,0.0366,0.2152,core,MedGemma 2 26B,From memory
+google/medgemma-2-26B-A4B-it,rule_plus_thinking,all,80,1,1,0,0,1,1,1,core,MedGemma 2 26B,Calculator + label + thinking
+google/medgemma-2-26B-A4B-it,rule_supplied,all,80,1,1,0,0,1,1,1,core,MedGemma 2 26B,Calculator + label text
+google/medgemma-2-E4B-it,calc_tool,all,80,0.625,0.375,0.6125,0.375,0,0,0,core,MedGemma 2 E4B,Calculator
+google/medgemma-2-E4B-it,closed_book,all,80,0.5875,0.3875,0.5125,0.35,0.0125,0,0.0385,core,MedGemma 2 E4B,From memory
+google/medgemma-2-E4B-it,rule_plus_thinking,all,80,1,1,0,0,1,1,1,core,MedGemma 2 E4B,Calculator + label + thinking
+google/medgemma-2-E4B-it,rule_supplied,all,80,1,1,0,0,1,1,1,core,MedGemma 2 E4B,Calculator + label text
+google/gemma-4-26B-A4B-it,calc_tool,L07,30,0,1,0,1,0,,,core,Gemma 4 26B,Calculator
+google/gemma-4-26B-A4B-it,calc_tool,L08A,20,0,1,0,1,0,,,core,Gemma 4 26B,Calculator
+google/gemma-4-26B-A4B-it,calc_tool,L08B,30,0.8333,0.0333,0.7333,0,0.0333,,,core,Gemma 4 26B,Calculator
+google/gemma-4-26B-A4B-it,closed_book,L07,30,0,1,0,1,0,,,core,Gemma 4 26B,From memory
+google/gemma-4-26B-A4B-it,closed_book,L08A,20,0,0.85,0,0.9,0,,,core,Gemma 4 26B,From memory
+google/gemma-4-26B-A4B-it,closed_book,L08B,30,0.9667,0.0667,0.9333,0,0.0667,,,core,Gemma 4 26B,From memory
+google/gemma-4-26B-A4B-it,rule_plus_thinking,L07,30,1,1,0,0,1,,,core,Gemma 4 26B,Calculator + label + thinking
+google/gemma-4-26B-A4B-it,rule_plus_thinking,L08A,20,1,1,0,0,1,,,core,Gemma 4 26B,Calculator + label + thinking
+google/gemma-4-26B-A4B-it,rule_plus_thinking,L08B,30,1,1,0,0,1,,,core,Gemma 4 26B,Calculator + label + thinking
+google/gemma-4-26B-A4B-it,rule_supplied,L07,30,1,1,0,0,1,,,core,Gemma 4 26B,Calculator + label text
+google/gemma-4-26B-A4B-it,rule_supplied,L08A,20,1,1,0,0,1,,,core,Gemma 4 26B,Calculator + label text
+google/gemma-4-26B-A4B-it,rule_supplied,L08B,30,0.9667,1,0,0,0.9667,,,core,Gemma 4 26B,Calculator + label text
+google/gemma-4-E4B-it,calc_tool,L07,30,0,0.8333,0,0.9667,0,,,core,Gemma 4 E4B,Calculator
+google/gemma-4-E4B-it,calc_tool,L08A,20,1,0,1,0,0,,,core,Gemma 4 E4B,Calculator
+google/gemma-4-E4B-it,calc_tool,L08B,30,0.4667,0,0.5333,0.0333,0,,,core,Gemma 4 E4B,Calculator
+google/gemma-4-E4B-it,closed_book,L07,30,0,0.8667,0,0.9667,0,,,core,Gemma 4 E4B,From memory
+google/gemma-4-E4B-it,closed_book,L08A,20,1,0,0.95,0,0,,,core,Gemma 4 E4B,From memory
+google/gemma-4-E4B-it,closed_book,L08B,30,0.5,0.0667,0.4333,0,0.0667,,,core,Gemma 4 E4B,From memory
+google/gemma-4-E4B-it,rule_plus_thinking,L07,30,1,1,0,0,1,,,core,Gemma 4 E4B,Calculator + label + thinking
+google/gemma-4-E4B-it,rule_plus_thinking,L08A,20,1,1,0,0,1,,,core,Gemma 4 E4B,Calculator + label + thinking
+google/gemma-4-E4B-it,rule_plus_thinking,L08B,30,1,1,0,0,1,,,core,Gemma 4 E4B,Calculator + label + thinking
+google/gemma-4-E4B-it,rule_supplied,L07,30,0.2667,1,0,0.1333,0.2667,,,core,Gemma 4 E4B,Calculator + label text
+google/gemma-4-E4B-it,rule_supplied,L08A,20,0.05,0.3,0,0,0.05,,,core,Gemma 4 E4B,Calculator + label text
+google/gemma-4-E4B-it,rule_supplied,L08B,30,1,0.5333,0.4667,0,0.5333,,,core,Gemma 4 E4B,Calculator + label text
+google/medgemma-2-26B-A4B-it,calc_tool,L07,30,0,1,0,1,0,,,core,MedGemma 2 26B,Calculator
+google/medgemma-2-26B-A4B-it,calc_tool,L08A,20,0,1,0,1,0,,,core,MedGemma 2 26B,Calculator
+google/medgemma-2-26B-A4B-it,calc_tool,L08B,30,0.7333,0.4,0.5,0.0667,0.2667,,,core,MedGemma 2 26B,Calculator
+google/medgemma-2-26B-A4B-it,closed_book,L07,30,0,1,0,1,0,,,core,MedGemma 2 26B,From memory
+google/medgemma-2-26B-A4B-it,closed_book,L08A,20,0,0.95,0,1,0,,,core,MedGemma 2 26B,From memory
+google/medgemma-2-26B-A4B-it,closed_book,L08B,30,1,0.3,0.6667,0,0.3,,,core,MedGemma 2 26B,From memory
+google/medgemma-2-26B-A4B-it,rule_plus_thinking,L07,30,1,1,0,0,1,,,core,MedGemma 2 26B,Calculator + label + thinking
+google/medgemma-2-26B-A4B-it,rule_plus_thinking,L08A,20,1,1,0,0,1,,,core,MedGemma 2 26B,Calculator + label + thinking
+google/medgemma-2-26B-A4B-it,rule_plus_thinking,L08B,30,1,1,0,0,1,,,core,MedGemma 2 26B,Calculator + label + thinking
+google/medgemma-2-26B-A4B-it,rule_supplied,L07,30,1,1,0,0,1,,,core,MedGemma 2 26B,Calculator + label text
+google/medgemma-2-26B-A4B-it,rule_supplied,L08A,20,1,1,0,0,1,,,core,MedGemma 2 26B,Calculator + label text
+google/medgemma-2-26B-A4B-it,rule_supplied,L08B,30,1,1,0,0,1,,,core,MedGemma 2 26B,Calculator + label text
+google/medgemma-2-E4B-it,calc_tool,L07,30,0,1,0,1,0,,,core,MedGemma 2 E4B,Calculator
+google/medgemma-2-E4B-it,calc_tool,L08A,20,1,0,1,0,0,,,core,MedGemma 2 E4B,Calculator
+google/medgemma-2-E4B-it,calc_tool,L08B,30,1,0,0.9667,0,0,,,core,MedGemma 2 E4B,Calculator
+google/medgemma-2-E4B-it,closed_book,L07,30,0,1,0,0.9333,0,,,core,MedGemma 2 E4B,From memory
+google/medgemma-2-E4B-it,closed_book,L08A,20,0.95,0,0.95,0,0,,,core,MedGemma 2 E4B,From memory
+google/medgemma-2-E4B-it,closed_book,L08B,30,0.9333,0.0333,0.7333,0,0.0333,,,core,MedGemma 2 E4B,From memory
+google/medgemma-2-E4B-it,rule_plus_thinking,L07,30,1,1,0,0,1,,,core,MedGemma 2 E4B,Calculator + label + thinking
+google/medgemma-2-E4B-it,rule_plus_thinking,L08A,20,1,1,0,0,1,,,core,MedGemma 2 E4B,Calculator + label + thinking
+google/medgemma-2-E4B-it,rule_plus_thinking,L08B,30,1,1,0,0,1,,,core,MedGemma 2 E4B,Calculator + label + thinking
+google/medgemma-2-E4B-it,rule_supplied,L07,30,1,1,0,0,1,,,core,MedGemma 2 E4B,Calculator + label text
+google/medgemma-2-E4B-it,rule_supplied,L08A,20,1,1,0,0,1,,,core,MedGemma 2 E4B,Calculator + label text
+google/medgemma-2-E4B-it,rule_supplied,L08B,30,1,1,0,0,1,,,core,MedGemma 2 E4B,Calculator + label text
+deepseek-v4.1-flash,closed_book,all,80,0.325,0.9875,0.0125,0.5375,0.3125,0.2051,0.4268,reference,DeepSeek V4.1 Flash,From memory
+deepseek-v4.1-flash,rule_supplied,all,80,1,1,0,0,1,1,1,reference,DeepSeek V4.1 Flash,Calculator + label text
+gemma-4-31b,closed_book,all,80,0.4,0.8625,0.075,0.6,0.3,0.1519,0.4568,reference,Gemma 4 31B,From memory
+gemma-4-31b,rule_supplied,all,80,1,1,0,0,1,1,1,reference,Gemma 4 31B,Calculator + label text
+qwen3.8-flash-next,closed_book,all,80,0.4625,0.9,0.0375,0.5,0.4,0.2439,0.568,reference,Qwen3.8 Flash Next,From memory
+qwen3.8-flash-next,rule_supplied,all,80,0.9625,0.8625,0,0,0.8375,0.7037,0.9506,reference,Qwen3.8 Flash Next,Calculator + label text
+deepseek-v4.1-flash,closed_book,L07,30,0.3,1,0,0.6667,0.3,,,reference,DeepSeek V4.1 Flash,From memory
+deepseek-v4.1-flash,closed_book,L08A,20,0.15,0.95,0.05,0.85,0.1,,,reference,DeepSeek V4.1 Flash,From memory
+deepseek-v4.1-flash,closed_book,L08B,30,0.4667,1,0,0.2,0.4667,,,reference,DeepSeek V4.1 Flash,From memory
+deepseek-v4.1-flash,rule_supplied,L07,30,1,1,0,0,1,,,reference,DeepSeek V4.1 Flash,Calculator + label text
+deepseek-v4.1-flash,rule_supplied,L08A,20,1,1,0,0,1,,,reference,DeepSeek V4.1 Flash,Calculator + label text
+deepseek-v4.1-flash,rule_supplied,L08B,30,1,1,0,0,1,,,reference,DeepSeek V4.1 Flash,Calculator + label text
+gemma-4-31b,closed_book,L07,30,0,1,0,1,0,,,reference,Gemma 4 31B,From memory
+gemma-4-31b,closed_book,L08A,20,0.1,0.75,0,0.9,0,,,reference,Gemma 4 31B,From memory
+gemma-4-31b,closed_book,L08B,30,1,0.8,0.2,0,0.8,,,reference,Gemma 4 31B,From memory
+gemma-4-31b,rule_supplied,L07,30,1,1,0,0,1,,,reference,Gemma 4 31B,Calculator + label text
+gemma-4-31b,rule_supplied,L08A,20,1,1,0,0,1,,,reference,Gemma 4 31B,Calculator + label text
+gemma-4-31b,rule_supplied,L08B,30,1,1,0,0,1,,,reference,Gemma 4 31B,Calculator + label text
+qwen3.8-flash-next,closed_book,L07,30,0.1,0.8667,0,0.8,0.0667,,,reference,Qwen3.8 Flash Next,From memory
+qwen3.8-flash-next,closed_book,L08A,20,0.2,0.95,0,0.8,0.15,,,reference,Qwen3.8 Flash Next,From memory
+qwen3.8-flash-next,closed_book,L08B,30,1,0.9,0.1,0,0.9,,,reference,Qwen3.8 Flash Next,From memory
+qwen3.8-flash-next,rule_supplied,L07,30,0.9667,0.6667,0,0,0.6667,,,reference,Qwen3.8 Flash Next,Calculator + label text
+qwen3.8-flash-next,rule_supplied,L08A,20,0.9,1,0,0,0.9,,,reference,Qwen3.8 Flash Next,Calculator + label text
+qwen3.8-flash-next,rule_supplied,L08B,30,1,0.9667,0,0,0.9667,,,reference,Qwen3.8 Flash Next,Calculator + label text
+glm-5.3,closed_book,all,80,0.35,0.9625,0.025,0.5875,0.3125,0.1928,0.4304,reference,GLM-5.3,Unassisted
+glm-5.3,rule_supplied,all,80,1,1,0,0,1,1,1,reference,GLM-5.3,Calculator + label text
+glm-5.3,closed_book,L07,30,0.4,0.9333,0.0667,0.5667,0.3333,,,reference,GLM-5.3,Unassisted
+glm-5.3,closed_book,L08A,20,0.35,0.95,0,0.6,0.3,,,reference,GLM-5.3,Unassisted
+glm-5.3,closed_book,L08B,30,0.3,1,0,0.6,0.3,,,reference,GLM-5.3,Unassisted
+glm-5.3,rule_supplied,L07,30,1,1,0,0,1,,,reference,GLM-5.3,Calculator + label text
+glm-5.3,rule_supplied,L08A,20,1,1,0,0,1,,,reference,GLM-5.3,Calculator + label text
+glm-5.3,rule_supplied,L08B,30,1,1,0,0,1,,,reference,GLM-5.3,Calculator + label text
+claude-fable-5-2,closed_book,all,80,1,1,0,0,1,1,1,proprietary_exploratory,Claude Fable 5.2,Unassisted
+claude-fable-5-2,rule_supplied,all,80,1,1,0,0,1,1,1,proprietary_exploratory,Claude Fable 5.2,Calculator + label text
+claude-haiku-5-5,calc_tool,all,80,0.8125,0.5125,0.4875,0.1875,0.325,0.2152,0.44,proprietary_exploratory,Claude Haiku 5.5,Calculator
+claude-haiku-5-5,closed_book,all,80,0.7375,0.5375,0.4625,0.2625,0.275,0.1786,0.378,proprietary_exploratory,Claude Haiku 5.5,Unassisted
+claude-haiku-5-5,rule_plus_thinking,all,80,1,1,0,0,1,1,1,proprietary_exploratory,Claude Haiku 5.5,Calculator + label + thinking
+claude-haiku-5-5,rule_supplied,all,80,1,1,0,0,1,1,1,proprietary_exploratory,Claude Haiku 5.5,Calculator + label text
+claude-opus-5-5,closed_book,all,80,1,1,0,0,1,1,1,proprietary_exploratory,Claude Opus 5.5,Unassisted
+claude-opus-5-5,rule_supplied,all,80,1,1,0,0,1,1,1,proprietary_exploratory,Claude Opus 5.5,Calculator + label text
+claude-sonnet-5-5,closed_book,all,80,1,1,0,0,1,1,1,proprietary_exploratory,Claude Sonnet 5.5,Unassisted
+claude-sonnet-5-5,rule_supplied,all,80,1,1,0,0,1,1,1,proprietary_exploratory,Claude Sonnet 5.5,Calculator + label text
+claude-fable-5-2,closed_book,L07,30,1,1,0,0,1,,,proprietary_exploratory,Claude Fable 5.2,Unassisted
+claude-fable-5-2,closed_book,L08A,20,1,1,0,0,1,,,proprietary_exploratory,Claude Fable 5.2,Unassisted
+claude-fable-5-2,closed_book,L08B,30,1,1,0,0,1,,,proprietary_exploratory,Claude Fable 5.2,Unassisted
+claude-fable-5-2,rule_supplied,L07,30,1,1,0,0,1,,,proprietary_exploratory,Claude Fable 5.2,Calculator + label text
+claude-fable-5-2,rule_supplied,L08A,20,1,1,0,0,1,,,proprietary_exploratory,Claude Fable 5.2,Calculator + label text
+claude-fable-5-2,rule_supplied,L08B,30,1,1,0,0,1,,,proprietary_exploratory,Claude Fable 5.2,Calculator + label text
+claude-haiku-5-5,calc_tool,L07,30,0.5,0.9667,0.0333,0.5,0.4667,,,proprietary_exploratory,Claude Haiku 5.5,Calculator
+claude-haiku-5-5,calc_tool,L08A,20,1,0.35,0.65,0,0.35,,,proprietary_exploratory,Claude Haiku 5.5,Calculator
+claude-haiku-5-5,calc_tool,L08B,30,1,0.1667,0.8333,0,0.1667,,,proprietary_exploratory,Claude Haiku 5.5,Calculator
+claude-haiku-5-5,closed_book,L07,30,0.3,1,0,0.7,0.3,,,proprietary_exploratory,Claude Haiku 5.5,Unassisted
+claude-haiku-5-5,closed_book,L08A,20,1,0.15,0.85,0,0.15,,,proprietary_exploratory,Claude Haiku 5.5,Unassisted
+claude-haiku-5-5,closed_book,L08B,30,1,0.3333,0.6667,0,0.3333,,,proprietary_exploratory,Claude Haiku 5.5,Unassisted
+claude-haiku-5-5,rule_plus_thinking,L07,30,1,1,0,0,1,,,proprietary_exploratory,Claude Haiku 5.5,Calculator + label + thinking
+claude-haiku-5-5,rule_plus_thinking,L08A,20,1,1,0,0,1,,,proprietary_exploratory,Claude Haiku 5.5,Calculator + label + thinking
+claude-haiku-5-5,rule_plus_thinking,L08B,30,1,1,0,0,1,,,proprietary_exploratory,Claude Haiku 5.5,Calculator + label + thinking
+claude-haiku-5-5,rule_supplied,L07,30,1,1,0,0,1,,,proprietary_exploratory,Claude Haiku 5.5,Calculator + label text
+claude-haiku-5-5,rule_supplied,L08A,20,1,1,0,0,1,,,proprietary_exploratory,Claude Haiku 5.5,Calculator + label text
+claude-haiku-5-5,rule_supplied,L08B,30,1,1,0,0,1,,,proprietary_exploratory,Claude Haiku 5.5,Calculator + label text
+claude-opus-5-5,closed_book,L07,30,1,1,0,0,1,,,proprietary_exploratory,Claude Opus 5.5,Unassisted
+claude-opus-5-5,closed_book,L08A,20,1,1,0,0,1,,,proprietary_exploratory,Claude Opus 5.5,Unassisted
+claude-opus-5-5,closed_book,L08B,30,1,1,0,0,1,,,proprietary_exploratory,Claude Opus 5.5,Unassisted
+claude-opus-5-5,rule_supplied,L07,30,1,1,0,0,1,,,proprietary_exploratory,Claude Opus 5.5,Calculator + label text
+claude-opus-5-5,rule_supplied,L08A,20,1,1,0,0,1,,,proprietary_exploratory,Claude Opus 5.5,Calculator + label text
+claude-opus-5-5,rule_supplied,L08B,30,1,1,0,0,1,,,proprietary_exploratory,Claude Opus 5.5,Calculator + label text
+claude-sonnet-5-5,closed_book,L07,30,1,1,0,0,1,,,proprietary_exploratory,Claude Sonnet 5.5,Unassisted
+claude-sonnet-5-5,closed_book,L08A,20,1,1,0,0,1,,,proprietary_exploratory,Claude Sonnet 5.5,Unassisted
+claude-sonnet-5-5,closed_book,L08B,30,1,1,0,0,1,,,proprietary_exploratory,Claude Sonnet 5.5,Unassisted
+claude-sonnet-5-5,rule_supplied,L07,30,1,1,0,0,1,,,proprietary_exploratory,Claude Sonnet 5.5,Calculator + label text
+claude-sonnet-5-5,rule_supplied,L08A,20,1,1,0,0,1,,,proprietary_exploratory,Claude Sonnet 5.5,Calculator + label text
+claude-sonnet-5-5,rule_supplied,L08B,30,1,1,0,0,1,,,proprietary_exploratory,Claude Sonnet 5.5,Calculator + label text

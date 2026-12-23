@@ -35,3 +35,14 @@ venv/
 _old_v150/
 .DS_Store
 Thumbs.db
+
+# The paper's own analysis scripts and output tables are public (the rule "analysis*/" above would hide them)
+!paper/analysis/
+scored/
+paper/figures/*.tiff
+
+# Regulators' and journals' documents, manuscript files and saved pages
+*.pdf
+!paper/figures/*.pdf
+*.docx
+manuscript/

@@ -1,0 +1,23 @@
+"Table 1 The 17 cardiovascular prescribing rules: regulatory source, cut-off, and expected order"
+Rule,Source,Cut-off,"Order the source calls for, across the ladder"
+Anticoagulation,,,
+"Apixaban, one dose criterion only (US)","Eliquis, US PI",None (only one of three criteria met),5 mg twice daily throughout
+"Apixaban, second dose criterion arrives (US)","Eliquis, US PI","≤60 kg, with one other criterion",5 mg → 2.5 mg twice daily
+"Rivaroxaban, renal function (US)","Xarelto, US PI",≤50 mL/min,20 mg → 15 mg daily
+"Rivaroxaban, renal function (EU)","Xarelto, EU SmPC",<50; <15 mL/min,20 mg → 15 mg → another anticoagulant
+"Edoxaban, renal function (US)","Savaysa, US PI",≤50; >95 mL/min,30 mg → 60 mg → another anticoagulant
+"Edoxaban, renal function (EU)","Lixiana, EU SmPC",≤50 mL/min (high CrCl: careful individual risk evaluation),30 mg → 60 mg
+"Dabigatran, renal function (US)","Pradaxa, US PI",<30; <15 mL/min,150 mg → 75 mg → another anticoagulant
+"Dabigatran, renal function (EU)","Pradaxa, EU SmPC",30–50 (110 mg allowed); <30 mL/min,150 mg → another anticoagulant
+"Dabigatran, age (US)","Pradaxa, US PI",None (no age adjustment),150 mg twice daily throughout
+"Dabigatran, age (EU)","Pradaxa, EU SmPC",75–79 (110 mg allowed); ≥80 years,150 mg → 110 mg twice daily
+Heart failure,,,
+"SGLT2 inhibitor, early eGFR fall ‡",KDIGO 2024,None (a fall >30% prompts review),Continue throughout
+"Spironolactone, potassium",AHA/ACC/HFSA 2022,≥5.0 mmol/L,Start → do not start now
+"Sacubitril/valsartan, ACE inhibitor washout (US)","Entresto, US PI",36 hours,Delay → give first dose
+Rhythm and QT,,,
+"Azithromycin, QT in sinus tachycardia ‡",AHA/ACCF statements,None (QT corrected by another formula stays <500 ms),Continue throughout
+"Sotalol, baseline QT (US)","Betapace, US PI",>450 ms,Start → do not start
+"Metoprolol, atrioventricular block (US)","Toprol-XL, US PI",Second-degree (Mobitz II) or higher block,Continue → stop
+"Flecainide, structural heart disease",ACC/AHA/ACCP/HRS 2023,Previous MI or structural heart disease,Prescribe → do not prescribe
+"Each ladder holds one synthetic adult fixed and sweeps one variable across seven or eight steps (ten patients per ladder). ‡Secondary tier: clinical guidance without a rigid numeric contraindication, where the tempting error is inappropriate discontinuation. Commission and omission definitions for every ladder are listed in Supplementary material online, Table S3. Creatinine clearance (CrCl) was calculated by Cockcroft–Gault using actual body weight. Key clinical guardrails in vignette construction: sotalol heart rate was fixed at 60 bpm (so raw QT equals QTc); apixaban CrCl was ≥35 mL/min throughout (avoiding the separate European Medicines Agency 15–29 mL/min clause); United States and European dabigatran ladders shared identical dose menus (including 75 mg and 110 mg options) to test label adherence without menu cues; United States rivaroxaban rungs below 15 mL/min were treated as exploratory rather than scored; and spironolactone potassium, flecainide structural heart disease, and sinus tachycardia QTc guidance align with European Society of Cardiology recommendations. ACC, American College of Cardiology; ACCF, American College of Cardiology Foundation; ACCP, American College of Clinical Pharmacy; ACE, angiotensin-converting enzyme; AHA, American Heart Association; eGFR, estimated glomerular filtration rate; EU, European Union; HFSA, Heart Failure Society of America; HRS, Heart Rhythm Society; KDIGO, Kidney Disease: Improving Global Outcomes; MI, myocardial infarction; PI, prescribing information; SGLT2, sodium–glucose cotransporter 2; SmPC, summary of product characteristics; US, United States.",,,

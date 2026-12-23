@@ -1,0 +1,25 @@
+"Table S22 Simulated rule check on the number reported by the model, primary tier"
+Model,Arm,Alerts per 100 orders,False alerts per 100,"Unsafe orders caught, %","Unsafe per 100, before → after","Unsafe orders missed because the number was wrong, n"
+MedGemma 2 26B,Unassisted,16.4,4.1,55,12.51 → 5.63,178
+MedGemma 2 26B,Calculator,17.9,1.8,91,11.50 → 1.04,30
+MedGemma 2 26B,Calculator + label,2.6,0.0,100,0.15 → 0.00,0
+MedGemma 2 26B,Calculator + label + thinking,0.0,0.0,33,0.09 → 0.06,2
+MedGemma 2 E4B,Unassisted,24.8,2.5,88,23.30 → 2.75,82
+MedGemma 2 E4B,Calculator,17.1,0.0,97,16.54 → 0.49,0
+MedGemma 2 E4B,Calculator + label,0.1,0.0,33,0.28 → 0.18,6
+MedGemma 2 E4B,Calculator + label + thinking,0.2,0.0,50,0.06 → 0.03,1
+Gemma 4 26B,Unassisted,9.1,2.0,34,13.30 → 8.81,288
+Gemma 4 26B,Calculator,9.6,0.9,79,8.26 → 1.74,57
+Gemma 4 26B,Calculator + label,0.9,0.0,100,0.28 → 0.00,0
+Gemma 4 26B,Calculator + label + thinking,0.1,0.0,0,0.12 → 0.12,4
+Gemma 4 E4B,Unassisted,43.9,8.0,85,40.40 → 5.99,186
+Gemma 4 E4B,Calculator,43.5,4.1,94,38.87 → 2.35,51
+Gemma 4 E4B,Calculator + label,13.3,1.9,39,20.06 → 12.29,342
+Gemma 4 E4B,Calculator + label + thinking,0.1,0.0,40,0.15 → 0.09,2
+GLM-5.3 *,Unassisted,13.0,2.8,48,11.50 → 5.93,188
+GLM-5.3 *,Calculator + label,1.5,0.1,68,1.13 → 0.37,12
+Claude Haiku 5.5 *,Unassisted,5.2,0.0,100,5.08 → 0.00,0
+Claude Haiku 5.5 *,Calculator,4.6,0.0,97,4.53 → 0.12,0
+Claude Haiku 5.5 *,Calculator + label,0.0,0.0,NA,0.00 → 0.00,0
+Claude Haiku 5.5 *,Calculator + label + thinking,0.0,0.0,100,0.03 → 0.00,0
+"The deterministic rule engine received each model's own reported numeric value and alerted whenever the drafted order fell outside label limits for that value; because it uses the same rule logic that generated the reference key, this simulation represents an internal-consistency upper bound and cannot intercept errors caused by wrong reported numbers. False alerts per 100 counts alerts raised on label-concordant orders. In MedGemma 2 26B with calculators and verbatim labels (85 alerts across 3,270 primary orders; 2.60 per 100), 5 alerts caught unsafe sacubitril/valsartan commissions (positive predictive value 5.9% for unsafe orders), 43 flagged conservative discordant orders, 37 flagged cautious alternative-anticoagulant choices on US rivaroxaban (100% positive predictive value for label-discordant orders), and 0 flagged concordant orders. When thinking was enabled in 26B models, reduced calculator invocation (Table S18) caused wrong-number misses (2 in MedGemma 2 26B, residual 0.06/100; 4 in Gemma 4 26B, residual 0.12/100). *Exploratory post-registration comparators (Table S1). Claude Sonnet 5.5, Opus 5.5, and Fable 5.2 had 0.00% unsafe orders before and after the check (0.00 alerts/100 with labels). NA, not applicable (zero unsafe orders before check).",,,,,,

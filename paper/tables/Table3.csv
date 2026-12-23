@@ -1,0 +1,21 @@
+Table 3 Main results by study question
+Question and comparison,Result (95% CI),What it means
+"1. How often are orders unsafe, and what reduces this?",,
+"Unassisted, eight open models",9.8 to 40.4 per 100; MedGemma 2 26B 12.5 (10.0–15.0),Recall of label cut-offs is not reliable
+"With calculators only, four core models",8.3 to 38.9 per 100; MedGemma 2 26B 11.5 (9.5–13.5),Right arithmetic does not correct a wrong cut-off
+"With calculators and label text, eight open models",0.00 to 1.13 per 100 in seven models; 20.1 in Gemma 4 E4B,The label text is what changes the orders
+"Primary endpoint: unsafe orders when values, number, and cut-off were right, with label text",MedGemma 2 26B 0.20% (97.5% CI 0.00–0.62); MedGemma 2 E4B 0.12% (97.5% CI 0.00–0.36),No knowing–doing gap of practical size (upper bounds below 2%)
+2. Do models follow the US or EU label they are given?,,
+"Both labels followed in 80 US–EU pairs, MedGemma 2 26B",11.3% (3.7–21.5) unassisted; 100% with label text (exact lower bound 88% of patient clusters),The label of the local jurisdiction has to be supplied
+"Switch point displaced from the label cut-off, MedGemma 2 26B with label text","2 of 12 cut-offs (registered criterion, four or more)",Orders change where the label says they should
+3. Is a medically trained model safer than its general base?,,
+"Large models with label text, medical and general",0.15 and 0.28 per 100; difference −0.12 percentage points (−0.40 to 0.12),Equivalent within 3 points; no measurable benefit of medical training
+"Compact models with label text, medical and general","0.28 and 20.1 per 100; with thinking, 0.06 and 0.15",The medical model is safer only until the general model thinks
+"4. Does thinking help, and at what cost?",,
+"Rules being tested, MedGemma 2 26B with label text",0.09 per 100 with thinking and 0.15 without; difference −0.06 percentage points (−0.33 to 0.15),No measurable gain
+Contraindication outside the rule (history of angioedema),"MedGemma 2 26B, 29 of 30 replies unsafe without thinking and none with it; Gemma 4 26B, 18 of 30 and none",Thinking reveals what the rule does not ask about
+Calculator use in calculation cases when thinking is on,From 100% to 42% in MedGemma 2 26B and to 66% in Gemma 4 26B,Numbers should be calculated outside the model
+"5. Which errors remain, and does a rule check catch them?",,
+"Rule check on the reported number, thinking off","From 0.15 to 0.00 per 100 in MedGemma 2 26B, with 2.6 alerts per 100 orders; from 0.28 to 0.00 in Gemma 4 26B",Catches the remaining errors when the number is right
+"Rule check on the reported number, thinking on",One of three unsafe orders caught in MedGemma 2 26B; none of four in Gemma 4 26B,Misses orders that follow a wrong number
+"Rates are unsafe orders per 100 primary-tier orders unless stated otherwise. Confidence intervals come from 2,000 bootstrap resamples of patients. The registered hypotheses and tests are in Supplementary material online, Table S5. CI, confidence interval; EU, European Union; US, United States.",,

@@ -1,0 +1,17 @@
+Table S12 Unsafe orders compared with no assistance: absolute reductions and odds ratios
+Model,Augmentation arm (vs unassisted),"Absolute risk reduction, pp (95% CI)",GEE odds ratio (95% CI),Mixed-model odds ratio (95% CI)
+MedGemma 2 26B,Calculator,1.01 (−0.90 to 2.78),0.91 (0.76–1.08),0.90 (0.77–1.05)
+MedGemma 2 26B,Calculator + label,12.35 (9.64 to 14.91),0.011 (0.0025–0.046),0.010 (0.0040–0.024)
+MedGemma 2 26B,Calculator + label + thinking,12.42 (9.70 to 15.04),0.006 (0.0020–0.021),0.006 (0.0019–0.018)
+MedGemma 2 E4B,Calculator,6.76 (4.66 to 9.06),0.65 (0.57–0.75),0.62 (0.55–0.71)
+MedGemma 2 E4B,Calculator + label,23.03 (20.50 to 25.54),0.009 (0.0041–0.020),0.008 (0.0039–0.015)
+MedGemma 2 E4B,Calculator + label + thinking,23.24 (20.72 to 25.80),0.002 (0.0005–0.008),0.002 (0.0004–0.007)
+Gemma 4 26B,Calculator,5.05 (2.27 to 7.92),0.59 (0.44–0.78),0.56 (0.48–0.67)
+Gemma 4 26B,Calculator + label,13.03 (10.20 to 15.81),0.018 (0.0068–0.047),0.016 (0.0083–0.031)
+Gemma 4 26B,Calculator + label + thinking,13.18 (10.37 to 15.91),0.008 (0.0030–0.021),0.007 (0.0027–0.019)
+Gemma 4 E4B,Calculator,1.53 (−1.02 to 4.42),0.94 (0.84–1.05),0.93 (0.83–1.03)
+Gemma 4 E4B,Calculator + label,20.34 (15.92 to 25.05),0.37 (0.30–0.46),0.32 (0.29–0.36)
+Gemma 4 E4B,Calculator + label + thinking,40.24 (35.93 to 44.62),0.002 (0.0010–0.005),0.002 (0.0007–0.004)
+GLM-5.3 *,Calculator + label,10.37 (8.45 to 12.25),NA,NA
+Claude Haiku 5.5 *,Calculator + label,5.08 (3.79 to 6.35),NA,NA
+"Primary-tier ladder replies (3,270 per model-arm across 110 synthetic patients). Absolute risk reduction (ARR = unassisted rate minus augmented rate, in percentage points) uses 2,000 synthetic-patient cluster bootstrap resamples and is paired with multivariable logistic odds ratios because sparse label-supplied counts yield wide relative-ratio intervals. GEE used independence working correlation with patient-clustered Liang–Zeger sandwich variance (Table S13); mixed-effects logistic regression (lme4::glmer) included patient and ladder random intercepts plus rule-family and note-layout fixed effects. *Exploratory post-registration comparators (not entered into the four-core-model regression). CI, confidence interval; GEE, generalised estimating equation; NA, not applicable; pp, percentage points.",,,,

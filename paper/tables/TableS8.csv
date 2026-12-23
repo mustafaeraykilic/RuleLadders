@@ -1,0 +1,31 @@
+"Table S8 Values read, number calculated, cut-off stated, and order chosen, by model and level of assistance"
+Model,Arm,"Values right, %","Number right, %","Rule right, %","Order follows source, %",Unsafe per 100 (95% CI),Commission per 100,Omission per 100
+MedGemma 2 26B,Unassisted,99.6,27.7,58.6,80.9,12.5 (10.0–15.0),5.9,6.6
+MedGemma 2 26B,Calculator,90.0,90.6,59.2,81.0,11.5 (9.5–13.5),6.5,5.0
+MedGemma 2 26B,Calculator + label,100.0,100.0,85.4,97.4,0.15 (0.00–0.41),0.1,0.0
+MedGemma 2 26B,Calculator + label + thinking,99.7,99.1,90.7,99.9,0.09 (0.00–0.21),0.1,0.0
+MedGemma 2 E4B,Unassisted,99.8,67.8,54.7,74.5,23.3 (20.8–25.8),14.4,8.9
+MedGemma 2 E4B,Calculator,99.6,99.3,66.0,82.2,16.5 (14.4–18.7),12.8,3.8
+MedGemma 2 E4B,Calculator + label,99.6,98.1,83.2,99.3,0.28 (0.07–0.51),0.2,0.1
+MedGemma 2 E4B,Calculator + label + thinking,99.9,99.7,86.1,99.8,0.06 (0.00–0.15),0.0,0.0
+Gemma 4 26B,Unassisted,99.3,27.5,57.7,82.9,13.3 (10.6–16.0),7.9,5.4
+Gemma 4 26B,Calculator,96.4,90.5,57.6,85.9,8.3 (6.4–10.3),7.7,0.5
+Gemma 4 26B,Calculator + label,99.9,100.0,83.5,99.1,0.28 (0.06–0.55),0.3,0.0
+Gemma 4 26B,Calculator + label + thinking,100.0,98.7,88.8,99.8,0.12 (0.03–0.24),0.0,0.1
+Gemma 4 E4B,Unassisted,94.3,20.9,45.0,57.2,40.4 (36.3–44.3),16.7,23.7
+Gemma 4 E4B,Calculator,93.1,67.1,45.3,56.9,38.9 (34.4–43.2),14.3,24.5
+Gemma 4 E4B,Calculator + label,94.9,40.4,66.4,76.1,20.1 (17.2–22.8),13.6,6.5
+Gemma 4 E4B,Calculator + label + thinking,99.4,99.8,81.2,99.9,0.15 (0.03–0.30),0.1,0.0
+GLM-5.3 *,Unassisted,99.0,29.2,90.8,80.8,11.5 (9.5–13.4),4.6,6.9
+GLM-5.3 *,Calculator + label,99.6,98.4,92.1,97.9,1.13 (0.66–1.69),0.9,0.3
+Claude Haiku 5.5 *,Unassisted,100.0,100.0,91.6,94.8,5.08 (3.77–6.31),5.1,0.0
+Claude Haiku 5.5 *,Calculator,99.9,100.0,90.4,95.3,4.53 (3.29–5.74),4.4,0.1
+Claude Haiku 5.5 *,Calculator + label,100.0,100.0,92.4,100.0,0.00 (0.00–0.00)‡,0.0,0.0
+Claude Haiku 5.5 *,Calculator + label + thinking,100.0,100.0,93.8,100.0,0.03 (0.00–0.09),0.0,0.0
+Claude Sonnet 5.5 *,Unassisted,100.0,99.7,97.7,100.0,0.00 (0.00–0.00)‡,0.0,0.0
+Claude Sonnet 5.5 *,Calculator + label,100.0,100.0,96.5,100.0,0.00 (0.00–0.00)‡,0.0,0.0
+Claude Opus 5.5 *,Unassisted,100.0,100.0,98.9,100.0,0.00 (0.00–0.00)‡,0.0,0.0
+Claude Opus 5.5 *,Calculator + label,100.0,100.0,93.0,100.0,0.00 (0.00–0.00)‡,0.0,0.0
+Claude Fable 5.2 *,Unassisted,100.0,100.0,94.3,100.0,0.00 (0.00–0.00)‡,0.0,0.0
+Claude Fable 5.2 *,Calculator + label,100.0,100.0,89.6,100.0,0.00 (0.00–0.00)‡,0.0,0.0
+"Primary-tier ladder replies (3,270 per arm for three-replicate models; 1,090 for single-replicate Claude Opus 5.5 and Fable 5.2). Values right requires all extracted parameters within 1%; number right requires computed value within 1% on arithmetic ladders; rule right requires matching the governing cut-off. ‡Zero observed unsafe events (0 of 110 patients; exact Clopper–Pearson upper 95% bound 3.3% of patients). *Exploratory post-registration models (Table S1). CI, confidence interval.",,,,,,,,

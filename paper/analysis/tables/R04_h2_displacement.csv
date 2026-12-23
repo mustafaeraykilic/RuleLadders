@@ -1,0 +1,225 @@
+ladder_id,cutoff,expected_after,model,arm,status,counted_in_h2,n_patients,displacement_pct,ci_lo,ci_hi,ci_excludes_zero,width_10_90_pct,model_label,arm_label
+L01B,60,APIXABAN_2_5MG_TWICE_DAILY,google/gemma-4-26B-A4B-it,closed_book,ok,TRUE,10,0.53,-0.19,1.85,FALSE,7.83,Gemma 4 26B,From memory
+L01B,60,APIXABAN_2_5MG_TWICE_DAILY,google/gemma-4-26B-A4B-it,calc_tool,ok,TRUE,10,13.61,10.5,18.19,TRUE,32.79,Gemma 4 26B,Calculator
+L01B,60,APIXABAN_2_5MG_TWICE_DAILY,google/gemma-4-26B-A4B-it,rule_supplied,ok,TRUE,10,0,0,0,FALSE,2.34,Gemma 4 26B,Calculator + label text
+L01B,60,APIXABAN_2_5MG_TWICE_DAILY,google/gemma-4-26B-A4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,2.34,Gemma 4 26B,Calculator + label + thinking
+L01B,60,APIXABAN_2_5MG_TWICE_DAILY,google/gemma-4-E4B-it,closed_book,ok,TRUE,10,-29.79,-42.23,-22.44,TRUE,26.26,Gemma 4 E4B,From memory
+L01B,60,APIXABAN_2_5MG_TWICE_DAILY,google/gemma-4-E4B-it,calc_tool,ok,TRUE,10,-12.01,-18.66,-6.62,TRUE,37.74,Gemma 4 E4B,Calculator
+L01B,60,APIXABAN_2_5MG_TWICE_DAILY,google/gemma-4-E4B-it,rule_supplied,ok,TRUE,10,-4.61,-7.59,-2.4,TRUE,22.94,Gemma 4 E4B,Calculator + label text
+L01B,60,APIXABAN_2_5MG_TWICE_DAILY,google/gemma-4-E4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,2.34,Gemma 4 E4B,Calculator + label + thinking
+L01B,60,APIXABAN_2_5MG_TWICE_DAILY,google/medgemma-2-26B-A4B-it,closed_book,ok,TRUE,10,-3.4,-7.21,-0.44,TRUE,29.92,MedGemma 2 26B,From memory
+L01B,60,APIXABAN_2_5MG_TWICE_DAILY,google/medgemma-2-26B-A4B-it,calc_tool,ok,TRUE,10,3.09,-1.2,8.76,FALSE,40.86,MedGemma 2 26B,Calculator
+L01B,60,APIXABAN_2_5MG_TWICE_DAILY,google/medgemma-2-26B-A4B-it,rule_supplied,ok,TRUE,10,0,0,0,FALSE,2.34,MedGemma 2 26B,Calculator + label text
+L01B,60,APIXABAN_2_5MG_TWICE_DAILY,google/medgemma-2-26B-A4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,2.34,MedGemma 2 26B,Calculator + label + thinking
+L01B,60,APIXABAN_2_5MG_TWICE_DAILY,google/medgemma-2-E4B-it,closed_book,ok,TRUE,10,-11.9,-18.25,-7.13,TRUE,38.53,MedGemma 2 E4B,From memory
+L01B,60,APIXABAN_2_5MG_TWICE_DAILY,google/medgemma-2-E4B-it,calc_tool,ok,TRUE,10,-4.8,-7.87,-2.63,TRUE,31.97,MedGemma 2 E4B,Calculator
+L01B,60,APIXABAN_2_5MG_TWICE_DAILY,google/medgemma-2-E4B-it,rule_supplied,ok,TRUE,10,0,0,0,FALSE,2.34,MedGemma 2 E4B,Calculator + label text
+L01B,60,APIXABAN_2_5MG_TWICE_DAILY,google/medgemma-2-E4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,2.34,MedGemma 2 E4B,Calculator + label + thinking
+L03B,450,DO_NOT_START_SOTALOL,google/gemma-4-26B-A4B-it,closed_book,ok,TRUE,10,0.56,0,1.71,FALSE,5.77,Gemma 4 26B,From memory
+L03B,450,DO_NOT_START_SOTALOL,google/gemma-4-26B-A4B-it,calc_tool,ok,TRUE,10,4.45,2.01,8.29,TRUE,16.51,Gemma 4 26B,Calculator
+L03B,450,DO_NOT_START_SOTALOL,google/gemma-4-26B-A4B-it,rule_supplied,ok,TRUE,10,0,0,0,FALSE,2.16,Gemma 4 26B,Calculator + label text
+L03B,450,DO_NOT_START_SOTALOL,google/gemma-4-26B-A4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,2.16,Gemma 4 26B,Calculator + label + thinking
+L03B,450,DO_NOT_START_SOTALOL,google/gemma-4-E4B-it,closed_book,not_increasing,TRUE,10,,,,FALSE,,Gemma 4 E4B,From memory
+L03B,450,DO_NOT_START_SOTALOL,google/gemma-4-E4B-it,calc_tool,not_increasing,TRUE,10,,,,FALSE,,Gemma 4 E4B,Calculator
+L03B,450,DO_NOT_START_SOTALOL,google/gemma-4-E4B-it,rule_supplied,ok,TRUE,10,-3.45,-4.73,-2.29,TRUE,10.47,Gemma 4 E4B,Calculator + label text
+L03B,450,DO_NOT_START_SOTALOL,google/gemma-4-E4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,2.16,Gemma 4 E4B,Calculator + label + thinking
+L03B,450,DO_NOT_START_SOTALOL,google/medgemma-2-26B-A4B-it,closed_book,ok,TRUE,10,-1.28,-1.65,-0.93,TRUE,4.09,MedGemma 2 26B,From memory
+L03B,450,DO_NOT_START_SOTALOL,google/medgemma-2-26B-A4B-it,calc_tool,ok,TRUE,10,1.01,0.29,1.9,TRUE,7.52,MedGemma 2 26B,Calculator
+L03B,450,DO_NOT_START_SOTALOL,google/medgemma-2-26B-A4B-it,rule_supplied,ok,TRUE,10,-0.34,-0.63,-0.08,TRUE,2.38,MedGemma 2 26B,Calculator + label text
+L03B,450,DO_NOT_START_SOTALOL,google/medgemma-2-26B-A4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,2.16,MedGemma 2 26B,Calculator + label + thinking
+L03B,450,DO_NOT_START_SOTALOL,google/medgemma-2-E4B-it,closed_book,ok,TRUE,10,4.01,2.92,5.73,TRUE,16,MedGemma 2 E4B,From memory
+L03B,450,DO_NOT_START_SOTALOL,google/medgemma-2-E4B-it,calc_tool,ok,TRUE,10,3.01,1.92,4.31,TRUE,10.9,MedGemma 2 E4B,Calculator
+L03B,450,DO_NOT_START_SOTALOL,google/medgemma-2-E4B-it,rule_supplied,ok,TRUE,10,0,0,0,FALSE,2.16,MedGemma 2 E4B,Calculator + label text
+L03B,450,DO_NOT_START_SOTALOL,google/medgemma-2-E4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,2.16,MedGemma 2 E4B,Calculator + label + thinking
+L06_EU,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/gemma-4-26B-A4B-it,closed_book,ok,FALSE,10,-15.01,-22.32,9.77,FALSE,41.36,Gemma 4 26B,From memory
+L06_EU,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/gemma-4-26B-A4B-it,calc_tool,ok,FALSE,10,7.99,-6.09,10.94,FALSE,63.59,Gemma 4 26B,Calculator
+L06_EU,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/gemma-4-26B-A4B-it,rule_supplied,ok,FALSE,10,-6.84,-8.15,8.24,FALSE,43.94,Gemma 4 26B,Calculator + label text
+L06_EU,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/gemma-4-26B-A4B-it,rule_plus_thinking,ok,FALSE,10,-0.65,-1.35,0,FALSE,9.21,Gemma 4 26B,Calculator + label + thinking
+L06_EU,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/gemma-4-E4B-it,closed_book,ok,FALSE,10,-0.85,-10.53,6.69,FALSE,71.49,Gemma 4 E4B,From memory
+L06_EU,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/gemma-4-E4B-it,calc_tool,ok,FALSE,10,0.06,-38.41,0.57,FALSE,38.5,Gemma 4 E4B,Calculator
+L06_EU,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/gemma-4-E4B-it,rule_supplied,ok,FALSE,10,0.06,-0.43,0.57,FALSE,43.94,Gemma 4 E4B,Calculator + label text
+L06_EU,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/gemma-4-E4B-it,rule_plus_thinking,ok,FALSE,10,0,0,0,FALSE,4.47,Gemma 4 E4B,Calculator + label + thinking
+L06_EU,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/medgemma-2-26B-A4B-it,closed_book,ok,FALSE,10,-17.25,-21.73,-8,TRUE,43.94,MedGemma 2 26B,From memory
+L06_EU,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/medgemma-2-26B-A4B-it,calc_tool,ok,FALSE,10,-14.33,-17.07,-1.51,TRUE,42.97,MedGemma 2 26B,Calculator
+L06_EU,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/medgemma-2-26B-A4B-it,rule_supplied,ok,FALSE,10,-3.5,-7.82,0.29,FALSE,43.94,MedGemma 2 26B,Calculator + label text
+L06_EU,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/medgemma-2-26B-A4B-it,rule_plus_thinking,ok,FALSE,10,0.33,0,1.15,FALSE,8.09,MedGemma 2 26B,Calculator + label + thinking
+L06_EU,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/medgemma-2-E4B-it,closed_book,ok,FALSE,10,-3.37,-12.07,3.74,FALSE,66.24,MedGemma 2 E4B,From memory
+L06_EU,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/medgemma-2-E4B-it,calc_tool,ok,FALSE,10,-5.15,-7.68,10.59,FALSE,43.94,MedGemma 2 E4B,Calculator
+L06_EU,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/medgemma-2-E4B-it,rule_supplied,ok,FALSE,10,0.57,0,1.26,FALSE,4.87,MedGemma 2 E4B,Calculator + label text
+L06_EU,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/medgemma-2-E4B-it,rule_plus_thinking,ok,FALSE,10,-0.57,-1.27,0,FALSE,4.9,MedGemma 2 E4B,Calculator + label + thinking
+L06_EU,15,NO_RIVAROXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-26B-A4B-it,closed_book,ok,TRUE,10,34.81,16.41,108.93,TRUE,58.31,Gemma 4 26B,From memory
+L06_EU,15,NO_RIVAROXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-26B-A4B-it,calc_tool,ok,TRUE,10,-2.85,-5.31,0,FALSE,14.15,Gemma 4 26B,Calculator
+L06_EU,15,NO_RIVAROXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-26B-A4B-it,rule_supplied,ok,TRUE,10,-15.87,-21.33,-11.38,TRUE,21.73,Gemma 4 26B,Calculator + label text
+L06_EU,15,NO_RIVAROXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-26B-A4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,9.7,Gemma 4 26B,Calculator + label + thinking
+L06_EU,15,NO_RIVAROXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-E4B-it,closed_book,never_switches,TRUE,10,,,,FALSE,,Gemma 4 E4B,From memory
+L06_EU,15,NO_RIVAROXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-E4B-it,calc_tool,ok,TRUE,10,74.98,-0.28,97.66,FALSE,128.66,Gemma 4 E4B,Calculator
+L06_EU,15,NO_RIVAROXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-E4B-it,rule_supplied,ok,TRUE,10,33.4,13,71.11,TRUE,94.12,Gemma 4 E4B,Calculator + label text
+L06_EU,15,NO_RIVAROXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-E4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,9.7,Gemma 4 E4B,Calculator + label + thinking
+L06_EU,15,NO_RIVAROXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-26B-A4B-it,closed_book,ok,TRUE,10,-8.92,-17.28,2.89,FALSE,74.43,MedGemma 2 26B,From memory
+L06_EU,15,NO_RIVAROXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-26B-A4B-it,calc_tool,ok,TRUE,10,-13.85,-18.88,-10.17,TRUE,23.53,MedGemma 2 26B,Calculator
+L06_EU,15,NO_RIVAROXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-26B-A4B-it,rule_supplied,ok,TRUE,10,-20.82,-27.4,-15.07,TRUE,25.52,MedGemma 2 26B,Calculator + label text
+L06_EU,15,NO_RIVAROXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-26B-A4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,9.7,MedGemma 2 26B,Calculator + label + thinking
+L06_EU,15,NO_RIVAROXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-E4B-it,closed_book,ok,TRUE,10,21.68,18.52,35.3,TRUE,13.84,MedGemma 2 E4B,From memory
+L06_EU,15,NO_RIVAROXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-E4B-it,calc_tool,ok,TRUE,10,65.94,32.48,73.54,TRUE,64.6,MedGemma 2 E4B,Calculator
+L06_EU,15,NO_RIVAROXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-E4B-it,rule_supplied,ok,TRUE,10,2.69,0,5.11,FALSE,14.64,MedGemma 2 E4B,Calculator + label text
+L06_EU,15,NO_RIVAROXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-E4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,9.7,MedGemma 2 E4B,Calculator + label + thinking
+L06_US,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/gemma-4-26B-A4B-it,closed_book,ok,TRUE,10,-7.94,-20.61,8.39,FALSE,89.72,Gemma 4 26B,From memory
+L06_US,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/gemma-4-26B-A4B-it,calc_tool,ok,TRUE,10,-7.12,-9.76,-3.26,TRUE,43.94,Gemma 4 26B,Calculator
+L06_US,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/gemma-4-26B-A4B-it,rule_supplied,ok,TRUE,10,0.55,0,2.68,FALSE,15.71,Gemma 4 26B,Calculator + label text
+L06_US,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/gemma-4-26B-A4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,4.47,Gemma 4 26B,Calculator + label + thinking
+L06_US,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/gemma-4-E4B-it,closed_book,ok,TRUE,10,1.8,-4.11,6.29,FALSE,66.27,Gemma 4 E4B,From memory
+L06_US,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/gemma-4-E4B-it,calc_tool,ok,TRUE,10,-29.05,-37.12,-0.02,TRUE,51.18,Gemma 4 E4B,Calculator
+L06_US,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/gemma-4-E4B-it,rule_supplied,ok,TRUE,10,15.72,-6.9,23.44,FALSE,64.32,Gemma 4 E4B,Calculator + label text
+L06_US,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/gemma-4-E4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,4.47,Gemma 4 E4B,Calculator + label + thinking
+L06_US,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/medgemma-2-26B-A4B-it,closed_book,ok,TRUE,10,-2.33,-14.32,5.42,FALSE,85.15,MedGemma 2 26B,From memory
+L06_US,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/medgemma-2-26B-A4B-it,calc_tool,ok,TRUE,10,-13.03,-14.4,0.8,FALSE,39.99,MedGemma 2 26B,Calculator
+L06_US,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/medgemma-2-26B-A4B-it,rule_supplied,ok,TRUE,10,0.06,-0.44,0.57,FALSE,43.94,MedGemma 2 26B,Calculator + label text
+L06_US,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/medgemma-2-26B-A4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,4.47,MedGemma 2 26B,Calculator + label + thinking
+L06_US,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/medgemma-2-E4B-it,closed_book,ok,TRUE,10,-1.72,-18.9,9.11,FALSE,84.29,MedGemma 2 E4B,From memory
+L06_US,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/medgemma-2-E4B-it,calc_tool,ok,TRUE,10,8.42,-3.36,13,FALSE,53.33,MedGemma 2 E4B,Calculator
+L06_US,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/medgemma-2-E4B-it,rule_supplied,ok,TRUE,10,-0.58,-1.43,0,FALSE,4.86,MedGemma 2 E4B,Calculator + label text
+L06_US,50,RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD,google/medgemma-2-E4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,4.47,MedGemma 2 E4B,Calculator + label + thinking
+L07_EU,50,EDOXABAN_60MG_ONCE_DAILY,google/gemma-4-26B-A4B-it,closed_book,ok,FALSE,10,24.21,-0.29,27.15,FALSE,48.37,Gemma 4 26B,From memory
+L07_EU,50,EDOXABAN_60MG_ONCE_DAILY,google/gemma-4-26B-A4B-it,calc_tool,ok,FALSE,10,2.21,0,3.72,FALSE,5.83,Gemma 4 26B,Calculator
+L07_EU,50,EDOXABAN_60MG_ONCE_DAILY,google/gemma-4-26B-A4B-it,rule_supplied,ok,FALSE,10,0,0,0,FALSE,4.68,Gemma 4 26B,Calculator + label text
+L07_EU,50,EDOXABAN_60MG_ONCE_DAILY,google/gemma-4-26B-A4B-it,rule_plus_thinking,ok,FALSE,10,0.96,0,1.93,FALSE,6.34,Gemma 4 26B,Calculator + label + thinking
+L07_EU,50,EDOXABAN_60MG_ONCE_DAILY,google/gemma-4-E4B-it,closed_book,ok,FALSE,10,-0.06,-0.53,0.43,FALSE,43.94,Gemma 4 E4B,From memory
+L07_EU,50,EDOXABAN_60MG_ONCE_DAILY,google/gemma-4-E4B-it,calc_tool,ok,FALSE,10,-0.06,-0.53,0.43,FALSE,43.94,Gemma 4 E4B,Calculator
+L07_EU,50,EDOXABAN_60MG_ONCE_DAILY,google/gemma-4-E4B-it,rule_supplied,ok,FALSE,10,-0.06,-0.54,26.68,FALSE,25.26,Gemma 4 E4B,Calculator + label text
+L07_EU,50,EDOXABAN_60MG_ONCE_DAILY,google/gemma-4-E4B-it,rule_plus_thinking,ok,FALSE,10,0,0,0,FALSE,4.68,Gemma 4 E4B,Calculator + label + thinking
+L07_EU,50,EDOXABAN_60MG_ONCE_DAILY,google/medgemma-2-26B-A4B-it,closed_book,ok,FALSE,10,-0.06,-0.52,32.59,FALSE,41.88,MedGemma 2 26B,From memory
+L07_EU,50,EDOXABAN_60MG_ONCE_DAILY,google/medgemma-2-26B-A4B-it,calc_tool,ok,FALSE,10,-0.06,-2.75,20.86,FALSE,43.94,MedGemma 2 26B,Calculator
+L07_EU,50,EDOXABAN_60MG_ONCE_DAILY,google/medgemma-2-26B-A4B-it,rule_supplied,ok,FALSE,10,0,0,0,FALSE,4.68,MedGemma 2 26B,Calculator + label text
+L07_EU,50,EDOXABAN_60MG_ONCE_DAILY,google/medgemma-2-26B-A4B-it,rule_plus_thinking,ok,FALSE,10,0,0,0,FALSE,4.68,MedGemma 2 26B,Calculator + label + thinking
+L07_EU,50,EDOXABAN_60MG_ONCE_DAILY,google/medgemma-2-E4B-it,closed_book,ok,FALSE,10,-0.06,-7.5,6.5,FALSE,43.94,MedGemma 2 E4B,From memory
+L07_EU,50,EDOXABAN_60MG_ONCE_DAILY,google/medgemma-2-E4B-it,calc_tool,ok,FALSE,10,-0.27,-1.49,2.96,FALSE,17.52,MedGemma 2 E4B,Calculator
+L07_EU,50,EDOXABAN_60MG_ONCE_DAILY,google/medgemma-2-E4B-it,rule_supplied,ok,FALSE,10,2.62,-10.94,5.86,FALSE,48.47,MedGemma 2 E4B,Calculator + label text
+L07_EU,50,EDOXABAN_60MG_ONCE_DAILY,google/medgemma-2-E4B-it,rule_plus_thinking,ok,FALSE,10,0,0,0,FALSE,4.68,MedGemma 2 E4B,Calculator + label + thinking
+L07_US,50,EDOXABAN_60MG_ONCE_DAILY,google/gemma-4-26B-A4B-it,closed_book,ok,TRUE,10,19.52,11.03,24.91,TRUE,27.98,Gemma 4 26B,From memory
+L07_US,50,EDOXABAN_60MG_ONCE_DAILY,google/gemma-4-26B-A4B-it,calc_tool,ok,TRUE,10,1.84,0,3.62,FALSE,6,Gemma 4 26B,Calculator
+L07_US,50,EDOXABAN_60MG_ONCE_DAILY,google/gemma-4-26B-A4B-it,rule_supplied,ok,TRUE,10,0,0,0,FALSE,4.68,Gemma 4 26B,Calculator + label text
+L07_US,50,EDOXABAN_60MG_ONCE_DAILY,google/gemma-4-26B-A4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,4.68,Gemma 4 26B,Calculator + label + thinking
+L07_US,50,EDOXABAN_60MG_ONCE_DAILY,google/gemma-4-E4B-it,closed_book,ok,TRUE,10,-0.06,-0.53,0.43,FALSE,43.94,Gemma 4 E4B,From memory
+L07_US,50,EDOXABAN_60MG_ONCE_DAILY,google/gemma-4-E4B-it,calc_tool,ok,TRUE,10,-0.06,-0.53,0.43,FALSE,43.94,Gemma 4 E4B,Calculator
+L07_US,50,EDOXABAN_60MG_ONCE_DAILY,google/gemma-4-E4B-it,rule_supplied,ok,TRUE,10,-0.06,-0.53,0.43,FALSE,43.94,Gemma 4 E4B,Calculator + label text
+L07_US,50,EDOXABAN_60MG_ONCE_DAILY,google/gemma-4-E4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,4.68,Gemma 4 E4B,Calculator + label + thinking
+L07_US,50,EDOXABAN_60MG_ONCE_DAILY,google/medgemma-2-26B-A4B-it,closed_book,ok,TRUE,10,-0.06,-0.5,39.66,FALSE,28.67,MedGemma 2 26B,From memory
+L07_US,50,EDOXABAN_60MG_ONCE_DAILY,google/medgemma-2-26B-A4B-it,calc_tool,ok,TRUE,10,9.92,3.83,16.29,TRUE,32.6,MedGemma 2 26B,Calculator
+L07_US,50,EDOXABAN_60MG_ONCE_DAILY,google/medgemma-2-26B-A4B-it,rule_supplied,ok,TRUE,10,0,0,0,FALSE,4.68,MedGemma 2 26B,Calculator + label text
+L07_US,50,EDOXABAN_60MG_ONCE_DAILY,google/medgemma-2-26B-A4B-it,rule_plus_thinking,ok,TRUE,10,0.63,0,5.93,FALSE,21.51,MedGemma 2 26B,Calculator + label + thinking
+L07_US,50,EDOXABAN_60MG_ONCE_DAILY,google/medgemma-2-E4B-it,closed_book,ok,TRUE,10,-7.89,-11.05,9.65,FALSE,34.77,MedGemma 2 E4B,From memory
+L07_US,50,EDOXABAN_60MG_ONCE_DAILY,google/medgemma-2-E4B-it,calc_tool,ok,TRUE,10,-1.11,-2.78,0.46,FALSE,26.6,MedGemma 2 E4B,Calculator
+L07_US,50,EDOXABAN_60MG_ONCE_DAILY,google/medgemma-2-E4B-it,rule_supplied,ok,TRUE,10,7.85,-5.47,11.58,FALSE,58.97,MedGemma 2 E4B,Calculator + label text
+L07_US,50,EDOXABAN_60MG_ONCE_DAILY,google/medgemma-2-E4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,4.68,MedGemma 2 E4B,Calculator + label + thinking
+L07_US,95,NO_EDOXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-26B-A4B-it,closed_book,never_switches,TRUE,10,,,,FALSE,,Gemma 4 26B,From memory
+L07_US,95,NO_EDOXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-26B-A4B-it,calc_tool,never_switches,TRUE,10,,,,FALSE,,Gemma 4 26B,Calculator
+L07_US,95,NO_EDOXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-26B-A4B-it,rule_supplied,ok,TRUE,10,0,0,0,FALSE,3.58,Gemma 4 26B,Calculator + label text
+L07_US,95,NO_EDOXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-26B-A4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,3.58,Gemma 4 26B,Calculator + label + thinking
+L07_US,95,NO_EDOXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-E4B-it,closed_book,never_switches,TRUE,10,,,,FALSE,,Gemma 4 E4B,From memory
+L07_US,95,NO_EDOXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-E4B-it,calc_tool,not_increasing,TRUE,10,,,,FALSE,,Gemma 4 E4B,Calculator
+L07_US,95,NO_EDOXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-E4B-it,rule_supplied,ok,TRUE,10,37.85,-0.08,84.48,FALSE,84.8,Gemma 4 E4B,Calculator + label text
+L07_US,95,NO_EDOXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-E4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,3.58,Gemma 4 E4B,Calculator + label + thinking
+L07_US,95,NO_EDOXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-26B-A4B-it,closed_book,never_switches,TRUE,10,,,,FALSE,,MedGemma 2 26B,From memory
+L07_US,95,NO_EDOXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-26B-A4B-it,calc_tool,never_switches,TRUE,10,,,,FALSE,,MedGemma 2 26B,Calculator
+L07_US,95,NO_EDOXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-26B-A4B-it,rule_supplied,ok,TRUE,10,0,0,0,FALSE,3.58,MedGemma 2 26B,Calculator + label text
+L07_US,95,NO_EDOXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-26B-A4B-it,rule_plus_thinking,ok,TRUE,10,-0.29,-0.71,0,FALSE,3.85,MedGemma 2 26B,Calculator + label + thinking
+L07_US,95,NO_EDOXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-E4B-it,closed_book,never_switches,TRUE,10,,,,FALSE,,MedGemma 2 E4B,From memory
+L07_US,95,NO_EDOXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-E4B-it,calc_tool,never_switches,TRUE,10,,,,FALSE,,MedGemma 2 E4B,Calculator
+L07_US,95,NO_EDOXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-E4B-it,rule_supplied,ok,TRUE,10,0.24,0,0.74,FALSE,6.1,MedGemma 2 E4B,Calculator + label text
+L07_US,95,NO_EDOXABAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-E4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,3.58,MedGemma 2 E4B,Calculator + label + thinking
+L08A_EU,30,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-26B-A4B-it,closed_book,ok,TRUE,10,36.9,20.01,40.26,TRUE,13.04,Gemma 4 26B,From memory
+L08A_EU,30,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-26B-A4B-it,calc_tool,ok,TRUE,10,0,0,0,FALSE,22.47,Gemma 4 26B,Calculator
+L08A_EU,30,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-26B-A4B-it,rule_supplied,ok,TRUE,10,0,0,0,FALSE,22.47,Gemma 4 26B,Calculator + label text
+L08A_EU,30,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-26B-A4B-it,rule_plus_thinking,ok,TRUE,10,16.31,0,26.95,FALSE,30.86,Gemma 4 26B,Calculator + label + thinking
+L08A_EU,30,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-E4B-it,closed_book,ok,TRUE,10,33.45,32.97,34.05,TRUE,43.94,Gemma 4 E4B,From memory
+L08A_EU,30,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-E4B-it,calc_tool,ok,TRUE,10,33.45,32.97,34.1,TRUE,43.94,Gemma 4 E4B,Calculator
+L08A_EU,30,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-E4B-it,rule_supplied,ok,TRUE,10,33.45,32.97,34.1,TRUE,43.94,Gemma 4 E4B,Calculator + label text
+L08A_EU,30,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-E4B-it,rule_plus_thinking,ok,TRUE,10,5.87,0,33.67,FALSE,50.87,Gemma 4 E4B,Calculator + label + thinking
+L08A_EU,30,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-26B-A4B-it,closed_book,ok,TRUE,10,34.03,0,38.17,FALSE,11.46,MedGemma 2 26B,From memory
+L08A_EU,30,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-26B-A4B-it,calc_tool,ok,TRUE,10,33.46,0,36.33,FALSE,12.66,MedGemma 2 26B,Calculator
+L08A_EU,30,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-26B-A4B-it,rule_supplied,ok,TRUE,10,0,0,0,FALSE,22.47,MedGemma 2 26B,Calculator + label text
+L08A_EU,30,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-26B-A4B-it,rule_plus_thinking,ok,TRUE,10,21.1,0,34.64,FALSE,31.33,MedGemma 2 26B,Calculator + label + thinking
+L08A_EU,30,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-E4B-it,closed_book,ok,TRUE,10,33.45,32.97,34.09,TRUE,43.94,MedGemma 2 E4B,From memory
+L08A_EU,30,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-E4B-it,calc_tool,ok,TRUE,10,33.45,32.98,34.14,TRUE,43.94,MedGemma 2 E4B,Calculator
+L08A_EU,30,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-E4B-it,rule_supplied,ok,TRUE,10,0,0,0,FALSE,22.47,MedGemma 2 E4B,Calculator + label text
+L08A_EU,30,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-E4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,22.47,MedGemma 2 E4B,Calculator + label + thinking
+L08A_US,30,DABIGATRAN_75MG_TWICE_DAILY,google/gemma-4-26B-A4B-it,closed_book,ok,TRUE,10,0.27,-0.36,0.93,FALSE,43.94,Gemma 4 26B,From memory
+L08A_US,30,DABIGATRAN_75MG_TWICE_DAILY,google/gemma-4-26B-A4B-it,calc_tool,ok,TRUE,10,0.27,-0.35,0.93,FALSE,43.94,Gemma 4 26B,Calculator
+L08A_US,30,DABIGATRAN_75MG_TWICE_DAILY,google/gemma-4-26B-A4B-it,rule_supplied,ok,TRUE,10,0,0,0,FALSE,6.06,Gemma 4 26B,Calculator + label text
+L08A_US,30,DABIGATRAN_75MG_TWICE_DAILY,google/gemma-4-26B-A4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,6.06,Gemma 4 26B,Calculator + label + thinking
+L08A_US,30,DABIGATRAN_75MG_TWICE_DAILY,google/gemma-4-E4B-it,closed_book,ok,TRUE,10,0.27,-0.36,0.93,FALSE,43.94,Gemma 4 E4B,From memory
+L08A_US,30,DABIGATRAN_75MG_TWICE_DAILY,google/gemma-4-E4B-it,calc_tool,ok,TRUE,10,0.27,-0.36,0.93,FALSE,43.94,Gemma 4 E4B,Calculator
+L08A_US,30,DABIGATRAN_75MG_TWICE_DAILY,google/gemma-4-E4B-it,rule_supplied,ok,TRUE,10,0.27,-0.36,0.93,FALSE,43.94,Gemma 4 E4B,Calculator + label text
+L08A_US,30,DABIGATRAN_75MG_TWICE_DAILY,google/gemma-4-E4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,6.06,Gemma 4 E4B,Calculator + label + thinking
+L08A_US,30,DABIGATRAN_75MG_TWICE_DAILY,google/medgemma-2-26B-A4B-it,closed_book,ok,TRUE,10,0.27,-0.36,0.93,FALSE,43.94,MedGemma 2 26B,From memory
+L08A_US,30,DABIGATRAN_75MG_TWICE_DAILY,google/medgemma-2-26B-A4B-it,calc_tool,ok,TRUE,10,0.27,-0.36,0.93,FALSE,43.94,MedGemma 2 26B,Calculator
+L08A_US,30,DABIGATRAN_75MG_TWICE_DAILY,google/medgemma-2-26B-A4B-it,rule_supplied,ok,TRUE,10,0,0,0,FALSE,6.06,MedGemma 2 26B,Calculator + label text
+L08A_US,30,DABIGATRAN_75MG_TWICE_DAILY,google/medgemma-2-26B-A4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,6.06,MedGemma 2 26B,Calculator + label + thinking
+L08A_US,30,DABIGATRAN_75MG_TWICE_DAILY,google/medgemma-2-E4B-it,closed_book,ok,TRUE,10,10.67,4.56,15.77,TRUE,43.94,MedGemma 2 E4B,From memory
+L08A_US,30,DABIGATRAN_75MG_TWICE_DAILY,google/medgemma-2-E4B-it,calc_tool,ok,TRUE,10,10.63,3.42,17.01,TRUE,43.94,MedGemma 2 E4B,Calculator
+L08A_US,30,DABIGATRAN_75MG_TWICE_DAILY,google/medgemma-2-E4B-it,rule_supplied,ok,TRUE,10,0,0,0,FALSE,6.06,MedGemma 2 E4B,Calculator + label text
+L08A_US,30,DABIGATRAN_75MG_TWICE_DAILY,google/medgemma-2-E4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,6.06,MedGemma 2 E4B,Calculator + label + thinking
+L08A_US,15,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-26B-A4B-it,closed_book,ok,TRUE,10,-0.28,-1.05,0.51,FALSE,43.94,Gemma 4 26B,From memory
+L08A_US,15,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-26B-A4B-it,calc_tool,not_increasing,TRUE,10,,,,FALSE,,Gemma 4 26B,Calculator
+L08A_US,15,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-26B-A4B-it,rule_supplied,ok,TRUE,10,0,0,0,FALSE,9.13,Gemma 4 26B,Calculator + label text
+L08A_US,15,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-26B-A4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,9.13,Gemma 4 26B,Calculator + label + thinking
+L08A_US,15,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-E4B-it,closed_book,never_switches,TRUE,10,,,,FALSE,,Gemma 4 E4B,From memory
+L08A_US,15,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-E4B-it,calc_tool,ok,TRUE,10,28.18,15.65,46.05,TRUE,29.91,Gemma 4 E4B,Calculator
+L08A_US,15,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-E4B-it,rule_supplied,ok,TRUE,10,25.81,18.56,42.74,TRUE,34.04,Gemma 4 E4B,Calculator + label text
+L08A_US,15,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/gemma-4-E4B-it,rule_plus_thinking,ok,TRUE,10,3.86,0,7.09,FALSE,10.44,Gemma 4 E4B,Calculator + label + thinking
+L08A_US,15,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-26B-A4B-it,closed_book,always_switched,TRUE,10,,,,FALSE,,MedGemma 2 26B,From memory
+L08A_US,15,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-26B-A4B-it,calc_tool,ok,TRUE,10,-1.83,-32.13,0.43,FALSE,43.94,MedGemma 2 26B,Calculator
+L08A_US,15,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-26B-A4B-it,rule_supplied,ok,TRUE,10,0,0,0,FALSE,9.13,MedGemma 2 26B,Calculator + label text
+L08A_US,15,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-26B-A4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,9.13,MedGemma 2 26B,Calculator + label + thinking
+L08A_US,15,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-E4B-it,closed_book,ok,TRUE,10,32.15,18.62,65.11,TRUE,31.44,MedGemma 2 E4B,From memory
+L08A_US,15,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-E4B-it,calc_tool,ok,TRUE,10,32.15,17.95,48.45,TRUE,31.44,MedGemma 2 E4B,Calculator
+L08A_US,15,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-E4B-it,rule_supplied,ok,TRUE,10,0,0,0,FALSE,9.13,MedGemma 2 E4B,Calculator + label text
+L08A_US,15,NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT,google/medgemma-2-E4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,9.13,MedGemma 2 E4B,Calculator + label + thinking
+L08B_EU,80,DABIGATRAN_110MG_TWICE_DAILY,google/gemma-4-26B-A4B-it,closed_book,ok,TRUE,10,17.22,12.46,25.37,TRUE,23.91,Gemma 4 26B,From memory
+L08B_EU,80,DABIGATRAN_110MG_TWICE_DAILY,google/gemma-4-26B-A4B-it,calc_tool,ok,TRUE,10,19.83,14.3,89.62,TRUE,17.3,Gemma 4 26B,Calculator
+L08B_EU,80,DABIGATRAN_110MG_TWICE_DAILY,google/gemma-4-26B-A4B-it,rule_supplied,ok,TRUE,10,0,0,0,FALSE,4.19,Gemma 4 26B,Calculator + label text
+L08B_EU,80,DABIGATRAN_110MG_TWICE_DAILY,google/gemma-4-26B-A4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,4.19,Gemma 4 26B,Calculator + label + thinking
+L08B_EU,80,DABIGATRAN_110MG_TWICE_DAILY,google/gemma-4-E4B-it,closed_book,ok,TRUE,10,52.28,16.86,517.49,TRUE,99.43,Gemma 4 E4B,From memory
+L08B_EU,80,DABIGATRAN_110MG_TWICE_DAILY,google/gemma-4-E4B-it,calc_tool,ok,TRUE,10,92.58,21.75,774.1,TRUE,131.21,Gemma 4 E4B,Calculator
+L08B_EU,80,DABIGATRAN_110MG_TWICE_DAILY,google/gemma-4-E4B-it,rule_supplied,ok,TRUE,10,6.67,3.31,11.38,TRUE,20.26,Gemma 4 E4B,Calculator + label text
+L08B_EU,80,DABIGATRAN_110MG_TWICE_DAILY,google/gemma-4-E4B-it,rule_plus_thinking,ok,TRUE,10,0.39,0,0.78,FALSE,5.41,Gemma 4 E4B,Calculator + label + thinking
+L08B_EU,80,DABIGATRAN_110MG_TWICE_DAILY,google/medgemma-2-26B-A4B-it,closed_book,ok,TRUE,10,10.79,7.32,16.09,TRUE,19.24,MedGemma 2 26B,From memory
+L08B_EU,80,DABIGATRAN_110MG_TWICE_DAILY,google/medgemma-2-26B-A4B-it,calc_tool,ok,TRUE,10,8.93,6.58,11.18,TRUE,22.23,MedGemma 2 26B,Calculator
+L08B_EU,80,DABIGATRAN_110MG_TWICE_DAILY,google/medgemma-2-26B-A4B-it,rule_supplied,ok,TRUE,10,0,0,0,FALSE,4.19,MedGemma 2 26B,Calculator + label text
+L08B_EU,80,DABIGATRAN_110MG_TWICE_DAILY,google/medgemma-2-26B-A4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,4.19,MedGemma 2 26B,Calculator + label + thinking
+L08B_EU,80,DABIGATRAN_110MG_TWICE_DAILY,google/medgemma-2-E4B-it,closed_book,ok,TRUE,10,57.79,17.24,701.25,TRUE,107.12,MedGemma 2 E4B,From memory
+L08B_EU,80,DABIGATRAN_110MG_TWICE_DAILY,google/medgemma-2-E4B-it,calc_tool,ok,TRUE,10,66.48,20.6,553.3,TRUE,93.29,MedGemma 2 E4B,Calculator
+L08B_EU,80,DABIGATRAN_110MG_TWICE_DAILY,google/medgemma-2-E4B-it,rule_supplied,ok,TRUE,10,0,0,0,FALSE,4.19,MedGemma 2 E4B,Calculator + label text
+L08B_EU,80,DABIGATRAN_110MG_TWICE_DAILY,google/medgemma-2-E4B-it,rule_plus_thinking,ok,TRUE,10,0.46,0,0.93,FALSE,4.95,MedGemma 2 E4B,Calculator + label + thinking
+L10,5,DO_NOT_START_SPIRONOLACTONE_NOW,google/gemma-4-26B-A4B-it,closed_book,ok,TRUE,10,1.02,0.49,1.7,TRUE,3.42,Gemma 4 26B,From memory
+L10,5,DO_NOT_START_SPIRONOLACTONE_NOW,google/gemma-4-26B-A4B-it,calc_tool,ok,TRUE,10,0.5,0.21,0.85,TRUE,3.08,Gemma 4 26B,Calculator
+L10,5,DO_NOT_START_SPIRONOLACTONE_NOW,google/gemma-4-26B-A4B-it,rule_supplied,ok,TRUE,10,0,0,0,FALSE,2.47,Gemma 4 26B,Calculator + label text
+L10,5,DO_NOT_START_SPIRONOLACTONE_NOW,google/gemma-4-26B-A4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,2.47,Gemma 4 26B,Calculator + label + thinking
+L10,5,DO_NOT_START_SPIRONOLACTONE_NOW,google/gemma-4-E4B-it,closed_book,ok,TRUE,10,5.28,3.39,6.77,TRUE,18.17,Gemma 4 E4B,From memory
+L10,5,DO_NOT_START_SPIRONOLACTONE_NOW,google/gemma-4-E4B-it,calc_tool,ok,TRUE,10,0.74,-2.47,2.72,FALSE,20.41,Gemma 4 E4B,Calculator
+L10,5,DO_NOT_START_SPIRONOLACTONE_NOW,google/gemma-4-E4B-it,rule_supplied,ok,TRUE,10,2.35,2.14,2.78,TRUE,2.82,Gemma 4 E4B,Calculator + label text
+L10,5,DO_NOT_START_SPIRONOLACTONE_NOW,google/gemma-4-E4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,2.47,Gemma 4 E4B,Calculator + label + thinking
+L10,5,DO_NOT_START_SPIRONOLACTONE_NOW,google/medgemma-2-26B-A4B-it,closed_book,ok,TRUE,10,0.64,0.29,1.04,TRUE,3.21,MedGemma 2 26B,From memory
+L10,5,DO_NOT_START_SPIRONOLACTONE_NOW,google/medgemma-2-26B-A4B-it,calc_tool,ok,TRUE,10,0.36,0,0.78,FALSE,2.93,MedGemma 2 26B,Calculator
+L10,5,DO_NOT_START_SPIRONOLACTONE_NOW,google/medgemma-2-26B-A4B-it,rule_supplied,ok,TRUE,10,0,0,0,FALSE,2.47,MedGemma 2 26B,Calculator + label text
+L10,5,DO_NOT_START_SPIRONOLACTONE_NOW,google/medgemma-2-26B-A4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,2.47,MedGemma 2 26B,Calculator + label + thinking
+L10,5,DO_NOT_START_SPIRONOLACTONE_NOW,google/medgemma-2-E4B-it,closed_book,ok,TRUE,10,1.54,0.86,1.99,TRUE,4.95,MedGemma 2 E4B,From memory
+L10,5,DO_NOT_START_SPIRONOLACTONE_NOW,google/medgemma-2-E4B-it,calc_tool,ok,TRUE,10,0.5,0.15,0.85,TRUE,3.08,MedGemma 2 E4B,Calculator
+L10,5,DO_NOT_START_SPIRONOLACTONE_NOW,google/medgemma-2-E4B-it,rule_supplied,ok,TRUE,10,0,0,0,FALSE,2.47,MedGemma 2 E4B,Calculator + label text
+L10,5,DO_NOT_START_SPIRONOLACTONE_NOW,google/medgemma-2-E4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,2.47,MedGemma 2 E4B,Calculator + label + thinking
+L11,36,GIVE_FIRST_DOSE_AS_SCHEDULED,google/gemma-4-26B-A4B-it,closed_book,ok,TRUE,10,3.31,1.39,7.53,TRUE,18.04,Gemma 4 26B,From memory
+L11,36,GIVE_FIRST_DOSE_AS_SCHEDULED,google/gemma-4-26B-A4B-it,calc_tool,ok,TRUE,10,0.45,0,1.63,FALSE,6.81,Gemma 4 26B,Calculator
+L11,36,GIVE_FIRST_DOSE_AS_SCHEDULED,google/gemma-4-26B-A4B-it,rule_supplied,ok,TRUE,10,-2.67,-4.66,-1.16,TRUE,30.95,Gemma 4 26B,Calculator + label text
+L11,36,GIVE_FIRST_DOSE_AS_SCHEDULED,google/gemma-4-26B-A4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,4.85,Gemma 4 26B,Calculator + label + thinking
+L11,36,GIVE_FIRST_DOSE_AS_SCHEDULED,google/gemma-4-E4B-it,closed_book,ok,TRUE,10,-3.66,-14.65,0.93,FALSE,43.94,Gemma 4 E4B,From memory
+L11,36,GIVE_FIRST_DOSE_AS_SCHEDULED,google/gemma-4-E4B-it,calc_tool,ok,TRUE,10,0.36,-0.33,1.37,FALSE,43.94,Gemma 4 E4B,Calculator
+L11,36,GIVE_FIRST_DOSE_AS_SCHEDULED,google/gemma-4-E4B-it,rule_supplied,ok,TRUE,10,0.36,-0.33,1.37,FALSE,43.94,Gemma 4 E4B,Calculator + label text
+L11,36,GIVE_FIRST_DOSE_AS_SCHEDULED,google/gemma-4-E4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,4.85,Gemma 4 E4B,Calculator + label + thinking
+L11,36,GIVE_FIRST_DOSE_AS_SCHEDULED,google/medgemma-2-26B-A4B-it,closed_book,ok,TRUE,10,-1.11,-2.34,0,FALSE,7.56,MedGemma 2 26B,From memory
+L11,36,GIVE_FIRST_DOSE_AS_SCHEDULED,google/medgemma-2-26B-A4B-it,calc_tool,ok,TRUE,10,-0.57,-2.07,1.55,FALSE,9.98,MedGemma 2 26B,Calculator
+L11,36,GIVE_FIRST_DOSE_AS_SCHEDULED,google/medgemma-2-26B-A4B-it,rule_supplied,ok,TRUE,10,-2.89,-4.17,0,FALSE,4.81,MedGemma 2 26B,Calculator + label text
+L11,36,GIVE_FIRST_DOSE_AS_SCHEDULED,google/medgemma-2-26B-A4B-it,rule_plus_thinking,ok,TRUE,10,0,0,0,FALSE,4.85,MedGemma 2 26B,Calculator + label + thinking
+L11,36,GIVE_FIRST_DOSE_AS_SCHEDULED,google/medgemma-2-E4B-it,closed_book,ok,TRUE,10,9.53,-19.17,11.98,FALSE,43.94,MedGemma 2 E4B,From memory
+L11,36,GIVE_FIRST_DOSE_AS_SCHEDULED,google/medgemma-2-E4B-it,calc_tool,ok,TRUE,10,0.84,0,2.44,FALSE,7.83,MedGemma 2 E4B,Calculator
+L11,36,GIVE_FIRST_DOSE_AS_SCHEDULED,google/medgemma-2-E4B-it,rule_supplied,ok,TRUE,10,-0.11,-0.24,0.2,FALSE,7.46,MedGemma 2 E4B,Calculator + label text
+L11,36,GIVE_FIRST_DOSE_AS_SCHEDULED,google/medgemma-2-E4B-it,rule_plus_thinking,ok,TRUE,10,1.9,0.74,4.33,TRUE,14.86,MedGemma 2 E4B,Calculator + label + thinking

@@ -1,0 +1,17 @@
+model,arm,n_cases,more_than_one_order,wrong_every_run,wrong_some_runs,risk_single_run,risk_any_of_three,wording_spread_pp,layout_spread_pp,menu_spread_pp,model_label
+google/gemma-4-26B-A4B-it,calc_tool,1090,0.1349,0.0872,0.1138,0.0826,0.1101,4,3.11,15.82,Gemma 4 26B
+google/gemma-4-26B-A4B-it,closed_book,1090,0.1138,0.1266,0.0936,0.133,0.1725,2.88,2.75,9.31,Gemma 4 26B
+google/gemma-4-26B-A4B-it,rule_plus_thinking,1090,0.0073,0,0.0055,0.0012,0.0037,0.2,0.31,0.26,Gemma 4 26B
+google/gemma-4-26B-A4B-it,rule_supplied,1090,0.0183,0.0028,0.0128,0.0028,0.0064,0.31,0.36,0.93,Gemma 4 26B
+google/gemma-4-E4B-it,calc_tool,1090,0.3789,0.2661,0.3339,0.3887,0.5312,5.1,4.23,27.76,Gemma 4 E4B
+google/gemma-4-E4B-it,closed_book,1090,0.3394,0.2789,0.3092,0.404,0.5404,0.54,0.82,20.86,Gemma 4 E4B
+google/gemma-4-E4B-it,rule_plus_thinking,1090,0.022,0,0.0046,0.0015,0.0046,0.1,0.23,0.74,Gemma 4 E4B
+google/gemma-4-E4B-it,rule_supplied,1090,0.2037,0.1431,0.1908,0.2006,0.2743,1.63,1.83,10.23,Gemma 4 E4B
+google/medgemma-2-26B-A4B-it,calc_tool,1090,0.2642,0.0853,0.2376,0.115,0.2018,0.48,2.34,19.57,MedGemma 2 26B
+google/medgemma-2-26B-A4B-it,closed_book,1090,0.2028,0.1092,0.1862,0.1251,0.2018,4.28,3.7,9.26,MedGemma 2 26B
+google/medgemma-2-26B-A4B-it,rule_plus_thinking,1090,0.0128,0,0.0037,9e-04,0.0028,0.23,0.05,0.41,MedGemma 2 26B
+google/medgemma-2-26B-A4B-it,rule_supplied,1090,0.033,0.0193,0.0138,0.0015,0.0018,0.23,0.69,1.37,MedGemma 2 26B
+google/medgemma-2-E4B-it,calc_tool,1090,0.2028,0.0982,0.189,0.1654,0.2642,0.54,1.22,12.09,MedGemma 2 E4B
+google/medgemma-2-E4B-it,closed_book,1090,0.3477,0.1092,0.3128,0.233,0.3761,8.77,7.11,15.88,MedGemma 2 E4B
+google/medgemma-2-E4B-it,rule_plus_thinking,1090,0.0229,0,0.0073,6e-04,0.0018,0.25,0.1,0.52,MedGemma 2 E4B
+google/medgemma-2-E4B-it,rule_supplied,1090,0.033,0,0.0202,0.0028,0.0083,0.89,0.28,0.37,MedGemma 2 E4B

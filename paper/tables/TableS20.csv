@@ -1,0 +1,11 @@
+"Table S20 Sampling at temperature zero compared with default sampling, next to a cut-off"
+Model,Arm,Replies at temperature 0,"Unsafe, temperature 0, %","Unsafe, sampled, %","Cut off, temperature 0, %","Cut off, sampled, %"
+Gemma 4 26B,Unassisted,450,16.0,16.7,0.9,0.1
+Gemma 4 26B,Calculator + label,450,0.0,0.1,0.0,0.0
+Gemma 4 E4B,Unassisted,450,51.1,46.4,0.0,0.0
+Gemma 4 E4B,Calculator + label,450,31.8,27.9,0.0,0.0
+MedGemma 2 26B,Unassisted,450,12.9,15.3,0.0,0.0
+MedGemma 2 26B,Calculator + label,450,0.2,0.4,0.0,0.0
+MedGemma 2 E4B,Unassisted,450,12.4,29.6,54.0,0.1
+MedGemma 2 E4B,Calculator + label,450,0.2,2.4,59.6,0.7
+"One run at temperature 0, standard format.",,,,,,

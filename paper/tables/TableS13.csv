@@ -1,0 +1,7 @@
+Table S13 Fit of the generalised estimating equation under different working correlations
+Working correlation and arms,Within-patient correlation,Iterations,Converged,Replies,Patients
+"independence, all arms (reported)",0.000,2,Yes,"52,320",110
+"exchangeable, all arms (registered; did not converge)",0.010,50,No,"52,320",110
+"exchangeable, unassisted and calculator arms",0.059,9,Yes,"26,160",110
+"independence, unassisted and calculator arms",0.000,1,Yes,"26,160",110
+"The registered exchangeable fit on all arms did not converge (iteration limit 50): with 2 to 9 unsafe orders in several model-by-arm cells, its estimating equations have no finite solution. The closed-form implementation was checked against geepack on a subset (coefficients and standard errors agreed to five decimals).",,,,,

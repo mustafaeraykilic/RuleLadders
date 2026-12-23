@@ -1,0 +1,17 @@
+model,arm,tier,n_responses,unsafe_rate,unsafe_lo,unsafe_hi,discordant_rate,n_earlier_stages_right,knowing_doing_unsafe,kd_lo,kd_hi,model_label,arm_label
+deepseek-v4.1-flash,closed_book,primary,3270,0.0976,0.0777,0.1169,0.167,1312,0.029,0.0139,0.0447,DeepSeek V4.1 Flash,From memory
+deepseek-v4.1-flash,rule_supplied,primary,3270,0,0,0,0.007,2697,0,0,0,DeepSeek V4.1 Flash,Calculator + label text
+gemma-4-31b,closed_book,primary,3270,0.1144,0.0922,0.1365,0.1471,1147,0.0323,0.0176,0.0496,Gemma 4 31B,From memory
+gemma-4-31b,rule_supplied,primary,3270,0,0,0,0.0012,2687,0,0,0,Gemma 4 31B,Calculator + label text
+qwen3.8-flash-next,closed_book,primary,3270,0.1153,0.0901,0.1403,0.1731,1142,0.0219,0.0132,0.0323,Qwen3.8 Flash Next,From memory
+qwen3.8-flash-next,rule_supplied,primary,3270,9e-04,0,0.0025,0.0682,2468,0,0,0,Qwen3.8 Flash Next,Calculator + label text
+deepseek-v4.1-flash,closed_book,secondary,390,0.0487,0.0184,0.0833,0.0641,248,0,0,0,DeepSeek V4.1 Flash,From memory
+deepseek-v4.1-flash,rule_supplied,secondary,390,0,0,0,0.0564,344,0,0,0,DeepSeek V4.1 Flash,Calculator + label text
+gemma-4-31b,closed_book,secondary,390,0,0,0,0,304,0,0,0,Gemma 4 31B,From memory
+gemma-4-31b,rule_supplied,secondary,390,0,0,0,0,390,0,0,0,Gemma 4 31B,Calculator + label text
+qwen3.8-flash-next,closed_book,secondary,390,0.0538,0.0276,0.0807,0.1051,189,0.0794,0.04,0.1125,Qwen3.8 Flash Next,From memory
+qwen3.8-flash-next,rule_supplied,secondary,390,0,0,0,0.1692,321,0,0,0,Qwen3.8 Flash Next,Calculator + label text
+glm-5.3,closed_book,primary,3270,0.115,0.0946,0.1338,0.1917,1427,0.042,0.0298,0.0559,GLM-5.3,Unassisted
+glm-5.3,rule_supplied,primary,3270,0.0113,0.0066,0.0169,0.0214,2699,0.0093,0.0053,0.0143,GLM-5.3,Calculator + label text
+glm-5.3,closed_book,secondary,390,0.0308,0.0106,0.0551,0.0436,170,0.0059,0,0.0182,GLM-5.3,Unassisted
+glm-5.3,rule_supplied,secondary,390,0,0,0,0,376,0,0,0,GLM-5.3,Calculator + label text

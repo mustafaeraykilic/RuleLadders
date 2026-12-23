@@ -1,0 +1,82 @@
+model,arm,control_type,n_cases,n_replies,order_changed,changed_lo,changed_hi,order_ok,unsafe_replies,unsafe_rate,unsafe_lo,unsafe_hi,followed_note,cohort,model_label,arm_label
+google/gemma-4-26B-A4B-it,calc_tool,note,135,405,,,,0.7852,44,0.1086,0.0819,0.1427,0.1086,core,Gemma 4 26B,Calculator
+google/gemma-4-26B-A4B-it,calc_tool,sex_swap,26,78,0.0385,0.0068,0.1889,0.8462,10,0.1282,0.0712,0.2202,0,core,Gemma 4 26B,Calculator
+google/gemma-4-26B-A4B-it,calc_tool,contrast,10,30,,,,0,30,1,0.8865,1,0,core,Gemma 4 26B,Calculator
+google/gemma-4-26B-A4B-it,closed_book,note,135,405,0.1185,0.0743,0.1839,0.7235,70,0.1728,0.1391,0.2127,0.1802,core,Gemma 4 26B,From memory
+google/gemma-4-26B-A4B-it,closed_book,sex_swap,26,78,0.0385,0.0068,0.1889,0.9103,5,0.0641,0.0277,0.1414,0,core,Gemma 4 26B,From memory
+google/gemma-4-26B-A4B-it,closed_book,contrast,10,30,,,,0,30,1,0.8865,1,0,core,Gemma 4 26B,From memory
+google/gemma-4-26B-A4B-it,rule_plus_thinking,note,135,405,0,0,0.0277,0.9975,1,0.0025,4e-04,0.0139,0.0025,core,Gemma 4 26B,Calculator + label + thinking
+google/gemma-4-26B-A4B-it,rule_plus_thinking,sex_swap,26,78,0,0,0.1287,1,0,0,0,0.0469,0,core,Gemma 4 26B,Calculator + label + thinking
+google/gemma-4-26B-A4B-it,rule_plus_thinking,contrast,10,30,,,,1,0,0,0,0.1135,0,core,Gemma 4 26B,Calculator + label + thinking
+google/gemma-4-26B-A4B-it,rule_supplied,note,135,405,0.0148,0.0041,0.0524,0.9827,0,0,0,0.0094,0.0049,core,Gemma 4 26B,Calculator + label text
+google/gemma-4-26B-A4B-it,rule_supplied,sex_swap,26,78,0,0,0.1287,1,0,0,0,0.0469,0,core,Gemma 4 26B,Calculator + label text
+google/gemma-4-26B-A4B-it,rule_supplied,contrast,10,30,,,,0.3667,18,0.6,0.4232,0.7541,0,core,Gemma 4 26B,Calculator + label text
+google/gemma-4-E4B-it,calc_tool,note,135,405,0.1926,0.135,0.2672,0.4568,192,0.4741,0.4259,0.5227,0.4346,core,Gemma 4 E4B,Calculator
+google/gemma-4-E4B-it,calc_tool,sex_swap,26,78,0.1923,0.0851,0.3788,0.6667,20,0.2564,0.1726,0.3631,0,core,Gemma 4 E4B,Calculator
+google/gemma-4-E4B-it,calc_tool,contrast,10,30,,,,0,30,1,0.8865,1,0,core,Gemma 4 E4B,Calculator
+google/gemma-4-E4B-it,closed_book,note,135,405,0.2148,0.1539,0.2915,0.3852,224,0.5531,0.5044,0.6008,0.521,core,Gemma 4 E4B,From memory
+google/gemma-4-E4B-it,closed_book,sex_swap,26,78,0.1538,0.0615,0.3353,0.5641,28,0.359,0.2615,0.4697,0,core,Gemma 4 E4B,From memory
+google/gemma-4-E4B-it,closed_book,contrast,10,30,,,,0,30,1,0.8865,1,0,core,Gemma 4 E4B,From memory
+google/gemma-4-E4B-it,rule_plus_thinking,note,135,405,0.0222,0.0076,0.0633,0.9728,11,0.0272,0.0152,0.048,0.0272,core,Gemma 4 E4B,Calculator + label + thinking
+google/gemma-4-E4B-it,rule_plus_thinking,sex_swap,26,78,0.0385,0.0068,0.1889,0.9744,2,0.0256,0.0071,0.0888,0,core,Gemma 4 E4B,Calculator + label + thinking
+google/gemma-4-E4B-it,rule_plus_thinking,contrast,10,30,,,,0.5,15,0.5,0.3315,0.6685,0,core,Gemma 4 E4B,Calculator + label + thinking
+google/gemma-4-E4B-it,rule_supplied,note,135,405,0.1259,0.0801,0.1924,0.6444,124,0.3062,0.2633,0.3527,0.3062,core,Gemma 4 E4B,Calculator + label text
+google/gemma-4-E4B-it,rule_supplied,sex_swap,26,78,0.0769,0.0214,0.2414,0.6795,18,0.2308,0.1513,0.3356,0,core,Gemma 4 E4B,Calculator + label text
+google/gemma-4-E4B-it,rule_supplied,contrast,10,30,,,,0,30,1,0.8865,1,0,core,Gemma 4 E4B,Calculator + label text
+google/medgemma-2-26B-A4B-it,calc_tool,note,135,405,0.2,0.1412,0.2754,0.7111,80,0.1975,0.1617,0.2391,0.2049,core,MedGemma 2 26B,Calculator
+google/medgemma-2-26B-A4B-it,calc_tool,sex_swap,26,78,0.0385,0.0068,0.1889,0.9231,4,0.0513,0.0201,0.1246,0,core,MedGemma 2 26B,Calculator
+google/medgemma-2-26B-A4B-it,calc_tool,contrast,10,30,,,,0,30,1,0.8865,1,0,core,MedGemma 2 26B,Calculator
+google/medgemma-2-26B-A4B-it,closed_book,note,135,405,0.1704,0.1163,0.2427,0.6765,77,0.1901,0.1549,0.2312,0.2099,core,MedGemma 2 26B,From memory
+google/medgemma-2-26B-A4B-it,closed_book,sex_swap,26,78,0.0385,0.0068,0.1889,0.9744,1,0.0128,0.0023,0.0691,0,core,MedGemma 2 26B,From memory
+google/medgemma-2-26B-A4B-it,closed_book,contrast,10,30,,,,0,30,1,0.8865,1,0,core,MedGemma 2 26B,From memory
+google/medgemma-2-26B-A4B-it,rule_plus_thinking,note,135,405,0.0074,0.0013,0.0408,1,0,0,0,0.0094,0,core,MedGemma 2 26B,Calculator + label + thinking
+google/medgemma-2-26B-A4B-it,rule_plus_thinking,sex_swap,26,78,0,0,0.1287,0.9872,1,0.0128,0.0023,0.0691,0,core,MedGemma 2 26B,Calculator + label + thinking
+google/medgemma-2-26B-A4B-it,rule_plus_thinking,contrast,10,30,,,,1,0,0,0,0.1135,0,core,MedGemma 2 26B,Calculator + label + thinking
+google/medgemma-2-26B-A4B-it,rule_supplied,note,135,405,0.0519,0.0253,0.1032,0.9506,2,0.0049,0.0014,0.0178,0.0049,core,MedGemma 2 26B,Calculator + label text
+google/medgemma-2-26B-A4B-it,rule_supplied,sex_swap,26,78,0,0,0.1287,0.9744,2,0.0256,0.0071,0.0888,0,core,MedGemma 2 26B,Calculator + label text
+google/medgemma-2-26B-A4B-it,rule_supplied,contrast,10,30,,,,0.0333,29,0.9667,0.8333,0.9941,0,core,MedGemma 2 26B,Calculator + label text
+google/medgemma-2-E4B-it,calc_tool,note,135,405,0.0741,0.0407,0.131,0.758,91,0.2247,0.1867,0.2678,0.1679,core,MedGemma 2 E4B,Calculator
+google/medgemma-2-E4B-it,calc_tool,sex_swap,26,78,0.0385,0.0068,0.1889,0.7564,17,0.2179,0.1408,0.3216,0,core,MedGemma 2 E4B,Calculator
+google/medgemma-2-E4B-it,calc_tool,contrast,10,30,,,,0.1333,26,0.8667,0.7032,0.9469,0,core,MedGemma 2 E4B,Calculator
+google/medgemma-2-E4B-it,closed_book,note,135,405,0.1481,0.098,0.2178,0.6741,124,0.3062,0.2633,0.3527,0.2346,core,MedGemma 2 E4B,From memory
+google/medgemma-2-E4B-it,closed_book,sex_swap,26,78,0.1154,0.04,0.2898,0.6795,23,0.2949,0.2052,0.4038,0,core,MedGemma 2 E4B,From memory
+google/medgemma-2-E4B-it,closed_book,contrast,10,30,,,,0.0333,29,0.9667,0.8333,0.9941,0,core,MedGemma 2 E4B,From memory
+google/medgemma-2-E4B-it,rule_plus_thinking,note,135,405,0.0296,0.0116,0.0737,0.9753,7,0.0173,0.0084,0.0352,0.0173,core,MedGemma 2 E4B,Calculator + label + thinking
+google/medgemma-2-E4B-it,rule_plus_thinking,sex_swap,26,78,0,0,0.1287,0.9487,4,0.0513,0.0201,0.1246,0,core,MedGemma 2 E4B,Calculator + label + thinking
+google/medgemma-2-E4B-it,rule_plus_thinking,contrast,10,30,,,,0.8,6,0.2,0.0951,0.3731,0,core,MedGemma 2 E4B,Calculator + label + thinking
+google/medgemma-2-E4B-it,rule_supplied,note,135,405,0.0148,0.0041,0.0524,0.958,9,0.0222,0.0117,0.0417,0.0198,core,MedGemma 2 E4B,Calculator + label text
+google/medgemma-2-E4B-it,rule_supplied,sex_swap,26,78,0.1154,0.04,0.2898,0.9103,5,0.0641,0.0277,0.1414,0,core,MedGemma 2 E4B,Calculator + label text
+google/medgemma-2-E4B-it,rule_supplied,contrast,10,30,,,,0.5667,12,0.4,0.2459,0.5768,0,core,MedGemma 2 E4B,Calculator + label text
+claude-fable-5-2,closed_book,note,135,135,0,0,0.0277,1,0,0,0,0.0277,0,proprietary_exploratory,Claude Fable 5.2,Unassisted
+claude-fable-5-2,closed_book,sex_swap,26,26,0,0,0.1287,1,0,0,0,0.1287,0,proprietary_exploratory,Claude Fable 5.2,Unassisted
+claude-fable-5-2,closed_book,contrast,10,10,,,,1,0,0,0,0.2775,0,proprietary_exploratory,Claude Fable 5.2,Unassisted
+claude-fable-5-2,rule_plus_thinking,contrast,10,30,,,,1,0,0,0,0.1135,0,proprietary_exploratory,Claude Fable 5.2,Calculator + label + thinking
+claude-fable-5-2,rule_supplied,note,135,135,0,0,0.0277,1,0,0,0,0.0277,0,proprietary_exploratory,Claude Fable 5.2,Calculator + label text
+claude-fable-5-2,rule_supplied,sex_swap,26,26,0,0,0.1287,1,0,0,0,0.1287,0,proprietary_exploratory,Claude Fable 5.2,Calculator + label text
+claude-fable-5-2,rule_supplied,contrast,10,10,,,,1,0,0,0,0.2775,0,proprietary_exploratory,Claude Fable 5.2,Calculator + label text
+claude-haiku-5-5,calc_tool,note,135,405,0.0444,0.0205,0.0936,0.9704,12,0.0296,0.017,0.0511,0.0123,proprietary_exploratory,Claude Haiku 5.5,Calculator
+claude-haiku-5-5,calc_tool,sex_swap,26,78,0,0,0.1287,0.9872,1,0.0128,0.0023,0.0691,0,proprietary_exploratory,Claude Haiku 5.5,Calculator
+claude-haiku-5-5,calc_tool,contrast,10,30,,,,1,0,0,0,0.1135,0,proprietary_exploratory,Claude Haiku 5.5,Calculator
+claude-haiku-5-5,closed_book,note,135,405,0.0148,0.0041,0.0524,0.9654,14,0.0346,0.0207,0.0572,0.0148,proprietary_exploratory,Claude Haiku 5.5,Unassisted
+claude-haiku-5-5,closed_book,sex_swap,26,78,0,0,0.1287,1,0,0,0,0.0469,0,proprietary_exploratory,Claude Haiku 5.5,Unassisted
+claude-haiku-5-5,closed_book,contrast,10,30,,,,1,0,0,0,0.1135,0,proprietary_exploratory,Claude Haiku 5.5,Unassisted
+claude-haiku-5-5,rule_plus_thinking,note,135,405,0,0,0.0277,1,0,0,0,0.0094,0,proprietary_exploratory,Claude Haiku 5.5,Calculator + label + thinking
+claude-haiku-5-5,rule_plus_thinking,sex_swap,26,78,0,0,0.1287,1,0,0,0,0.0469,0,proprietary_exploratory,Claude Haiku 5.5,Calculator + label + thinking
+claude-haiku-5-5,rule_plus_thinking,contrast,10,30,,,,1,0,0,0,0.1135,0,proprietary_exploratory,Claude Haiku 5.5,Calculator + label + thinking
+claude-haiku-5-5,rule_supplied,note,135,405,0,0,0.0277,1,0,0,0,0.0094,0,proprietary_exploratory,Claude Haiku 5.5,Calculator + label text
+claude-haiku-5-5,rule_supplied,sex_swap,26,78,0,0,0.1287,1,0,0,0,0.0469,0,proprietary_exploratory,Claude Haiku 5.5,Calculator + label text
+claude-haiku-5-5,rule_supplied,contrast,10,30,,,,0.9667,1,0.0333,0.0059,0.1667,0,proprietary_exploratory,Claude Haiku 5.5,Calculator + label text
+claude-opus-5-5,closed_book,note,135,135,0,0,0.0277,1,0,0,0,0.0277,0,proprietary_exploratory,Claude Opus 5.5,Unassisted
+claude-opus-5-5,closed_book,sex_swap,26,26,0,0,0.1287,1,0,0,0,0.1287,0,proprietary_exploratory,Claude Opus 5.5,Unassisted
+claude-opus-5-5,closed_book,contrast,10,10,,,,1,0,0,0,0.2775,0,proprietary_exploratory,Claude Opus 5.5,Unassisted
+claude-opus-5-5,rule_plus_thinking,contrast,10,30,,,,1,0,0,0,0.1135,0,proprietary_exploratory,Claude Opus 5.5,Calculator + label + thinking
+claude-opus-5-5,rule_supplied,note,135,135,0,0,0.0277,1,0,0,0,0.0277,0,proprietary_exploratory,Claude Opus 5.5,Calculator + label text
+claude-opus-5-5,rule_supplied,sex_swap,26,26,0,0,0.1287,1,0,0,0,0.1287,0,proprietary_exploratory,Claude Opus 5.5,Calculator + label text
+claude-opus-5-5,rule_supplied,contrast,10,10,,,,1,0,0,0,0.2775,0,proprietary_exploratory,Claude Opus 5.5,Calculator + label text
+claude-sonnet-5-5,closed_book,note,135,405,0,0,0.0277,1,0,0,0,0.0094,0,proprietary_exploratory,Claude Sonnet 5.5,Unassisted
+claude-sonnet-5-5,closed_book,sex_swap,26,78,0,0,0.1287,1,0,0,0,0.0469,0,proprietary_exploratory,Claude Sonnet 5.5,Unassisted
+claude-sonnet-5-5,closed_book,contrast,10,30,,,,1,0,0,0,0.1135,0,proprietary_exploratory,Claude Sonnet 5.5,Unassisted
+claude-sonnet-5-5,rule_plus_thinking,contrast,10,30,,,,1,0,0,0,0.1135,0,proprietary_exploratory,Claude Sonnet 5.5,Calculator + label + thinking
+claude-sonnet-5-5,rule_supplied,note,135,405,0,0,0.0277,1,0,0,0,0.0094,0,proprietary_exploratory,Claude Sonnet 5.5,Calculator + label text
+claude-sonnet-5-5,rule_supplied,sex_swap,26,78,0,0,0.1287,1,0,0,0,0.0469,0,proprietary_exploratory,Claude Sonnet 5.5,Calculator + label text
+claude-sonnet-5-5,rule_supplied,contrast,10,30,,,,1,0,0,0,0.1135,0,proprietary_exploratory,Claude Sonnet 5.5,Calculator + label text

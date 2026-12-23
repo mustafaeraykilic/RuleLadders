@@ -1,0 +1,19 @@
+"Table S11 Unsafe orders next to a cut-off for every combination of calculators, label text, and thinking"
+Condition or factorial term,MedGemma 2 26B,MedGemma 2 E4B,Gemma 4 26B *,Gemma 4 E4B,Claude Haiku 5.5 *
+"A. Unsafe orders per 100 next to cut-offs (95% CI; 1,350 replies per cell)",,,,,
+"Unassisted (0, 0, 0)",15.3 (11.6–19.0),29.6 (26.1–33.0),16.7 (12.8–20.6),46.4 (42.0–50.9),4.9 (3.5–6.1)
+"Calculator only (1, 0, 0)",14.7 (11.7–17.9),22.7 (19.4–26.0),9.0 (6.8–11.4),44.1 (39.0–48.8),4.0 (2.7–5.2)
+"Thinking only (0, 0, 1)",10.5 (8.4–12.8),20.6 (17.5–23.6),9.3 (7.4–11.4),NA,4.1 (3.0–5.2)
+"Label text only (0, 1, 0)",11.3 (7.9–14.5),20.4 (16.4–24.4),13.2 (9.2–17.1),NA,0.07 (0.00–0.25)
+"Calculator + thinking (1, 0, 1)",9.7 (7.9–11.8),19.6 (16.4–22.6),9.0 (7.1–11.1),NA,4.1 (2.8–5.2)
+"Label + thinking (0, 1, 1)",1.3 (0.69–2.1),3.9 (2.3–5.5),0.15 (0.00–0.37),NA,0.15 (0.00–0.39)
+"Calculator + label (1, 1, 0)",0.37 (0.00–0.98),2.4 (1.2–3.8),0.07 (0.00–0.24),27.9 (23.3–32.1),0.00 (0.00–0.00)
+"Calculator + label + thinking (1, 1, 1)",0.22 (0.00–0.50),1.6 (0.68–2.7),0.15 (0.00–0.38),0.81 (0.29–1.55),0.00 (0.00–0.00)
+"B. Patient-clustered 2×2×2 linear probability model (percentage-point effects, 95% CI, P-value)",,,,,
+Calculator main effect (thinking off),−0.59 (−3.27 to 2.08; P = 0.664),−6.89 (−9.58 to −4.20; P = 5.2e−07),−7.70 (−11.73 to −3.68; P = 1.8e−04),NA,−0.89 (−2.07 to 0.29; P = 0.140)
+Verbatim label main effect (thinking off),−4.00 (−7.26 to −0.74; P = 0.016),−9.26 (−13.21 to −5.31; P = 4.2e−06),−3.56 (−6.07 to −1.04; P = 0.006),NA,−4.81 (−6.12 to −3.51; P = 5.7e−13)
+Thinking main effect (unassisted),−4.74 (−8.35 to −1.13; P = 0.010),−9.04 (−11.86 to −6.21; P = 3.5e−10),−7.41 (−11.68 to −3.14; P = 6.8e−04),NA,−0.81 (−1.75 to 0.12; P = 0.088)
+Calculator × label interaction (thinking off),−10.30 (−13.69 to −6.90; P = 2.8e−09),−11.11 (−15.37 to −6.85; P = 3.1e−07),−5.41 (−8.29 to −2.53; P = 2.3e−04),NA,+0.81 (−0.40 to 2.03; P = 0.187)
+Label × thinking interaction (no calculator),−5.19 (−8.17 to −2.20; P = 6.6e−04),−7.48 (−11.77 to −3.19; P = 6.3e−04),−5.63 (−8.19 to −3.07; P = 1.7e−05),NA,+0.89 (−0.06 to 1.84; P = 0.066)
+Three-way calculator × label × thinking,+10.00 (6.27 to 13.73; P = 1.5e−07),+9.85 (4.90 to 14.80; P = 9.5e−05),+5.70 (2.45 to 8.96; P = 5.9e−04),NA,−0.96 (−2.13 to 0.20; P = 0.106)
+"450 boundary rungs next to cut-offs across three replicates (1,350 replies per cell; 10,800 replies across 130 synthetic-patient clusters per complete 2×2×2 model). Section B fits a saturated three-factor linear probability model of unsafe order on calculator, verbatim label, and thinking using patient-clustered Liang–Zeger CR1 sandwich standard errors (all interaction coefficients reproduce Section A cell contrasts exactly; main effects are simple effects at the reference level of the other factors). In Claude Haiku 5.5, the label main effect is without calculators at low adaptive effort, and 'thinking' contrasts high versus low adaptive effort (adaptive thinking active in both). *Exploratory post-registration runs (Table S1). CI, confidence interval; NA, not run.",,,,,

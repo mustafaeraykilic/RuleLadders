@@ -1,0 +1,23 @@
+"Table S14 Cases whose most frequent order changed between safe and unsafe, by level of assistance and by model"
+Comparison,Model,From → to,Cases,Safe → unsafe,Unsafe → safe,"P, exact McNemar"
+arm step,Gemma 4 26B,Unassisted → Calculator,"1,090",36,86,6.9e-06
+arm step,Gemma 4 26B,Calculator → Calculator + label,"1,090",2,92,4.5e-25
+arm step,Gemma 4 26B,Calculator + label → Calculator + label + thinking,"1,090",0,2,0.5
+arm step,Gemma 4 E4B,Unassisted → Calculator,"1,090",90,94,0.83
+arm step,Gemma 4 E4B,Calculator → Calculator + label,"1,090",95,303,2.1e-26
+arm step,Gemma 4 E4B,Calculator + label → Calculator + label + thinking,"1,090",0,220,1.2e-66
+arm step,MedGemma 2 26B,Unassisted → Calculator,"1,090",44,55,0.31
+arm step,MedGemma 2 26B,Calculator → Calculator + label,"1,090",2,106,3.6e-29
+arm step,MedGemma 2 26B,Calculator + label → Calculator + label + thinking,"1,090",0,2,0.5
+arm step,MedGemma 2 E4B,Unassisted → Calculator,"1,090",30,118,1.5e-13
+arm step,MedGemma 2 E4B,Calculator → Calculator + label,"1,090",0,150,1.4e-45
+arm step,MedGemma 2 E4B,Calculator + label → Calculator + label + thinking,"1,090",0,0,1
+base to medical,Gemma 4 26B → MedGemma 2 26B,Unassisted → Unassisted,"1,090",29,54,0.008
+base to medical,Gemma 4 26B → MedGemma 2 26B,Calculator → Calculator,"1,090",50,36,0.16
+base to medical,Gemma 4 26B → MedGemma 2 26B,Calculator + label → Calculator + label,"1,090",2,2,1
+base to medical,Gemma 4 26B → MedGemma 2 26B,Calculator + label + thinking → Calculator + label + thinking,"1,090",0,0,1
+base to medical,Gemma 4 E4B → MedGemma 2 E4B,Unassisted → Unassisted,"1,090",31,225,1.7e-37
+base to medical,Gemma 4 E4B → MedGemma 2 E4B,Calculator → Calculator,"1,090",13,291,1.5e-69
+base to medical,Gemma 4 E4B → MedGemma 2 E4B,Calculator + label → Calculator + label,"1,090",0,220,1.2e-66
+base to medical,Gemma 4 E4B → MedGemma 2 E4B,Calculator + label + thinking → Calculator + label + thinking,"1,090",0,0,1
+Primary-tier cases; the majority order of the three runs was used for each case.,,,,,,

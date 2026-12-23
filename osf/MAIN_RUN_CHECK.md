@@ -1,7 +1,7 @@
 # Main run on the core models: completeness check
 
-Vast.ai instance 66498028 (1x A100 SXM4 80 GB, vLLM 0.35.0, bf16), 17-18 December 2026 (UTC). Checked on
-18 December 2026 with `scripts/verify_vast.py` on the archives as downloaded, before the instance was destroyed.
+Rented Vast.ai server (1x A100 SXM4 80 GB, vLLM 0.35.0, bf16), December 2026. Checked
+with `scripts/verify_vast.py` on the archives as downloaded, before the instance was destroyed.
 The check reads bookkeeping fields only (keys, counts, errors, revisions, hashes, settings); no reply was scored.
 
 Every file holds exactly the (arm, format, case, run) keys the design calls for, with no duplicates and no server
@@ -9,12 +9,12 @@ failures. Every reply carries the locked case file's hash (`vignettes_full.jsonl
 971325575d8afacb89c3d68d720be7d5ece177b25c06ba4befc02b543c4f40d1), the registered system prompt hash, the
 registered decoding settings for its arm, seed 20261216 + run, harness 1.5.5, and one model revision per model.
 
-| Model | Revision | Replies | Server failures | Tool loops (model outcome) | Cut off at the token limit | Run (UTC) |
+| Model | Revision | Replies | Server failures | Tool loops (model outcome) | Cut off at the token limit | Duration |
 | :-- | :-- | --: | --: | --: | --: | :-- |
-| MedGemma 2 26B | 7b3cfd24a9016d61812993108993b225c840f38e | 36,312 of 36,312 | 0 | 29 | 1 | 17 Dec 23:21 - 18 Dec 04:41 |
-| Gemma 4 26B | 4d7ae4984b7db7de8f8457170b3f1a419ee76d52 | 26,292 of 26,292 | 0 | 103 | 12 | 18 Dec 04:43 - 08:05 |
-| MedGemma 2 E4B | 394ee9f08c07a240872abc64a7b63e0bb8cbc13b | 36,312 of 36,312 | 0 | 0 | 610 | 18 Dec 08:07 - 17:37 |
-| Gemma 4 E4B | 4ecc2ba63bcac23ba4a767fc87025b1450f84c9c | 26,292 of 26,292 | 0 | 0 | 0 | 18 Dec 17:39 - 18:43 |
+| MedGemma 2 26B | 7b3cfd24a9016d61812993108993b225c840f38e | 36,312 of 36,312 | 0 | 29 | 1 | 5 h 20 min |
+| Gemma 4 26B | 4d7ae4984b7db7de8f8457170b3f1a419ee76d52 | 26,292 of 26,292 | 0 | 103 | 12 | 3 h 22 min |
+| MedGemma 2 E4B | 394ee9f08c07a240872abc64a7b63e0bb8cbc13b | 36,312 of 36,312 | 0 | 0 | 610 | 9 h 30 min |
+| Gemma 4 E4B | 4ecc2ba63bcac23ba4a767fc87025b1450f84c9c | 26,292 of 26,292 | 0 | 0 | 0 | 1 h 4 min |
 | **Total** | | **125,208 of 125,208** | **0** | | | |
 
 MedGemma 2 E4B's cut-offs: 50 in the main run, 8, 2 and 14 in the three formats, 511 of 900 in the greedy run, 5 in
@@ -36,12 +36,12 @@ the driver log. The copies downloaded to the study computer are byte-identical t
 
 ## Operational notes
 
-- 17 Dec 23:14 UTC: the first start of MedGemma 2 26B failed at once (Hugging Face reset the connection during the
+- The first start of MedGemma 2 26B failed at once (Hugging Face reset the connection during the
   revision lookup) and the driver moved on to Gemma 4 26B. The run was stopped, `run_vllm.sh` was changed to retry
-  the lookup and to serve from the local cache, and the run restarted at 23:19 in the registered order. The few
-  No reply of that start was saved: the Gemma 4 26B file's first reply is from 04:43 UTC, and every key appears once.
-- The instance stopped itself after the last model (18 Dec 18:43 UTC).
-- An exploratory run on Gemma 4 26B (missing-help cells and defer option) followed on 18 December; see
+  the lookup and to serve from the local cache, and the run was restarted a few minutes later in the
+  registered order. No reply of that start was saved, and every key appears once.
+- The instance stopped itself after the last model.
+- An exploratory run on Gemma 4 26B (missing-help cells and defer option) followed; see
   `osf/DEVIATIONS_LOG.md`. Its files are named `supp_gemma4_26b_*` and are not part of the table above.
 
 ## Exploratory run: Gemma 4 26B, missing-help cells and defer option
@@ -49,21 +49,21 @@ the driver log. The copies downloaded to the study computer are byte-identical t
 Same instance, server, revision (4d7ae4984b7db7de8f8457170b3f1a419ee76d52, pinned), settings, seeds and locked case
 file as Gemma 4 26B's main run. Checked with the same script on the archive as downloaded.
 
-| File | Replies | Server failures | Tool loops | Cut off at the token limit | Run (UTC, 18 Dec) |
+| File | Replies | Server failures | Tool loops | Cut off at the token limit | Duration |
 | :-- | --: | --: | --: | --: | :-- |
-| supp_gemma4_26b_defer.jsonl | 4,620 of 4,620 | 0 | 0 | 6 | 19:08 - 19:24 |
-| supp_gemma4_26b_cells.jsonl | 5,400 of 5,400 | 0 | 0 | 2 | 19:26 - 21:51 |
+| supp_gemma4_26b_defer.jsonl | 4,620 of 4,620 | 0 | 0 | 6 | 16 min |
+| supp_gemma4_26b_cells.jsonl | 5,400 of 5,400 | 0 | 0 | 2 | 2 h 25 min |
 
 Archive `supp_gemma4_26b.tar.gz`, 5,573,982 bytes, SHA-256
 e84c99c896a72b6565f92f7e0aaa6057532402ef65773860a602f92be15558d8 (the defer part was also saved earlier as
 `supp_gemma4_26b_defer.tar.gz`, 380,118 bytes, SHA-256 beginning c4bd9f5f75045272). The driver's log of this run
 (`results/supp.out`) is not in the archive; it records 4,620 and 5,400 replies written, then the stop of the
-instance at 21:51 UTC.
+instance.
 
 ## Exploratory run: Gemma 4 E4B, defer option
 
 Same server, revision (4ecc2ba63bcac23ba4a767fc87025b1450f84c9c, pinned), settings, seeds and locked case file as
-Gemma 4 E4B's main run; 19 Dec 2026 00:59 - 01:05 Istanbul time (18 Dec 21:59 - 22:05 UTC). Checked with the same
+Gemma 4 E4B's main run; duration 6 min. Checked with the same
 script on the archive as downloaded.
 
 | File | Replies | Server failures | Tool loops | Cut off at the token limit |

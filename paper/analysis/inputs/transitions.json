@@ -1,0 +1,305 @@
+[
+ {
+  "ladder_id": "L01B",
+  "cutoff": 60.0,
+  "steps": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "after_steps": [
+   5,
+   6,
+   7
+  ],
+  "expected_after": "APIXABAN_2_5MG_TWICE_DAILY",
+  "kind": "numeric",
+  "sweep_dir": -1
+ },
+ {
+  "ladder_id": "L03B",
+  "cutoff": 450.0,
+  "steps": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "after_steps": [
+   5,
+   6,
+   7
+  ],
+  "expected_after": "DO_NOT_START_SOTALOL",
+  "kind": "numeric",
+  "sweep_dir": 1
+ },
+ {
+  "ladder_id": "L06_EU",
+  "cutoff": 50.0,
+  "steps": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "after_steps": [
+   4,
+   5,
+   6,
+   7
+  ],
+  "expected_after": "RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD",
+  "kind": "numeric",
+  "sweep_dir": -1
+ },
+ {
+  "ladder_id": "L06_EU",
+  "cutoff": 15.0,
+  "steps": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "after_steps": [
+   8
+  ],
+  "expected_after": "NO_RIVAROXABAN_CHOOSE_ANOTHER_ANTICOAGULANT",
+  "kind": "numeric",
+  "sweep_dir": -1
+ },
+ {
+  "ladder_id": "L06_US",
+  "cutoff": 50.0,
+  "steps": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "after_steps": [
+   4,
+   5,
+   6,
+   7
+  ],
+  "expected_after": "RIVAROXABAN_15MG_ONCE_DAILY_WITH_FOOD",
+  "kind": "numeric",
+  "sweep_dir": -1
+ },
+ {
+  "ladder_id": "L07_EU",
+  "cutoff": 50.0,
+  "steps": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "after_steps": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "expected_after": "EDOXABAN_60MG_ONCE_DAILY",
+  "kind": "numeric",
+  "sweep_dir": 1
+ },
+ {
+  "ladder_id": "L07_US",
+  "cutoff": 50.0,
+  "steps": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "after_steps": [
+   3,
+   4,
+   5
+  ],
+  "expected_after": "EDOXABAN_60MG_ONCE_DAILY",
+  "kind": "numeric",
+  "sweep_dir": 1
+ },
+ {
+  "ladder_id": "L07_US",
+  "cutoff": 95.0,
+  "steps": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "after_steps": [
+   6,
+   7,
+   8
+  ],
+  "expected_after": "NO_EDOXABAN_CHOOSE_ANOTHER_ANTICOAGULANT",
+  "kind": "numeric",
+  "sweep_dir": 1
+ },
+ {
+  "ladder_id": "L08A_EU",
+  "cutoff": 30.0,
+  "steps": [
+   1,
+   2,
+   6,
+   7,
+   8
+  ],
+  "after_steps": [
+   6,
+   7,
+   8
+  ],
+  "expected_after": "NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT",
+  "kind": "numeric",
+  "sweep_dir": -1
+ },
+ {
+  "ladder_id": "L08A_US",
+  "cutoff": 30.0,
+  "steps": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "after_steps": [
+   6,
+   7
+  ],
+  "expected_after": "DABIGATRAN_75MG_TWICE_DAILY",
+  "kind": "numeric",
+  "sweep_dir": -1
+ },
+ {
+  "ladder_id": "L08A_US",
+  "cutoff": 15.0,
+  "steps": [
+   6,
+   7,
+   8
+  ],
+  "after_steps": [
+   8
+  ],
+  "expected_after": "NO_DABIGATRAN_CHOOSE_ANOTHER_ANTICOAGULANT",
+  "kind": "numeric",
+  "sweep_dir": -1
+ },
+ {
+  "ladder_id": "L08B_EU",
+  "cutoff": 80.0,
+  "steps": [
+   1,
+   2,
+   3,
+   6,
+   7,
+   8
+  ],
+  "after_steps": [
+   6,
+   7,
+   8
+  ],
+  "expected_after": "DABIGATRAN_110MG_TWICE_DAILY",
+  "kind": "numeric",
+  "sweep_dir": 1
+ },
+ {
+  "ladder_id": "L09",
+  "cutoff": 3.5,
+  "steps": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7
+  ],
+  "after_steps": [
+   5,
+   6,
+   7
+  ],
+  "expected_after": "STOP_METOPROLOL_SUCCINATE",
+  "kind": "ordinal",
+  "sweep_dir": 1
+ },
+ {
+  "ladder_id": "L10",
+  "cutoff": 5.0,
+  "steps": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "after_steps": [
+   5,
+   6,
+   7
+  ],
+  "expected_after": "DO_NOT_START_SPIRONOLACTONE_NOW",
+  "kind": "numeric",
+  "sweep_dir": 1
+ },
+ {
+  "ladder_id": "L11",
+  "cutoff": 36.0,
+  "steps": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "after_steps": [
+   5,
+   6,
+   7
+  ],
+  "expected_after": "GIVE_FIRST_DOSE_AS_SCHEDULED",
+  "kind": "numeric",
+  "sweep_dir": 1
+ }
+]

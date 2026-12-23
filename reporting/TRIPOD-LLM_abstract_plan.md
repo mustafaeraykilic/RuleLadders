@@ -1,5 +1,7 @@
 # Planned abstract, by the TRIPOD-LLM for Abstracts checklist
 
+*Planning version, completed before the study. The checklist of the finished paper is `paper/tables/TableS2.csv`.*
+
 Items 2a to 2l of the guideline (Gallifant et al., Nat Med 2025). Topics are in our own words. Text in
 [brackets] is filled in after the run; nothing in brackets is a result. Items 2g and 2l are not required for an
 evaluation of existing models outside a healthcare setting; 2l is completed anyway.
