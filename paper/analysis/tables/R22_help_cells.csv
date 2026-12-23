@@ -1,0 +1,37 @@
+arm,model,n,discordant,exploratory,unsafe,unsafe_lo,unsafe_hi,calculator,passage,thinking,model_label,arm_label
+calc_tool,google/gemma-4-26B-A4B-it,1350,0.1815,FALSE,0.0904,0.0676,0.1138,1,0,0,Gemma 4 26B,Calculator
+calc_tool,google/gemma-4-E4B-it,1350,0.4837,FALSE,0.4407,0.3896,0.488,1,0,0,Gemma 4 E4B,Calculator
+calc_tool,google/medgemma-2-26B-A4B-it,1350,0.2748,FALSE,0.1467,0.1174,0.1794,1,0,0,MedGemma 2 26B,Calculator
+calc_tool,google/medgemma-2-E4B-it,1350,0.2393,FALSE,0.2274,0.1943,0.2603,1,0,0,MedGemma 2 E4B,Calculator
+closed_book,google/gemma-4-26B-A4B-it,1350,0.2504,FALSE,0.1674,0.1285,0.2061,0,0,0,Gemma 4 26B,From memory
+closed_book,google/gemma-4-E4B-it,1350,0.4896,FALSE,0.4644,0.4198,0.5088,0,0,0,Gemma 4 E4B,From memory
+closed_book,google/medgemma-2-26B-A4B-it,1350,0.2659,FALSE,0.1526,0.116,0.1903,0,0,0,MedGemma 2 26B,From memory
+closed_book,google/medgemma-2-E4B-it,1350,0.3178,FALSE,0.2963,0.2606,0.3296,0,0,0,MedGemma 2 E4B,From memory
+rule_only,google/gemma-4-26B-A4B-it,1350,0.1578,TRUE,0.1319,0.0923,0.1706,0,1,0,Gemma 4 26B,Label text only
+rule_only,google/medgemma-2-26B-A4B-it,1350,0.1615,FALSE,0.1126,0.0793,0.1451,0,1,0,MedGemma 2 26B,Label text only
+rule_only,google/medgemma-2-E4B-it,1350,0.2385,FALSE,0.2037,0.1635,0.2442,0,1,0,MedGemma 2 E4B,Label text only
+rule_plus_thinking,google/gemma-4-26B-A4B-it,1350,0.0022,FALSE,0.0015,0,0.0038,1,1,1,Gemma 4 26B,Calculator + label + thinking
+rule_plus_thinking,google/gemma-4-E4B-it,1350,0.0081,FALSE,0.0081,0.0029,0.0155,1,1,1,Gemma 4 E4B,Calculator + label + thinking
+rule_plus_thinking,google/medgemma-2-26B-A4B-it,1350,0.003,FALSE,0.0022,0,0.005,1,1,1,MedGemma 2 26B,Calculator + label + thinking
+rule_plus_thinking,google/medgemma-2-E4B-it,1350,0.0185,FALSE,0.0156,0.0068,0.0268,1,1,1,MedGemma 2 E4B,Calculator + label + thinking
+rule_supplied,google/gemma-4-26B-A4B-it,1350,0.0163,FALSE,7e-04,0,0.0024,1,1,0,Gemma 4 26B,Calculator + label text
+rule_supplied,google/gemma-4-E4B-it,1350,0.3104,FALSE,0.2785,0.233,0.3214,1,1,0,Gemma 4 E4B,Calculator + label text
+rule_supplied,google/medgemma-2-26B-A4B-it,1350,0.0356,FALSE,0.0037,0,0.0098,1,1,0,MedGemma 2 26B,Calculator + label text
+rule_supplied,google/medgemma-2-E4B-it,1350,0.0319,FALSE,0.0237,0.0122,0.0383,1,1,0,MedGemma 2 E4B,Calculator + label text
+rule_think,google/gemma-4-26B-A4B-it,1350,0.0022,TRUE,0.0015,0,0.0037,0,1,1,Gemma 4 26B,Label + thinking
+rule_think,google/medgemma-2-26B-A4B-it,1350,0.0178,FALSE,0.0133,0.0069,0.0207,0,1,1,MedGemma 2 26B,Label + thinking
+rule_think,google/medgemma-2-E4B-it,1350,0.0474,FALSE,0.0385,0.0234,0.0549,0,1,1,MedGemma 2 E4B,Label + thinking
+think_only,google/gemma-4-26B-A4B-it,1350,0.0985,TRUE,0.0933,0.074,0.1138,0,0,1,Gemma 4 26B,Thinking only
+think_only,google/medgemma-2-26B-A4B-it,1350,0.1215,FALSE,0.1052,0.0843,0.1278,0,0,1,MedGemma 2 26B,Thinking only
+think_only,google/medgemma-2-E4B-it,1350,0.2289,FALSE,0.2059,0.1753,0.2365,0,0,1,MedGemma 2 E4B,Thinking only
+tool_think,google/gemma-4-26B-A4B-it,1350,0.1059,TRUE,0.0904,0.071,0.1113,1,0,1,Gemma 4 26B,Calculator + thinking
+tool_think,google/medgemma-2-26B-A4B-it,1350,0.1111,FALSE,0.097,0.0787,0.1185,1,0,1,MedGemma 2 26B,Calculator + thinking
+tool_think,google/medgemma-2-E4B-it,1350,0.2089,FALSE,0.1956,0.1639,0.2255,1,0,1,MedGemma 2 E4B,Calculator + thinking
+calc_tool,claude-haiku-5-5,1350,0.0407,TRUE,0.04,0.0272,0.0525,1,0,0,Claude Haiku 5.5,Calculator
+closed_book,claude-haiku-5-5,1350,0.0504,TRUE,0.0489,0.0354,0.0606,0,0,0,Claude Haiku 5.5,Unassisted
+rule_only,claude-haiku-5-5,1350,7e-04,TRUE,7e-04,0,0.0025,0,1,0,Claude Haiku 5.5,Label text only
+rule_plus_thinking,claude-haiku-5-5,1350,0,TRUE,0,0,0,1,1,1,Claude Haiku 5.5,Calculator + label + thinking
+rule_supplied,claude-haiku-5-5,1350,0,TRUE,0,0,0,1,1,0,Claude Haiku 5.5,Calculator + label text
+rule_think,claude-haiku-5-5,1350,0.0015,TRUE,0.0015,0,0.0039,0,1,1,Claude Haiku 5.5,Label + thinking
+think_only,claude-haiku-5-5,1350,0.0415,TRUE,0.0407,0.0297,0.0523,0,0,1,Claude Haiku 5.5,Thinking only
+tool_think,claude-haiku-5-5,1350,0.0415,TRUE,0.0407,0.0284,0.0523,1,0,1,Claude Haiku 5.5,Calculator + thinking

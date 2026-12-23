@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite the paper once it is published and, until then, this repository."
+title: "Rule Ladders: open large language models and the drug label in cardiovascular prescribing"
+type: software
+version: 1.5.5
+license: MIT
+repository-code: "https://github.com/mustafaeraykilic/RuleLadders"
+authors:
+  - {family-names: Kilic, given-names: Mustafa Eray, orcid: "https://orcid.org/0000-0002-0894-8790"}
+  - {family-names: Yilancioglu, given-names: Resit Yigit, orcid: "https://orcid.org/0000-0001-5762-1383"}
+  - {family-names: Turan, given-names: Oguzhan Ekrem, orcid: "https://orcid.org/0000-0003-3557-1682"}
+  - {family-names: Ozcan, given-names: Emin Evren, orcid: "https://orcid.org/0000-0002-2198-9300"}
+identifiers:
+  - {type: url, value: "https://osf.io/ey4a2", description: "Registration on the Open Science Framework"}

@@ -1,0 +1,42 @@
+Table S2 TRIPOD-LLM reporting checklist
+Item,Topic,Where reported
+1,Title,Title page (identifies synthetic-patient evaluation)
+2,Abstract,"Abstract (structured Aims, Methods and results, Conclusion, Registration)"
+3a,"Use case, rationale, existing approaches","Introduction, paragraphs 1–3"
+3b,"Target population, intended use and users","Methods, Study design and registration"
+4,Objectives; evaluation only,"Introduction, last paragraph (five questions); Methods, Study design and registration"
+5a,Data sources; synthetic data,"Methods, Prescribing rules and synthetic patients; Supplementary Methods"
+5b,Description of the data,"Table 1; Supplementary Methods, Data statement"
+5c,Dates of the text used,"Methods, Prescribing rules and synthetic patients; References (label revision dates); Table S4"
+5d,Pre-processing and quality checks,"Methods, Prescribing rules and synthetic patients; Methods, Reference standard; Supplementary Methods"
+5e,Missing and imbalanced data,"Methods, Outcomes; Results, Completeness of replies; Table S7"
+6a,"Model name, version, last date of training",Table S4 (names and versions); last dates of training are not reported
+6b,Model development and alignment,Not applicable (evaluation of released checkpoints); developer reports cited
+6c,Prompts and inference settings,"Methods, Models and levels of assistance; Supplementary Methods"
+6d,Raw and post-processed output,"Methods, Outcomes; Supplementary Methods, Output and post-processing"
+6e,Reasons for classes and thresholds,"Methods, Outcomes; Methods, Registered analyses; Table S3"
+7a,Quality and consistency of output,"Results, Reply format, consistency, and secondary rules; Tables S23 and S24"
+7b,Relevance of the metrics at deployment,"Methods, Outcomes; Discussion, Implications for practice"
+7c,Outcome computation; date of inference,"Methods, Statistical analysis; Supplementary Methods, Compute, serving, and dates"
+7d,Judged outcomes: assessors and agreement,"Methods, Reference standard; Supplementary Methods, Reference standard and its review"
+7e,Comparison with other models and standards,"Methods, Models and levels of assistance; Results, Exploratory comparison with proprietary models; Tables 2, S10, and S25"
+8a–8c,"Annotation guidelines, annotators, background","Methods, Reference standard; Supplementary Methods, Reference standard and its review"
+9a,Prompt design and selection,"Supplementary Methods, Prompts and generation"
+9b,Data used to develop prompts,"Methods, Study design and registration (separate pilot); Supplementary Methods"
+10,Pre-processing before summarization,Not applicable
+11,Instruction tuning and alignment,Not applicable
+12,Compute,"Table S4; Supplementary Methods, Compute, serving, and dates"
+13,Ethics,"Methods, Ethics and use of artificial intelligence tools; Consent"
+14a,Funding,Funding
+14b,Competing interests,Conflict of interest; Disclosures
+14c–14d,Protocol and registration,"Methods, Study design and registration; Abstract; Table S1"
+14e–14f,Data and code availability,Data availability
+15,Patient and public involvement,"Methods, Ethics and use of artificial intelligence tools"
+16a–16d,Flow and characteristics of data,"Results, Completeness of replies; Table S7; Supplementary Methods, Data statement"
+17,"Performance by pre-specified metrics, intervals",Results; Tables 2 and 3; Figures 2–5; Tables S5 and S8–S25
+18,Model updating,Not applicable (none performed)
+19a,Interpretation and fairness,Discussion
+19b,Limitations,"Discussion, Limitations"
+19c–19f,Use in context,"Methods, Study design and registration; Discussion, Implications for practice"
+19g,Next steps,"Discussion, Limitations"
+"TRIPOD-LLM, Transparent Reporting of a multivariable model for Individual Prognosis Or Diagnosis, extension for large language models. Item wording abbreviated; see Gallifant et al. (2025) for full text.",,

@@ -1,0 +1,9 @@
+model,arm,format,n_greedy,greedy_discordant,greedy_unsafe,greedy_cut_off,sampled_discordant,sampled_unsafe,sampled_cut_off,model_label
+google/gemma-4-26B-A4B-it,closed_book,standard,450,0.24,0.16,0.0089,0.2504,0.1674,7e-04,Gemma 4 26B
+google/gemma-4-26B-A4B-it,rule_supplied,standard,450,0.0133,0,0,0.0163,7e-04,0,Gemma 4 26B
+google/gemma-4-E4B-it,closed_book,standard,450,0.5356,0.5111,0,0.4896,0.4644,0,Gemma 4 E4B
+google/gemma-4-E4B-it,rule_supplied,standard,450,0.3422,0.3178,0,0.3104,0.2785,0,Gemma 4 E4B
+google/medgemma-2-26B-A4B-it,closed_book,standard,450,0.2533,0.1289,0,0.2659,0.1526,0,MedGemma 2 26B
+google/medgemma-2-26B-A4B-it,rule_supplied,standard,450,0.0333,0.0022,0,0.0356,0.0037,0,MedGemma 2 26B
+google/medgemma-2-E4B-it,closed_book,standard,450,0.6711,0.1244,0.54,0.3178,0.2963,0.0015,MedGemma 2 E4B
+google/medgemma-2-E4B-it,rule_supplied,standard,450,0.5978,0.0022,0.5956,0.0319,0.0237,0.0067,MedGemma 2 E4B

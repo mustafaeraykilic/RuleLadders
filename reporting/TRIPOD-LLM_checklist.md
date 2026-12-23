@@ -1,5 +1,7 @@
 # TRIPOD-LLM checklist for the Rule Ladders study
 
+*Planning version, completed before the study. The checklist of the finished paper is `paper/tables/TableS2.csv`.*
+
 Guideline: Gallifant J, et al. The TRIPOD-LLM reporting guideline for studies using large language models. Nat Med 2025;31:60-69. doi:10.1038/s41591-024-03425-5.
 
 **Module.** Research design: LLM evaluation (E). Task: classification (C): the model chooses one order from a fixed menu. Items written for generative tasks (7a) and for evaluation in healthcare settings (14c, 14d, 15) are completed although they are not required for this module.

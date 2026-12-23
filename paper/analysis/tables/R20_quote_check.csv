@@ -1,0 +1,9 @@
+model,arm,n,quote_in_passage,quote_has_cutoff
+google/gemma-4-26B-A4B-it,rule_supplied,3654,0.9603,0.8717
+google/gemma-4-26B-A4B-it,rule_plus_thinking,3660,0.9776,0.8825
+google/gemma-4-E4B-it,rule_supplied,3660,0.9503,0.8948
+google/gemma-4-E4B-it,rule_plus_thinking,3660,0.9587,0.8615
+google/medgemma-2-26B-A4B-it,rule_supplied,3660,0.9869,0.911
+google/medgemma-2-26B-A4B-it,rule_plus_thinking,3660,0.9809,0.8945
+google/medgemma-2-E4B-it,rule_supplied,3639,0.9942,0.8732
+google/medgemma-2-E4B-it,rule_plus_thinking,3659,0.9948,0.8592

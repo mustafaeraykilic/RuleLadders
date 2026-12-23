@@ -1,0 +1,33 @@
+section,model_label,arm_label,term,n,est_pp,ci_lo_pp,ci_hi_pp,p
+format,Claude Fable 5.2,Unassisted,standard,450,0,0,0,
+format,Claude Fable 5.2,Calculator + label text,standard,450,0,0,0,
+format,Claude Haiku 5.5,Unassisted,condition_written,1350,4.74,3.48,5.97,
+format,Claude Haiku 5.5,Unassisted,order_first,1350,4.59,3.33,5.75,
+format,Claude Haiku 5.5,Unassisted,order_only,1350,5.93,4.46,7.36,
+format,Claude Haiku 5.5,Unassisted,standard,1350,4.89,3.54,6.06,
+format,Claude Haiku 5.5,Calculator + label text,condition_written,1350,0.15,0,0.37,
+format,Claude Haiku 5.5,Calculator + label text,order_first,1350,0,0,0,
+format,Claude Haiku 5.5,Calculator + label text,order_only,1350,0.07,0,0.23,
+format,Claude Haiku 5.5,Calculator + label text,standard,1350,0,0,0,
+format,Claude Opus 5.5,Unassisted,standard,450,0,0,0,
+format,Claude Opus 5.5,Calculator + label text,standard,450,0,0,0,
+format,Claude Sonnet 5.5,Unassisted,order_only,450,0,0,0,
+format,Claude Sonnet 5.5,Unassisted,standard,1350,0,0,0,
+format,Claude Sonnet 5.5,Calculator + label text,order_only,450,0,0,0,
+format,Claude Sonnet 5.5,Calculator + label text,standard,1350,0,0,0,
+factorial_cell,Claude Haiku 5.5,Calculator,calc_tool,1350,4,2.72,5.25,
+factorial_cell,Claude Haiku 5.5,Unassisted,closed_book,1350,4.89,3.54,6.06,
+factorial_cell,Claude Haiku 5.5,Label text only,rule_only,1350,0.07,0,0.25,
+factorial_cell,Claude Haiku 5.5,Calculator + label + thinking,rule_plus_thinking,1350,0,0,0,
+factorial_cell,Claude Haiku 5.5,Calculator + label text,rule_supplied,1350,0,0,0,
+factorial_cell,Claude Haiku 5.5,Label + thinking,rule_think,1350,0.15,0,0.39,
+factorial_cell,Claude Haiku 5.5,Thinking only,think_only,1350,4.07,2.97,5.23,
+factorial_cell,Claude Haiku 5.5,Calculator + thinking,tool_think,1350,4.07,2.84,5.23,
+factorial_lpm,Claude Haiku 5.5,2x2x2,(Intercept),10800,4.889,3.595,6.183,1.292e-13
+factorial_lpm,Claude Haiku 5.5,2x2x2,calculator,10800,-0.889,-2.069,0.291,0.1398
+factorial_lpm,Claude Haiku 5.5,2x2x2,passage,10800,-4.815,-6.124,-3.505,5.749e-13
+factorial_lpm,Claude Haiku 5.5,2x2x2,thinking,10800,-0.815,-1.751,0.122,0.08814
+factorial_lpm,Claude Haiku 5.5,2x2x2,calculator:passage,10800,0.815,-0.396,2.026,0.1872
+factorial_lpm,Claude Haiku 5.5,2x2x2,calculator:thinking,10800,0.889,-0.271,2.049,0.1331
+factorial_lpm,Claude Haiku 5.5,2x2x2,passage:thinking,10800,0.889,-0.057,1.835,0.06563
+factorial_lpm,Claude Haiku 5.5,2x2x2,calculator:passage:thinking,10800,-0.963,-2.13,0.204,0.1059

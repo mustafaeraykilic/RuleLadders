@@ -189,6 +189,17 @@ def _summarise(path: Path, card: dict) -> None:
           "at the off-peak price (cached input is cheaper, so the account shows less)")
 
 
+def out_path(out_dir: Path, model: str, smoke: bool, fmt: str = "standard") -> Path:
+    """Registered runs: smoke_<model>.jsonl and full_<model>.jsonl for the three named reference models. Anything
+    else (another model, or a response format other than the standard one) is exploratory and goes to supp_*.jsonl,
+    apart from the registered files."""
+    if smoke:
+        return out_dir / f"smoke_{model}.jsonl"
+    if fmt != "standard":
+        return out_dir / f"supp_{model}_{fmt}.jsonl"
+    return out_dir / (f"full_{model}.jsonl" if model in DEFAULT_MODELS else f"supp_full_{model}.jsonl")
+
+
 def run_models(args: argparse.Namespace, smoke: bool) -> None:
     if not smoke and not args.confirm_registered:
         raise SystemExit("The main file is run only after the OSF registration (protocol section 15). Pass "
@@ -201,14 +212,17 @@ def run_models(args: argparse.Namespace, smoke: bool) -> None:
             raise SystemExit(f"{model}: the gateway charges its peak price now. Run outside the peak hours, or pass "
                              "--allow-peak to pay it.")
         stop_at = None if args.allow_peak else next_peak_start(card, now)
+        fmt = getattr(args, "format", "standard")
         if smoke:
-            vignettes, out, reps, limit = args.pilot_file, args.out_dir / f"smoke_{model}.jsonl", 1, args.smoke_cases
+            vignettes, reps, limit = args.pilot_file, 1, args.smoke_cases
         else:
-            vignettes, out, reps, limit = args.main_file, args.out_dir / f"full_{model}.jsonl", 3, None
+            vignettes, reps, limit = args.main_file, 3, None
+        out = out_path(args.out_dir, model, smoke, fmt)
+        subset = "ladder" if fmt == "standard" else "near"  # the core models' format sub-studies use the near rungs
         argv = ["--vignettes", str(vignettes), "--out", str(out), "--model", model,
                 "--model-revision", card_revision(args.base_url, card), "--base-url", args.base_url,
-                "--api-key-env", args.key_env, "--subset", "ladder", "--arms", *ARMS, "--replicates", str(reps),
-                "--concurrency", str(args.concurrency), *flags_for(card)]
+                "--api-key-env", args.key_env, "--subset", subset, "--arms", *ARMS, "--replicates", str(reps),
+                "--concurrency", str(args.concurrency), "--format", fmt, *flags_for(card)]
         if limit:
             argv += ["--limit", str(limit)]
         if stop_at is not None:
@@ -235,6 +249,9 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--pilot-file", type=Path, default=Path("data/vignettes_pilot.jsonl"))
     p.add_argument("--smoke-cases", type=int, default=10)
     p.add_argument("--allow-peak", action="store_true", help="Run during the gateway's peak-price hours")
+    p.add_argument("--format", choices=("standard", "order_first", "order_only", "condition_written"),
+                   default="standard", help="Response format; anything but standard is an exploratory run "
+                   "on the near rungs, saved as supp_<model>_<format>.jsonl")
     p.add_argument("--confirm-registered", action="store_true", help="Needed for run: the study is registered on OSF")
     return p
 

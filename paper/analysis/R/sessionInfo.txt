@@ -1,0 +1,23 @@
+R version 4.5.2 (2025-10-31 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=Turkish_Türkiye.utf8  LC_CTYPE=Turkish_Türkiye.utf8   
+[3] LC_MONETARY=Turkish_Türkiye.utf8 LC_NUMERIC=C                    
+[5] LC_TIME=Turkish_Türkiye.utf8    
+
+time zone: Europe/Istanbul
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] data.table_1.17.8
+
+loaded via a namespace (and not attached):
+[1] compiler_4.5.2 tools_4.5.2   

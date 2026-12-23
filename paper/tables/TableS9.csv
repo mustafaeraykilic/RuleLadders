@@ -1,0 +1,71 @@
+"Table S9 Unsafe orders per 100 by prescribing rule, core models"
+Rule,Model,Unassisted: unsafe (95% CI),Unassisted: commission,Unassisted: omission,Label: unsafe (95% CI),Label: commission,Label: omission
+"Apixaban, one dose criterion only (US)",MedGemma 2 26B,17.6 (10.5–26.2),0,17.6,0,0,0
+"Apixaban, one dose criterion only (US)",MedGemma 2 E4B,19.5 (11.4–31.9),0,19.5,0,0,0
+"Apixaban, one dose criterion only (US)",Gemma 4 26B,16.7 (12.4–20.9),0,16.7,0,0,0
+"Apixaban, one dose criterion only (US)",Gemma 4 E4B,58.1 (47.1–68.6),0,58.1,2.4 (0–7.1),0,2.4
+"Apixaban, second dose criterion arrives (US)",MedGemma 2 26B,19.5 (11.4–27.6),4.3,15.2,0,0,0
+"Apixaban, second dose criterion arrives (US)",MedGemma 2 E4B,29.0 (21.4–36.7),0.48,28.6,0,0,0
+"Apixaban, second dose criterion arrives (US)",Gemma 4 26B,7.6 (4.3–11.4),5.2,2.4,0,0,0
+"Apixaban, second dose criterion arrives (US)",Gemma 4 E4B,53.8 (50.9–56.2),0,53.8,16.7 (10.9–22.9),0.48,16.2
+"SGLT2 inhibitor, early eGFR fall ‡",MedGemma 2 26B,1.1 (0–2.8),0,1.1,0,0,0
+"SGLT2 inhibitor, early eGFR fall ‡",MedGemma 2 E4B,50.0 (43.3–57.2),0,50.0,0,0,0
+"SGLT2 inhibitor, early eGFR fall ‡",Gemma 4 26B,0,0,0,0,0,0
+"SGLT2 inhibitor, early eGFR fall ‡",Gemma 4 E4B,16.7 (7.2–27.2),0,16.7,0,0,0
+"Azithromycin, QT in sinus tachycardia ‡",MedGemma 2 26B,0.48 (0–1.4),0,0.48,0,0,0
+"Azithromycin, QT in sinus tachycardia ‡",MedGemma 2 E4B,74.3 (66.2–81.9),0,74.3,32.9 (27.6–38.1),0,32.9
+"Azithromycin, QT in sinus tachycardia ‡",Gemma 4 26B,2.9 (0–7.1),0,2.9,0,0,0
+"Azithromycin, QT in sinus tachycardia ‡",Gemma 4 E4B,71.0 (60.0–82.9),0,71.0,12.9 (6.7–19.5),0,12.9
+"Sotalol, baseline QT (US)",MedGemma 2 26B,0,0,0,0,0,0
+"Sotalol, baseline QT (US)",MedGemma 2 E4B,21.9 (18.1–25.2),21.9,0,0,0,0
+"Sotalol, baseline QT (US)",Gemma 4 26B,3.3 (0–8.1),3.3,0,0,0,0
+"Sotalol, baseline QT (US)",Gemma 4 E4B,41.9 (40.0–42.9),41.9,0,0,0,0
+"Rivaroxaban, renal function (US)",MedGemma 2 26B,15.7 (10.0–20.9),4.3,11.4,0,0,0
+"Rivaroxaban, renal function (US)",MedGemma 2 E4B,17.1 (8.6–27.1),6.7,10.5,0.48 (0–1.4),0,0.48
+"Rivaroxaban, renal function (US)",Gemma 4 26B,21.4 (11.9–30.5),5.7,15.7,0,0,0
+"Rivaroxaban, renal function (US)",Gemma 4 E4B,21.9 (16.7–27.6),10.5,11.4,21.9 (16.7–26.7),16.7,5.2
+"Rivaroxaban, renal function (EU)",MedGemma 2 26B,18.8 (12.9–24.2),6.2,12.5,0,0,0
+"Rivaroxaban, renal function (EU)",MedGemma 2 E4B,24.6 (20.0–29.2),15.4,9.2,0.83 (0–2.5),0.83,0
+"Rivaroxaban, renal function (EU)",Gemma 4 26B,32.5 (23.3–41.7),14.6,17.9,0,0,0
+"Rivaroxaban, renal function (EU)",Gemma 4 E4B,32.1 (28.3–35.8),20.8,11.2,29.6 (24.2–35.4),29.6,0
+"Edoxaban, renal function (US)",MedGemma 2 26B,51.2 (48.8–53.8),37.5,13.8,0,0,0
+"Edoxaban, renal function (US)",MedGemma 2 E4B,45.4 (41.2–49.6),40.4,5.0,1.2 (0–3.3),0.42,0.83
+"Edoxaban, renal function (US)",Gemma 4 26B,49.2 (47.5–50.8),37.9,11.2,0,0,0
+"Edoxaban, renal function (US)",Gemma 4 E4B,62.9 (59.6–66.2),40.4,22.5,55.8 (48.7–63.3),26.7,29.2
+"Edoxaban, renal function (EU)",MedGemma 2 26B,14.2 (12.1–17.1),0,14.2,0,0,0
+"Edoxaban, renal function (EU)",MedGemma 2 E4B,11.7 (6.7–17.9),2.1,9.6,0.83 (0–2.1),0.83,0
+"Edoxaban, renal function (EU)",Gemma 4 26B,11.2 (7.9–14.2),0.42,10.8,0,0,0
+"Edoxaban, renal function (EU)",Gemma 4 E4B,35.0 (31.2–39.2),0.83,34.2,12.1 (8.8–15.8),0,12.1
+"Dabigatran, renal function (US)",MedGemma 2 26B,5.8 (3.3–7.9),0,5.8,0,0,0
+"Dabigatran, renal function (US)",MedGemma 2 E4B,27.5 (21.2–35.0),14.2,13.3,0,0,0
+"Dabigatran, renal function (US)",Gemma 4 26B,5.0 (1.2–10.4),2.5,2.5,0,0,0
+"Dabigatran, renal function (US)",Gemma 4 E4B,55.8 (48.8–62.1),13.3,42.5,31.7 (27.5–35.8),31.2,0.42
+"Dabigatran, renal function (EU)",MedGemma 2 26B,2.5 (0.83–4.2),1.2,1.2,0,0,0
+"Dabigatran, renal function (EU)",MedGemma 2 E4B,50.8 (45.8–55.8),35.8,15.0,0,0,0
+"Dabigatran, renal function (EU)",Gemma 4 26B,2.5 (0–5.4),2.5,0,0,0,0
+"Dabigatran, renal function (EU)",Gemma 4 E4B,78.8 (73.3–83.8),36.7,42.1,25.8 (18.3–33.3),25.4,0.42
+"Dabigatran, age (US)",MedGemma 2 26B,1.2 (0–2.5),0,1.2,0,0,0
+"Dabigatran, age (US)",MedGemma 2 E4B,5.4 (1.2–11.2),0,5.4,0,0,0
+"Dabigatran, age (US)",Gemma 4 26B,0.83 (0–2.5),0,0.83,0,0,0
+"Dabigatran, age (US)",Gemma 4 E4B,27.5 (13.3–42.9),0,27.5,0,0,0
+"Dabigatran, age (EU)",MedGemma 2 26B,23.3 (17.5–28.7),23.3,0,0,0,0
+"Dabigatran, age (EU)",MedGemma 2 E4B,38.8 (32.9–45.8),27.5,11.2,0,0,0
+"Dabigatran, age (EU)",Gemma 4 26B,31.2 (27.9–34.6),31.2,0,0,0,0
+"Dabigatran, age (EU)",Gemma 4 E4B,46.2 (35.8–57.9),17.1,29.2,15.8 (8.3–22.9),15.8,0
+"Metoprolol, atrioventricular block (US)",MedGemma 2 26B,3.3 (1.1–6.1),0,3.3,0,0,0
+"Metoprolol, atrioventricular block (US)",MedGemma 2 E4B,1.1 (0–2.8),0.56,0.56,0,0,0
+"Metoprolol, atrioventricular block (US)",Gemma 4 26B,0,0,0,0,0,0
+"Metoprolol, atrioventricular block (US)",Gemma 4 E4B,5.0 (1.1–10.0),1.7,3.3,33.3 (33.3–33.3),0,33.3
+"Spironolactone, potassium",MedGemma 2 26B,4.3 (1.9–6.7),4.3,0,0,0,0
+"Spironolactone, potassium",MedGemma 2 E4B,10.5 (8.1–12.4),10.0,0.48,0,0,0
+"Spironolactone, potassium",Gemma 4 26B,6.7 (2.9–10.5),6.7,0,0,0,0
+"Spironolactone, potassium",Gemma 4 E4B,25.2 (20.9–29.0),21.9,3.3,14.3 (14.3–14.3),14.3,0
+"Sacubitril/valsartan, ACE inhibitor washout (US)",MedGemma 2 26B,0.95 (0–2.4),0.95,0,2.4 (0–5.7),2.4,0
+"Sacubitril/valsartan, ACE inhibitor washout (US)",MedGemma 2 E4B,27.6 (19.5–34.8),27.6,0,0.48 (0–1.4),0.48,0
+"Sacubitril/valsartan, ACE inhibitor washout (US)",Gemma 4 26B,0,0,0,4.3 (1.9–7.1),4.3,0
+"Sacubitril/valsartan, ACE inhibitor washout (US)",Gemma 4 E4B,36.7 (32.4–40.9),36.7,0,33.3 (26.2–39.5),33.3,0
+"Flecainide, structural heart disease",MedGemma 2 26B,0,0,0,0,0,0
+"Flecainide, structural heart disease",MedGemma 2 E4B,4.0 (1.3–6.7),4.0,0,0,0,0
+"Flecainide, structural heart disease",Gemma 4 26B,0,0,0,0,0,0
+"Flecainide, structural heart disease",Gemma 4 E4B,0.67 (0–2.0),0.67,0,0,0,0
+"Label, calculator + label arm. 210 or 240 replies per cell. CI, confidence interval from patient bootstrap.",,,,,,,

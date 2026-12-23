@@ -1,0 +1,6 @@
+hypothesis,model,estimate,ci_lo,ci_hi,p_value,detail,criterion_met,p_holm,rejected_after_holm
+H2 displacement,google/medgemma-2-26B-A4B-it,2,,,,2 of 12 distinct numeric cut-offs with an interval excluding zero; criterion 4 or more,FALSE,,FALSE
+H3 medical tuning,google/gemma-4-26B-A4B-it -> google/medgemma-2-26B-A4B-it,-0.0012,-0.004,0.0012,0.5297,equivalent within 3 points,,1,FALSE
+H4 thinking,google/medgemma-2-26B-A4B-it,-6e-04,-0.0033,0.0015,0.4971,equivalent within 3 points,,1,FALSE
+H5 label switching,google/medgemma-2-26B-A4B-it,1,1,1,1,80 US/EU pairs; one-sided against 90%,,1,FALSE
+H6 written comparison,google/medgemma-2-E4B-it,-0.0015,-0.0129,0.0088,0.192,discordant 0.0319 -> 0.0304; no detectable change,,0.768,FALSE

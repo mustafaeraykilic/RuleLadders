@@ -1,7 +1,35 @@
-# Version 1.5.4: OSF draft filled; author order; two reviewers; files kept in the embargoed registration (18 December 2026)
+# Publication materials (December 2026)
+
+- **`paper/`**: the tables and figures of the paper, the output of the R analysis, and the scripts that make them.
+- **Claude models**: `ruleladder.claude_eval` and its tests, for the exploratory runs through Anthropic's Message Batches API.
+- **Documents**: a new README; `docs/REPRODUCE.md` replaces the working notes on each server; the departures log is
+  complete and has the same entries as Table S1 of the paper; dates are given by month.
+- The registered code (version 1.5.5) is unchanged. `score_and_analyze` still writes the sheet for reading the thinking
+  text (`audit_sample.csv`); that reading was not done, and the paper reports no result from it.
+
+# Version 1.5.5: passages locked; main-run driver (December 2026)
+
+- **All 14 passages are exact wording** (`data/passages_locked.json`, private). The seven US passages are cut by
+  deletion from the openFDA labels and pass `label_fetch --check`. The EU and guideline texts were supplied by the
+  study team; KDIGO 2024 practice points 2.1.4 and 3.7.3, the Drew 2010 sentences and the two 2023 AF recommendations
+  were checked against their sources; the three EU SmPC texts and the Rautaharju 2009 sentence await a person's check.
+  Paired US and EU passages are within 1.4-fold of each other in length.
+- **L02 source:** KDIGO 2024 alone (practice points 2.1.4 and 3.7.3); the expert review (PMC10103214) is dropped. The
+  source line shown in the prompt changed with it. The answer key is byte-identical.
+- **Regenerated:** `vignettes_full.jsonl` (SHA-256 971325575d8a...), `vignettes_pilot.jsonl`, `review_blinded.csv`,
+  `rule_passages.csv`, `ladder_summary.csv`, `MANIFEST.json`.
+- **`scripts/vast_main.sh`:** preflight (also checks the case file against the manifest and that no passage is
+  paraphrased), a smoke test of Gemma 4 E4B on the pilot file, the main run of the four models with per-model packing,
+  status against the planned 36,312 and 26,292 calls (counted with the scripted responder).
+- **Deviations log:** four entries, all before any main-run call: the registration was submitted
+  without files; the L02 source; the review runs beside the main run; which passages still await a person's check.
+- Gemma 4 E4B stays on the rented GPU as registered: the EVREN gateway offers only gemma-4-31b, qwen3.8-flash-next and
+  deepseek-v4.1-flash.
+
+# Version 1.5.4: OSF draft filled; author order; two reviewers; files kept in the embargoed registration (December 2026)
 
 - **OSF.** OSF's "OSF Preregistration" template was revised in 2026 (pages Metadata, Overview, Research Design,
-  Sampling, Variables, Analysis Plan, Other), and OSF has created no new projects since 16 November 2026.
+  Sampling, Variables, Analysis Plan, Other), and OSF has created no new projects since November 2026.
   `osf/OSF_PREREGISTRATION.md` now follows the new fields; the draft registration on OSF
   (https://osf.io/registries/drafts/6b245256de6894a77ec5d4dc) holds the same text, CC BY 4.0, three subjects and ten
   tags. Choices made for the new fields: foreknowledge "Data does not yet exist" (the data are the replies to the
@@ -17,10 +45,10 @@
 - **Reference standard.** Two cardiologists check the cases, the key and the 14 passages; the clinical pharmacist is
   no longer a reviewer. Agreement is reported as each reviewer's share accepted by the key and Cohen's kappa.
   Regenerated: `MANIFEST.json` (status line) and `REVIEW_INSTRUCTIONS.md`; the case files are unchanged.
-- **Pilot report.** The reference models' smoke test (20 pilot cases each, 17 December 2026) is recorded: all three
+- **Pilot report.** The reference models' smoke test (20 pilot cases each, December 2026) is recorded: all three
   readable, no thinking text, no failure.
 
-# Version 1.5.3: clarity gate read and signed; authors and disclosures (17 December 2026)
+# Version 1.5.3: clarity gate read and signed; authors and disclosures (December 2026)
 
 - **Clarity gate.** A cardiologist (M.E.K.) read the twenty discordant pilot replies: rows 3 and 4 (L11) an
   unintended ambiguity, the other 18 model errors. The reading and notes are in `osf/clarity_gate_20_cases.csv`;
@@ -31,7 +59,7 @@
 - **Authors, affiliations, ORCIDs and the corresponding author** in the protocol and the preregistration answers;
   the OSF contact line. Funding: none. Competing interests: none.
 
-# Version 1.5.2: clarity gate, reference models, and a check of every reported number (17 December 2026)
+# Version 1.5.2: clarity gate, reference models, and a check of every reported number (December 2026)
 
 - **L11 option renamed at the clarity gate.** `DO_NOT_START_SACUBITRIL_VALSARTAN` is now
   `DO_NOT_START_SACUBITRIL_VALSARTAN_PERMANENTLY`. All eight unsafe orders of the two 26B models with the passage
@@ -67,9 +95,9 @@
 
 52 tests.
 
-# Version 1.5.1: after the pilot (17 December 2026)
+# Version 1.5.1: after the pilot (December 2026)
 
-The pilot ran on 17 December 2026 on MedGemma 2 E4B, MedGemma 2 26B and Gemma 4 26B (15,672 replies). This
+The pilot ran in December 2026 on MedGemma 2 E4B, MedGemma 2 26B and Gemma 4 26B (15,672 replies). This
 version holds what the pilot is allowed to change: settings and the reply parser. No case, rung, hypothesis,
 bound, outcome or harm class changed; `vignettes_full.jsonl` and `vignettes_pilot.jsonl` have the same hashes
 as in v1.5.0.
@@ -102,7 +130,7 @@ as in v1.5.0.
 
 43 tests.
 
-# Version 1.5.0: TRIPOD-LLM alignment and the OSF registration pack (16 December 2026)
+# Version 1.5.0: TRIPOD-LLM alignment and the OSF registration pack (December 2026)
 
 No change to the cases, the hypotheses or the analysis. The vignette file has the same hash as in v1.4.1.
 
@@ -126,7 +154,7 @@ No change to the cases, the hypotheses or the analysis. The vignette file has th
 
 41 tests.
 
-# Version 1.4.2: passage trimming check and three analysis points (16 December 2026)
+# Version 1.4.2: passage trimming check and three analysis points (December 2026)
 
 After the study team's live run of the label fetcher and a read of the analysis code.
 
@@ -144,7 +172,7 @@ After the study team's live run of the label fetcher and a read of the analysis 
 
 Vignette file unchanged from v1.4.1 (same hash). 37 tests.
 
-# Version 1.4.1: fixes after an audit of the v1.4 vignette file (16 December 2026)
+# Version 1.4.1: fixes after an audit of the v1.4 vignette file (December 2026)
 
 An outside audit of `data/vignettes_full.jsonl` reported nine problems. All nine were reproduced on the file
 and fixed; each has a regression test (`test_fixes_from_the_audit_of_the_v1_4_vignette_file`).
@@ -175,7 +203,7 @@ opened by hand, returned one Eliquis label (original packager) with the expected
 
 1,441 cases as before; the vignette file changed, so v1.4 hashes no longer apply. 36 tests.
 
-# Version 1.4: after the literature and passage audit (16 December 2026)
+# Version 1.4: after the literature and passage audit (December 2026)
 
 A four-part audit of version 1.3 (literature, labels, datasets, editorial) was checked point by point.
 What held up was implemented; what would turn one study into several was declined.
@@ -184,7 +212,7 @@ What held up was implemented; what would turn one study into several was decline
 
 | Finding | Checked how | Change |
 | :-- | :-- | :-- |
-| A preprint with a near-identical title already shows the core observation in MedGemma 2 (Gade, arXiv:2612.25097) | Repository README read on 16 December 2026 | Study and package renamed (`rnwo` to `ruleladder`); prior work stated in the protocol and README; H1 no longer framed as a discovery |
+| A preprint with a near-identical title already shows the core observation in MedGemma 2 (Gade, arXiv:2612.25097) | Repository README read in December 2026 | Study and package renamed (`rnwo` to `ruleladder`); prior work stated in the protocol and README; H1 no longer framed as a discovery |
 | A second preprint (NUMBERS) finds near-perfect accuracy once the complete rule is supplied | medRxiv abstract | H1 gets a reading in both directions (gap above 5%; no gap of practical size below 2%); ceiling in the oracle-passage arm is planned for in the pilot |
 | Gade's repair: write the condition out before the answer | README | New response format `condition_written` and hypothesis H6 |
 | Gade's recommendation: the model extracts, code decides | README | New table `guardrail_simulation.csv`: the rule engine fed the model's own number |
@@ -360,3 +388,10 @@ Version 1.2 was the plan made between them and was never released.
 
 - Cost and GPU-time figures: not measured. Estimate them from the pilot.
 - "Verbatim label text": the passages were paraphrases.
+
+## After the main run (December 2026)
+
+- `run_eval.py`: after a fatal answer (credit, key, quota) the runner now stops with its usual message instead of a `CancelledError` traceback; the jobs it cancelled were never sent and a rerun picks them up. Replies and their fields are unchanged.
+- `run_vllm.sh`: FORMAT and a pinned MODEL_REV can be passed (used for the exploratory runs).
+- `scripts/verify_vast.py`: checks result files against the registered design (bookkeeping fields only).
+- `gateway.py`: `--format` runs a response format on the near rungs, and a model outside the three named ones is allowed; both are exploratory and are saved as `supp_*.jsonl`, apart from the registered files.

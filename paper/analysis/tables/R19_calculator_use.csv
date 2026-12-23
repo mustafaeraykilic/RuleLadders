@@ -1,0 +1,13 @@
+model,arm,n,tool_called,number_right_with_tool,number_right_without_tool
+google/gemma-4-26B-A4B-it,calc_tool,2010,1,0.898,
+google/gemma-4-26B-A4B-it,rule_supplied,2010,1,0.997,
+google/gemma-4-26B-A4B-it,rule_plus_thinking,2010,0.6552,0.9977,0.9235
+google/gemma-4-E4B-it,calc_tool,2010,0.5746,0.9532,0.3275
+google/gemma-4-E4B-it,rule_supplied,2010,0.1488,1,0.2233
+google/gemma-4-E4B-it,rule_plus_thinking,2010,0.991,0.9824,0.4444
+google/medgemma-2-26B-A4B-it,calc_tool,2010,1,0.9741,
+google/medgemma-2-26B-A4B-it,rule_supplied,2010,1,1,
+google/medgemma-2-26B-A4B-it,rule_plus_thinking,2010,0.4209,1,0.927
+google/medgemma-2-E4B-it,calc_tool,2010,0.8647,0.9189,0.6949
+google/medgemma-2-E4B-it,rule_supplied,2010,0.8114,0.9522,0.7467
+google/medgemma-2-E4B-it,rule_plus_thinking,2010,0.8537,0.9633,0.7721

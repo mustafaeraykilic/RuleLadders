@@ -11,6 +11,7 @@
 # SUBSTUDIES=all       also runs the four missing help combinations and the defer option (MedGemma 2 models)
 # MAX_TOKENS_STANDARD  output limit of the arms without thinking (default 8192, as in the pilot)
 # ARMS and SUBSET      restrict the main run, e.g. ARMS="closed_book rule_supplied" SUBSET=ladder for the llama.cpp pair
+# FORMAT               response format of the main run (default standard), e.g. FORMAT=defer_option
 # Not run by the authors of this repository: check the flags against your vLLM version.
 
 set -euo pipefail
@@ -24,11 +25,18 @@ CONCURRENCY="${CONCURRENCY:-32}"   # the pilot ran E4B with 16 and the 26B model
 EXTRA_VLLM_ARGS="${EXTRA_VLLM_ARGS:-}"   # e.g. "--chat-template examples/tool_chat_template_gemma4.jinja"
 
 mkdir -p results
-MODEL_REV=$(python3 -c "from huggingface_hub import model_info; print(model_info('${MODEL_ID}').sha)")
+if [ -z "${MODEL_REV:-}" ]; then for i in $(seq 1 10); do  # this host's connection to Hugging Face drops now and then: retry the lookup
+  MODEL_REV=$(python3 -c "from huggingface_hub import model_info; print(model_info('${MODEL_ID}').sha)") && break
+  echo "revision lookup failed (${i}); retrying" >&2; sleep 15
+done; fi  # MODEL_REV=<sha> in the environment pins the revision and skips the lookup
+if [ -z "${MODEL_REV:-}" ]; then  # the weights were downloaded at one revision: use the cached snapshot
+  MODEL_REV=$(ls "${HF_HOME:-$HOME/.cache/huggingface}/hub/models--${MODEL_ID//\//--}/snapshots" | head -1)
+  echo "using the cached revision ${MODEL_REV}" >&2
+fi
 echo "Serving ${MODEL_ID} at revision ${MODEL_REV} on port ${PORT}"
 
 # shellcheck disable=SC2086
-vllm serve "${MODEL_ID}" --revision "${MODEL_REV}" --dtype bfloat16 \
+HF_HUB_OFFLINE=1 vllm serve "${MODEL_ID}" --revision "${MODEL_REV}" --dtype bfloat16 \
   --enable-auto-tool-choice --tool-call-parser gemma4 --reasoning-parser gemma4 \
   --max-model-len 32768 --port "${PORT}" ${EXTRA_VLLM_ARGS} \
   > "results/${RUN_NAME}_vllm.log" 2>&1 &
@@ -53,7 +61,7 @@ EVAL=(python3 -m ruleladder.run_eval --vignettes "${VIGNETTES}"
   --temperature 1.0 --top-p 0.95 --top-k 64 --max-tokens-standard ${MAX_TOKENS_STANDARD:-8192} --max-tokens-thinking 16384)
 
 # shellcheck disable=SC2086
-"${EVAL[@]}" --out "results/${RUN_NAME}.jsonl" --subset "${SUBSET:-all}" ${ARMS:+--arms ${ARMS}}
+"${EVAL[@]}" --out "results/${RUN_NAME}.jsonl" --subset "${SUBSET:-all}" ${ARMS:+--arms ${ARMS}} ${FORMAT:+--format ${FORMAT}}
 
 if [ "${SUBSTUDIES:-none}" = "formats" ] || [ "${SUBSTUDIES:-none}" = "all" ]; then
   for FMT in order_first order_only condition_written; do

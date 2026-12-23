@@ -44,7 +44,7 @@ import random
 import re
 import threading
 import time
-from concurrent.futures import ThreadPoolExecutor, as_completed
+from concurrent.futures import CancelledError, ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -562,6 +562,8 @@ def run(args: argparse.Namespace) -> dict:
                 stop.set()
                 for f in futures:
                     f.cancel()
+                continue
+            except CancelledError:  # a job cancelled after a fatal answer was never sent: a rerun picks it up
                 continue
             if record is None:
                 continue

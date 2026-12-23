@@ -1,12 +1,8 @@
-# OSF project page: no longer used
+# OSF: where the study is registered
 
-OSF has created no new projects or components since 16 November 2026, so this study has no project page and no
-private components. The registration is started directly and carries everything:
+The study has a registration (https://osf.io/ey4a2) and no OSF project page, because OSF has created no new projects
+since November 2026. The registration holds the text of `OSF_PREREGISTRATION.md`, without attached files. The SHA-256
+sums of the case files are in `data/MANIFEST.json`, which was committed here before the main run.
 
-- its title, description, licence (CC BY 4.0), subjects and tags: `OSF_PREREGISTRATION.md`, section "Metadata";
-- its files, the private ones in an archive that the embargo keeps hidden until publication: `OSF_UPLOAD_GUIDE.md`.
-
-At publication, the main run's raw replies and scored records go to a public archive with a DOI that is linked to the
-registration, and the code is archived at the registered version (MIT licence).
-
-Contact: Mustafa Eray Kilic, Department of Cardiology, Faculty of Medicine, Dokuz Eylül University, İzmir, Türkiye; mustafaeray.kilic@ogr.deu.edu.tr.
+Contact: Mustafa Eray Kilic, Department of Cardiology, Faculty of Medicine, Dokuz Eylül University, İzmir, Türkiye;
+mustafaeray.kilic@ogr.deu.edu.tr.

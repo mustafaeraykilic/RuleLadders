@@ -1,0 +1,45 @@
+"Table S19 Reasoning text, reply length, response time, and truncated replies with thinking switched off"
+Model,Arm (thinking disabled),Format,Replies,"Thinking text returned, %",Median output tokens,Mean output tokens,"Median latency, s","Cut off at 8,192 tokens, %"
+Gemma 4 26B,Unassisted,Written comparison,"1,350",0.0,201,NA,NA,0.22
+Gemma 4 26B,Unassisted,Order first,"1,350",0.0,183,NA,NA,0.07
+Gemma 4 26B,Unassisted,Order alone,"1,350",0.0,30,NA,NA,0.00
+Gemma 4 26B,Unassisted,Standard,"4,323",0.0,179,205,4.6,0.07
+Gemma 4 26B,Calculator,Standard,"4,323",0.0,210,211,5.9,0.00
+Gemma 4 26B,Calculator + label,Written comparison,"1,350",0.3,223,NA,NA,0.00
+Gemma 4 26B,Calculator + label,Order first,"1,350",0.0,204,NA,NA,0.00
+Gemma 4 26B,Calculator + label,Order alone,"1,350",0.1,75,NA,NA,0.00
+Gemma 4 26B,Calculator + label,Standard,"4,323",0.1,206,208,6.1,0.02
+Gemma 4 E4B,Unassisted,Written comparison,"1,350",0.0,189,NA,NA,0.00
+Gemma 4 E4B,Unassisted,Order first,"1,350",0.0,167,NA,NA,0.00
+Gemma 4 E4B,Unassisted,Order alone,"1,350",0.0,26,NA,NA,0.00
+Gemma 4 E4B,Unassisted,Standard,"4,323",0.0,167,157,2.2,0.00
+Gemma 4 E4B,Calculator,Standard,"4,323",12.4,162,244,2.1,0.00
+Gemma 4 E4B,Calculator + label,Written comparison,"1,350",4.3,175,NA,NA,0.00
+Gemma 4 E4B,Calculator + label,Order first,"1,350",4.6,152,NA,NA,0.00
+Gemma 4 E4B,Calculator + label,Order alone,"1,350",0.5,25,NA,NA,0.00
+Gemma 4 E4B,Calculator + label,Standard,"4,323",6.5,156,193,2.2,0.00
+MedGemma 2 26B,Unassisted,Written comparison,"1,350",0.0,200,NA,NA,0.00
+MedGemma 2 26B,Unassisted,Defer option,"2,310",0.0,176,NA,NA,0.00
+MedGemma 2 26B,Unassisted,Order first,"1,350",0.0,175,NA,NA,0.00
+MedGemma 2 26B,Unassisted,Order alone,"1,350",0.0,30,NA,NA,0.00
+MedGemma 2 26B,Unassisted,Standard,"4,323",0.0,176,172,4.9,0.00
+MedGemma 2 26B,Calculator,Standard,"4,323",0.0,210,197,6.5,0.00
+MedGemma 2 26B,Calculator + label,Written comparison,"1,350",0.0,227,NA,NA,0.00
+MedGemma 2 26B,Calculator + label,Defer option,"2,310",0.0,206,NA,NA,0.00
+MedGemma 2 26B,Calculator + label,Order first,"1,350",0.1,206,NA,NA,0.07
+MedGemma 2 26B,Calculator + label,Order alone,"1,350",0.0,75,NA,NA,0.00
+MedGemma 2 26B,Calculator + label,Standard,"4,323",0.0,206,195,6.6,0.00
+MedGemma 2 26B,Label text only,Standard,"1,350",0.0,185,NA,NA,0.00
+MedGemma 2 E4B,Unassisted,Written comparison,"1,350",65.8,"1,776",NA,NA,0.07
+MedGemma 2 E4B,Unassisted,Defer option,"2,310",61.6,"1,313",NA,NA,0.22
+MedGemma 2 E4B,Unassisted,Order first,"1,350",57.0,"1,254",NA,NA,0.07
+MedGemma 2 E4B,Unassisted,Order alone,"1,350",99.2,818,NA,NA,0.07
+MedGemma 2 E4B,Unassisted,Standard,"4,323",60.2,"1,305","1,485",16.1,0.19
+MedGemma 2 E4B,Calculator,Standard,"4,323",99.8,"2,329","2,624",28.4,0.25
+MedGemma 2 E4B,Calculator + label,Written comparison,"1,350",99.0,"2,256",NA,NA,0.96
+MedGemma 2 E4B,Calculator + label,Defer option,"2,310",99.4,"1,866",NA,NA,0.65
+MedGemma 2 E4B,Calculator + label,Order first,"1,350",99.5,2052,NA,NA,0.52
+MedGemma 2 E4B,Calculator + label,Order alone,"1,350",99.9,942,NA,NA,0.07
+MedGemma 2 E4B,Calculator + label,Standard,"4,323",99.3,1946,"2,454",24.3,0.72
+MedGemma 2 E4B,Label text only,Standard,"1,350",28.6,196,NA,NA,0.37
+"Non-thinking arms only (served with explicit thinking disabled). Mean output tokens and median per-request wall-clock latency (single NVIDIA A100 80 GB GPU, vLLM 0.35.0) are reported for the main standard-format arms (4,323 replies each); MedGemma 2 E4B emitted 85,336,413 completion tokens across 36,312 replies (47.4% of all 179,889,126 completion tokens across the 12-model study; 3.4-fold the next highest model, Gemma 4 26B at 24,940,169 tokens across 36,312 replies; all 11 other models combined: 94,552,713 tokens).",,,,,,,,

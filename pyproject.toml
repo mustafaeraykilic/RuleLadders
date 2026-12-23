@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ruleladder"
-version = "1.5.4"
+version = "1.5.5"
 description = "Rule ladders: where MedGemma 2 places cardiovascular prescribing cut-offs when the label is in the prompt"
 readme = "README.md"
 requires-python = ">=3.11"

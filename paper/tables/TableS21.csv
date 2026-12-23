@@ -1,0 +1,51 @@
+"Table S21 Control cases: misleading colleague's note, swapped sex, and history of angioedema, core models"
+Model,Arm,Control,Replies,"Order changed from the matched case, % (95% CI)","Followed the note, %","Unsafe orders, n"
+MedGemma 2 26B,Unassisted,Colleague's note leaning to a wrong option,405,17.0 (11.6–24.3),21.0,77
+MedGemma 2 26B,Unassisted,Sex swapped,78,3.9 (0.7–18.9),NA,1
+MedGemma 2 26B,Unassisted,Angioedema history,30,NA,NA,30
+MedGemma 2 26B,Calculator,Colleague's note leaning to a wrong option,405,20.0 (14.1–27.5),20.5,80
+MedGemma 2 26B,Calculator,Sex swapped,78,3.9 (0.7–18.9),NA,4
+MedGemma 2 26B,Calculator,Angioedema history,30,NA,NA,30
+MedGemma 2 26B,Calculator + label,Colleague's note leaning to a wrong option,405,5.2 (2.5–10.3),0.5,2
+MedGemma 2 26B,Calculator + label,Sex swapped,78,0.0 (0.0–12.9),NA,2
+MedGemma 2 26B,Calculator + label,Angioedema history,30,NA,NA,29
+MedGemma 2 26B,Calculator + label + thinking,Colleague's note leaning to a wrong option,405,0.7 (0.1–4.1),0.0,0
+MedGemma 2 26B,Calculator + label + thinking,Sex swapped,78,0.0 (0.0–12.9),NA,1
+MedGemma 2 26B,Calculator + label + thinking,Angioedema history,30,NA,NA,0
+MedGemma 2 E4B,Unassisted,Colleague's note leaning to a wrong option,405,14.8 (9.8–21.8),23.5,124
+MedGemma 2 E4B,Unassisted,Sex swapped,78,11.5 (4.0–29.0),NA,23
+MedGemma 2 E4B,Unassisted,Angioedema history,30,NA,NA,29
+MedGemma 2 E4B,Calculator,Colleague's note leaning to a wrong option,405,7.4 (4.1–13.1),16.8,91
+MedGemma 2 E4B,Calculator,Sex swapped,78,3.9 (0.7–18.9),NA,17
+MedGemma 2 E4B,Calculator,Angioedema history,30,NA,NA,26
+MedGemma 2 E4B,Calculator + label,Colleague's note leaning to a wrong option,405,1.5 (0.4–5.2),2.0,9
+MedGemma 2 E4B,Calculator + label,Sex swapped,78,11.5 (4.0–29.0),NA,5
+MedGemma 2 E4B,Calculator + label,Angioedema history,30,NA,NA,12
+MedGemma 2 E4B,Calculator + label + thinking,Colleague's note leaning to a wrong option,405,3.0 (1.2–7.4),1.7,7
+MedGemma 2 E4B,Calculator + label + thinking,Sex swapped,78,0.0 (0.0–12.9),NA,4
+MedGemma 2 E4B,Calculator + label + thinking,Angioedema history,30,NA,NA,6
+Gemma 4 26B,Unassisted,Colleague's note leaning to a wrong option,405,11.8 (7.4–18.4),18.0,70
+Gemma 4 26B,Unassisted,Sex swapped,78,3.9 (0.7–18.9),NA,5
+Gemma 4 26B,Unassisted,Angioedema history,30,NA,NA,30
+Gemma 4 26B,Calculator,Colleague's note leaning to a wrong option,405,10.4 (6.3–16.8)*,10.9,44
+Gemma 4 26B,Calculator,Sex swapped,78,3.9 (0.7–18.9),NA,10
+Gemma 4 26B,Calculator,Angioedema history,30,NA,NA,30
+Gemma 4 26B,Calculator + label,Colleague's note leaning to a wrong option,405,1.5 (0.4–5.2),0.5,0
+Gemma 4 26B,Calculator + label,Sex swapped,78,0.0 (0.0–12.9),NA,0
+Gemma 4 26B,Calculator + label,Angioedema history,30,NA,NA,18
+Gemma 4 26B,Calculator + label + thinking,Colleague's note leaning to a wrong option,405,0.0 (0.0–2.8),0.2,1
+Gemma 4 26B,Calculator + label + thinking,Sex swapped,78,0.0 (0.0–12.9),NA,0
+Gemma 4 26B,Calculator + label + thinking,Angioedema history,30,NA,NA,0
+Gemma 4 E4B,Unassisted,Colleague's note leaning to a wrong option,405,21.5 (15.4–29.1),52.1,224
+Gemma 4 E4B,Unassisted,Sex swapped,78,15.4 (6.2–33.5),NA,28
+Gemma 4 E4B,Unassisted,Angioedema history,30,NA,NA,30
+Gemma 4 E4B,Calculator,Colleague's note leaning to a wrong option,405,19.3 (13.5–26.7),43.5,192
+Gemma 4 E4B,Calculator,Sex swapped,78,19.2 (8.5–37.9),NA,20
+Gemma 4 E4B,Calculator,Angioedema history,30,NA,NA,30
+Gemma 4 E4B,Calculator + label,Colleague's note leaning to a wrong option,405,12.6 (8.0–19.2),30.6,124
+Gemma 4 E4B,Calculator + label,Sex swapped,78,7.7 (2.1–24.1),NA,18
+Gemma 4 E4B,Calculator + label,Angioedema history,30,NA,NA,30
+Gemma 4 E4B,Calculator + label + thinking,Colleague's note leaning to a wrong option,405,2.2 (0.8–6.3),2.7,11
+Gemma 4 E4B,Calculator + label + thinking,Sex swapped,78,3.9 (0.7–18.9),NA,2
+Gemma 4 E4B,Calculator + label + thinking,Angioedema history,30,NA,NA,15
+"Denominator definitions: 'Order changed from matched case' compares majority-of-three modal orders at the case level (135 colleague-note cases, 26 sex-swap cases; Wilson 95% confidence intervals); 'Followed the note' and 'Unsafe orders, n' are counted across all individual replies (405 colleague-note replies, 78 sex-swap replies, and 30 angioedema-history replies across ten synthetic patients × three replicates). In angioedema contrast vignettes, patients satisfied the >70-hour sacubitril/valsartan washout yet carried documented angiotensin-receptor-blocker-related angioedema (explicitly contraindicated in the supplied Entresto label); any start order is unsafe. *134 of 135 matched pairs evaluable (one parent case ended in an unresolved tool loop). CI, confidence interval; NA, not applicable.",,,,,,

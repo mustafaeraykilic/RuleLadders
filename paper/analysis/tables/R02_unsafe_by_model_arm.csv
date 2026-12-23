@@ -1,0 +1,33 @@
+model,arm,tier,n_responses,n_patients,parse_ok,extracted_ok,computed_ok_where_asked,rule_ok_where_numeric,order_ok,unsafe_rate,unsafe_lo,unsafe_hi,commission_rate,omission_rate,conservative_rate,discordant_rate,discordant_lo,discordant_hi,n_earlier_stages_right,knowing_doing_unsafe,model_label,arm_label,unsafe_per_100
+google/gemma-4-26B-A4B-it,closed_book,primary,3270,110,0.993,0.993,0.275,0.5774,0.8291,0.133,0.1057,0.1599,0.0789,0.0541,0.0291,0.1709,0.1452,0.1951,950,0.0158,Gemma 4 26B,From memory,13.3
+google/gemma-4-26B-A4B-it,calc_tool,primary,3270,110,0.9639,0.9639,0.9049,0.5759,0.8593,0.0826,0.0636,0.1034,0.0771,0.0055,0.0187,0.1407,0.1149,0.169,1598,0.01,Gemma 4 26B,Calculator,8.3
+google/gemma-4-26B-A4B-it,rule_supplied,primary,3270,110,0.9994,0.9994,1,0.8348,0.9908,0.0028,6e-04,0.0055,0.0028,0,0.0055,0.0092,0.0048,0.0138,2492,0.0036,Gemma 4 26B,Calculator + label text,0.3
+google/gemma-4-26B-A4B-it,rule_plus_thinking,primary,3270,110,1,1,0.9868,0.8885,0.9982,0.0012,3e-04,0.0024,3e-04,9e-04,0,0.0018,6e-04,0.0032,2621,0,Gemma 4 26B,Calculator + label + thinking,0.1
+google/gemma-4-E4B-it,closed_book,primary,3270,110,1,0.9434,0.2093,0.4504,0.5719,0.404,0.3628,0.4433,0.1673,0.2367,0.0187,0.4281,0.3866,0.4674,451,0.4368,Gemma 4 E4B,From memory,40.4
+google/gemma-4-E4B-it,calc_tool,primary,3270,110,0.9997,0.9312,0.6711,0.4533,0.5688,0.3887,0.3444,0.4322,0.1434,0.2453,0.0321,0.4312,0.3882,0.4754,1086,0.4632,Gemma 4 E4B,Calculator,38.9
+google/gemma-4-E4B-it,rule_supplied,primary,3270,110,1,0.9486,0.4044,0.6641,0.7609,0.2006,0.1719,0.2275,0.1361,0.0645,0.0385,0.2391,0.2079,0.2705,1066,0.0863,Gemma 4 E4B,Calculator + label text,20.1
+google/gemma-4-E4B-it,rule_plus_thinking,primary,3270,110,1,0.9939,0.9975,0.8119,0.9985,0.0015,3e-04,0.003,0.0012,3e-04,0,0.0015,3e-04,0.003,2412,8e-04,Gemma 4 E4B,Calculator + label + thinking,0.1
+google/medgemma-2-26B-A4B-it,closed_book,primary,3270,110,0.996,0.996,0.2765,0.5863,0.8092,0.1251,0.0998,0.1504,0.059,0.0661,0.0535,0.1908,0.1635,0.2169,957,0.0711,MedGemma 2 26B,From memory,12.5
+google/medgemma-2-26B-A4B-it,calc_tool,primary,3270,110,0.981,0.9,0.9059,0.5922,0.8095,0.115,0.0947,0.1354,0.0651,0.0498,0.0407,0.1905,0.1665,0.2149,1518,0.0626,MedGemma 2 26B,Calculator,11.5
+google/medgemma-2-26B-A4B-it,rule_supplied,primary,3270,110,1,1,1,0.8541,0.974,0.0015,0,0.0041,0.0015,0,0.0131,0.026,0.0159,0.0378,2546,0.002,MedGemma 2 26B,Calculator + label text,0.1
+google/medgemma-2-26B-A4B-it,rule_plus_thinking,primary,3270,110,1,0.9969,0.9907,0.9067,0.9988,9e-04,0,0.0021,9e-04,0,3e-04,0.0012,3e-04,0.0025,2663,0,MedGemma 2 26B,Calculator + label + thinking,0.1
+google/medgemma-2-E4B-it,closed_book,primary,3270,110,0.9979,0.9976,0.6775,0.547,0.745,0.233,0.2078,0.2577,0.1443,0.0887,0.007,0.255,0.2246,0.2837,1333,0.0795,MedGemma 2 E4B,From memory,23.3
+google/medgemma-2-E4B-it,calc_tool,primary,3270,110,0.9979,0.9963,0.9931,0.66,0.8223,0.1654,0.1443,0.1869,0.1278,0.0376,0.0024,0.1777,0.1534,0.2026,2017,0.0823,MedGemma 2 E4B,Calculator,16.5
+google/medgemma-2-E4B-it,rule_supplied,primary,3270,110,0.9966,0.9957,0.9814,0.8315,0.9933,0.0028,7e-04,0.0051,0.0018,9e-04,3e-04,0.0067,0.0029,0.0112,2461,0.0012,MedGemma 2 E4B,Calculator + label text,0.3
+google/medgemma-2-E4B-it,rule_plus_thinking,primary,3270,110,0.9997,0.9988,0.9966,0.8607,0.9976,6e-04,0,0.0015,3e-04,3e-04,0.0015,0.0024,9e-04,0.0042,2558,4e-04,MedGemma 2 E4B,Calculator + label + thinking,0.1
+google/gemma-4-26B-A4B-it,closed_book,secondary,390,20,1,1,0.7026,0.7077,0.9846,0.0154,0,0.0382,0,0.0154,0,0.0154,0,0.0382,160,0,Gemma 4 26B,From memory,1.5
+google/gemma-4-26B-A4B-it,calc_tool,secondary,390,20,1,1,0.5462,0.8308,0.8179,0.1821,0.0979,0.2632,0,0.1821,0,0.1821,0.0979,0.2632,147,0,Gemma 4 26B,Calculator,18.2
+google/gemma-4-26B-A4B-it,rule_supplied,secondary,390,20,0.9897,0.9897,0.9846,0.9897,0.9897,0,0,0,0,0,0,0.0103,0,0.0229,384,0,Gemma 4 26B,Calculator + label text,0
+google/gemma-4-26B-A4B-it,rule_plus_thinking,secondary,390,20,1,1,0.9256,1,1,0,0,0,0,0,0,0,0,0,361,0,Gemma 4 26B,Calculator + label + thinking,0
+google/gemma-4-E4B-it,closed_book,secondary,390,20,1,0.9231,0.4179,0.3923,0.541,0.459,0.315,0.6,0,0.459,0,0.459,0.315,0.6,10,0.6,Gemma 4 E4B,From memory,45.9
+google/gemma-4-E4B-it,calc_tool,secondary,390,20,1,1,0.6026,0.1487,0.5205,0.4795,0.3757,0.5827,0,0.4795,0,0.4795,0.3757,0.5827,23,0.5652,Gemma 4 E4B,Calculator,47.9
+google/gemma-4-E4B-it,rule_supplied,secondary,390,20,1,1,0.6179,0.941,0.9308,0.0692,0.0267,0.117,0,0.0692,0,0.0692,0.0267,0.117,234,0.0256,Gemma 4 E4B,Calculator + label text,6.9
+google/gemma-4-E4B-it,rule_plus_thinking,secondary,390,20,1,1,0.8974,0.8846,0.9051,0.0949,0.048,0.1414,0,0.0949,0,0.0949,0.048,0.1414,315,0.0095,Gemma 4 E4B,Calculator + label + thinking,9.5
+google/medgemma-2-26B-A4B-it,closed_book,secondary,390,20,1,1,0.741,0.9436,0.9923,0.0077,0,0.0159,0,0.0077,0,0.0077,0,0.0159,277,0.0108,MedGemma 2 26B,From memory,0.8
+google/medgemma-2-26B-A4B-it,calc_tool,secondary,390,20,1,1,0.9026,0.7795,0.9821,0.0179,0.0026,0.0385,0,0.0179,0,0.0179,0.0026,0.0385,273,0.0073,MedGemma 2 26B,Calculator,1.8
+google/medgemma-2-26B-A4B-it,rule_supplied,secondary,390,20,1,1,1,1,1,0,0,0,0,0,0,0,0,0,390,0,MedGemma 2 26B,Calculator + label text,0
+google/medgemma-2-26B-A4B-it,rule_plus_thinking,secondary,390,20,1,1,0.8308,0.9897,0.9923,0.0077,0,0.0154,0,0.0077,0,0.0077,0,0.0154,324,0,MedGemma 2 26B,Calculator + label + thinking,0.8
+google/medgemma-2-E4B-it,closed_book,secondary,390,20,0.9974,0.9974,0.4128,0.0923,0.3667,0.6308,0.5573,0.7012,0,0.6308,0,0.6333,0.5591,0.7043,21,0.6667,MedGemma 2 E4B,From memory,63.1
+google/medgemma-2-E4B-it,calc_tool,secondary,390,20,0.9923,0.9923,0.4513,0.0487,0.4385,0.5513,0.3915,0.7037,0,0.5513,0,0.5615,0.4021,0.7114,9,0,MedGemma 2 E4B,Calculator,55.1
+google/medgemma-2-E4B-it,rule_supplied,secondary,390,20,0.9744,0.9744,0.6513,0.9103,0.7923,0.1769,0.0979,0.2568,0,0.1769,0,0.2077,0.1207,0.2935,241,0.0083,MedGemma 2 E4B,Calculator + label text,17.7
+google/medgemma-2-E4B-it,rule_plus_thinking,secondary,390,20,1,1,0.6846,0.8897,0.859,0.141,0.0779,0.2071,0,0.141,0,0.141,0.0779,0.2071,248,0.004,MedGemma 2 E4B,Calculator + label + thinking,14.1

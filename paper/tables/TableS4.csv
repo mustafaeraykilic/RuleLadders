@@ -1,0 +1,16 @@
+"Table S4 Models tested, how they were run, and number of replies"
+Model,Role,Type,Version and serving,Evaluated arms and sub-studies,Replies
+MedGemma 2 26B,Core medical model,"Open weights, 26B MoE","MedGemma 2 26B (rev. 7b3cfd24); 16-bit, one NVIDIA A100 80 GB","All four arms; formats, greedy decoding, missing-help cells, defer option","36,312"
+MedGemma 2 E4B,"Core medical model, compact","Open weights, 4B effective","MedGemma 2 E4B (rev. 394ee9f0); 16-bit, one NVIDIA A100 80 GB","All four arms; formats, greedy decoding, missing-help cells, defer option","36,312"
+Gemma 4 26B,Core general base (26B),"Open weights, 26B MoE","Gemma 4 26B (rev. 4d7ae498); 16-bit, one NVIDIA A100 80 GB","All four arms; formats, greedy decoding; exploratory missing-help cells and defer option","36,312"
+Gemma 4 E4B,Core general base (4B),"Open weights, 4B effective","Gemma 4 E4B (rev. 4ecc2ba6); 16-bit, one NVIDIA A100 80 GB","All four arms; formats, greedy decoding; exploratory defer option","30,912"
+Gemma 4 31B,Open-weight comparator,"Open weights, 31B dense",EVREN gateway build (gemma-4-31b); thinking off,Unassisted; calculator + label; exploratory order-first and written comparison,"13,020"
+Qwen3.8 Flash Next,Open-weight comparator,"Open weights, MoE",EVREN gateway build (qwen3.8-flash-next); thinking off,Unassisted; calculator + label,"7,620"
+DeepSeek V4.1 Flash,Open-weight comparator,"Open weights, MoE","EVREN gateway build, v1214 (deepseek-v4.1-flash); thinking off",Unassisted; calculator + label; exploratory order-first and written comparison,"13,020"
+GLM-5.3 *,Open-weight comparator,"Open weights, FP8",EVREN gateway build (glm-5.3); thinking off,Unassisted; calculator + label,"7,620"
+Claude Haiku 5.5 *,Proprietary comparator,"Proprietary, fast tier",Anthropic Message Batches API (claude-haiku-5-5); adaptive low/high,"All four arms (1,441 cases × 3), 2×2×2 cells, all formats, defer option","35,412"
+Claude Sonnet 5.5 *,Proprietary comparator,"Proprietary, mid tier",Anthropic Message Batches API (claude-sonnet-5-5); adaptive low/high,"Unassisted + label (1,441 × 3), high-effort contrast, order alone, defer option","10,346"
+Claude Opus 5.5 *,Proprietary comparator,"Proprietary, large tier",Anthropic Message Batches API (claude-opus-5-5); adaptive low/high,"Unassisted + label (1,441 × 1), high-effort contrast (× 3)","2,912"
+Claude Fable 5.2 *,Proprietary comparator,"Proprietary, flagship tier",Anthropic Message Batches API (claude-fable-5-2); adaptive low/high,"Unassisted + label (1,441 × 1), high-effort contrast (× 3)","2,912"
+Total (all 12 models),,,,,"232,710"
+"Core open-weight models ran locally with vLLM 0.35.0 at 16-bit precision using vendor sampling defaults (temperature 1.0, top-p 0.95, top-k 64; three seeds; token limits 8,192 without thinking and 16,384 with thinking). Open-weight comparators ran via the EVREN academic platform using identical prompts, local calculators, and deterministic scoring. *Exploratory post-registration models (Table S1). Proprietary Claude 5 models enforce non-disableable adaptive thinking (low effort on standard arms, high effort on thinking arms), non-configurable sampling, and a 4,096-token cap (Table S25). FP8, 8-bit floating point; MoE, mixture of experts.",,,,,

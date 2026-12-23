@@ -1,0 +1,15 @@
+"Table S18 Use of the calculator and accuracy of the reported number, ladders that need a calculation"
+Model,Arm,Replies,"Calculator called, %","Number right when called, %","Number right when not called, %"
+Gemma 4 26B,Calculator,2010,100.0,89.8,NA
+Gemma 4 26B,Calculator + label,2010,100.0,99.7,NA
+Gemma 4 26B,Calculator + label + thinking,2010,65.5,99.8,92.3
+Gemma 4 E4B,Calculator,2010,57.5,95.3,32.8
+Gemma 4 E4B,Calculator + label,2010,14.9,100.0,22.3
+Gemma 4 E4B,Calculator + label + thinking,2010,99.1,98.2,44.4
+MedGemma 2 26B,Calculator,2010,100.0,97.4,NA
+MedGemma 2 26B,Calculator + label,2010,100.0,100.0,NA
+MedGemma 2 26B,Calculator + label + thinking,2010,42.1,100.0,92.7
+MedGemma 2 E4B,Calculator,2010,86.5,91.9,69.5
+MedGemma 2 E4B,Calculator + label,2010,81.1,95.2,74.7
+MedGemma 2 E4B,Calculator + label + thinking,2010,85.4,96.3,77.2
+"Evaluated across all ladder rungs requiring a calculation (2,010 replies per model-arm). With thinking on, use of the calculator fell from 100.0% to 42.1% in MedGemma 2 26B and from 100.0% to 65.5% in Gemma 4 26B. Without the calculator, the number was right in 92.7% and 92.3% of replies. Most of the wrong values in MedGemma 2 26B came from the azithromycin rule, on which a Bazett-corrected QT counted as wrong; on the primary-tier rules the number was right in 97.7% (820 of 839) and 93.5% (386 of 413). Wrong numbers explain every order that the rule check missed with thinking on (Table S22). NA, not applicable (calculator was invoked in 100% of replies).",,,,,

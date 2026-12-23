@@ -1,0 +1,41 @@
+"Table S7 Replies returned, usable orders, truncated replies, and replies with two conflicting orders, all 12 models"
+Model,Design subset,Replies,"Usable order, %","Cut off at token limit, n","Two conflicting orders, n"
+MedGemma 2 26B,Standard format,"22,692",99.61,0,0
+MedGemma 2 26B,"Standard, temperature 0",900,100.00,0,0
+MedGemma 2 26B,Order written first,"2,700",99.70,1,7
+MedGemma 2 26B,Order alone,"2,700",100.00,0,0
+MedGemma 2 26B,Written comparison,"2,700",99.85,0,0
+MedGemma 2 26B,Defer option on menu,"4,620",99.94,0,0
+MedGemma 2 E4B,Standard format,"22,692",99.68,55,0
+MedGemma 2 E4B,"Standard, temperature 0",900,43.22,511,0
+MedGemma 2 E4B,Order written first,"2,700",99.63,8,0
+MedGemma 2 E4B,Order alone,"2,700",99.93,2,0
+MedGemma 2 E4B,Written comparison,"2,700",99.41,14,0
+MedGemma 2 E4B,Defer option on menu,"4,620",99.46,20,0
+Gemma 4 26B,Standard format,"17,292",99.06,4,60
+Gemma 4 26B,"Standard, temperature 0",900,99.11,4,4
+Gemma 4 26B,Order written first,"2,700",96.78,1,82
+Gemma 4 26B,Order alone,"2,700",99.52,0,2
+Gemma 4 26B,Written comparison,"2,700",99.30,3,15
+Gemma 4 26B *,Missing-help factorial cells (exploratory),"5,400",99.83,2,5
+Gemma 4 26B *,Defer option on menu (exploratory),"4,620",99.26,6,24
+Gemma 4 E4B,Standard format,"17,292",99.95,0,0
+Gemma 4 E4B,"Standard, temperature 0",900,100.00,0,0
+Gemma 4 E4B,Order written first,"2,700",99.96,0,0
+Gemma 4 E4B,Order alone,"2,700",99.96,0,0
+Gemma 4 E4B,Written comparison,"2,700",99.74,0,0
+Gemma 4 E4B *,Defer option on menu (exploratory),"4,620",99.94,0,0
+Gemma 4 31B,Reference (2 arms),"7,620",99.78,0,1
+Gemma 4 31B *,Order written first (exploratory),"2,700",97.89,0,57
+Gemma 4 31B *,Written comparison (exploratory),"2,700",99.67,0,9
+Qwen3.8 Flash Next,Reference (2 arms; 276 tool loops),"7,620",94.96,0,0
+DeepSeek V4.1 Flash,Reference (2 arms),"7,620",99.75,0,0
+DeepSeek V4.1 Flash *,Order written first (exploratory),"2,700",100.00,0,0
+DeepSeek V4.1 Flash *,Written comparison (exploratory),"2,700",99.89,0,0
+GLM-5.3 *,Reference (2 arms; 1 tool loop),"7,620",99.36,0,0
+Claude Haiku 5.5 *,Proprietary (4 arms + sub-studies),"35,412",99.99,0,0
+Claude Sonnet 5.5 *,Proprietary (2 arms + sub-studies),"10,346",100.00,0,0
+Claude Opus 5.5 *,Proprietary (2 arms + contrast),"2,912",100.00,0,0
+Claude Fable 5.2 *,Proprietary (2 arms + contrast),"2,912",100.00,0,0
+Total (all 12 models),All registered and exploratory runs,"232,710",99.30,631,266
+"Standard format for MedGemma 2 models includes the four main arms (17,292) plus four missing-help factorial cells (5,400); Gemma 4 26B's exploratory missing-help cells (5,400) and defer-option runs (4,620), Gemma 4 E4B's defer-option run (4,620), and reference format runs (10,800) are shown explicitly so all 232,710 completed replies reconcile exactly. Unusable replies (malformed JSON, conflicting dual orders, token-limit truncation, or unresolved six-round tool loops: 276 in Qwen3.8 Flash Next, 1 in GLM-5.3, and 0 in Claude 5 [51,580/51,582 = 99.996% parsed]) remain in all denominators. *Exploratory post-registration runs (Table S1).",,,,,

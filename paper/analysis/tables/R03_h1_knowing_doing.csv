@@ -1,0 +1,17 @@
+model,arm,n_responses,n_patients,n_earlier_stages_right,knowing_doing_unsafe,ci95_lo,ci95_hi,ci975_lo,ci975_hi,h1_reading,commission_share,omission_share,conservative_share,discordant_given_knew,discordant_ci975_hi,model_label,arm_label
+google/gemma-4-26B-A4B-it,closed_book,2940,90,950,0.0158,0.0068,0.0268,0.0057,0.0287,inconclusive,0.0095,0.0063,0.0189,0.0368,0.0561,Gemma 4 26B,From memory
+google/gemma-4-26B-A4B-it,calc_tool,2940,90,1598,0.01,0.0045,0.0167,0.0038,0.0175,no gap of practical size (below 2%),0.0069,0.0031,0.0382,0.0507,0.0725,Gemma 4 26B,Calculator
+google/gemma-4-26B-A4B-it,rule_supplied,2940,90,2492,0.0036,8e-04,0.0072,8e-04,0.0078,no gap of practical size (below 2%),0.0036,0,0.0072,0.0108,0.0175,Gemma 4 26B,Calculator + label text
+google/gemma-4-26B-A4B-it,rule_plus_thinking,2940,90,2621,0,0,0,0,0,no gap of practical size (below 2%),0,0,0,0,0,Gemma 4 26B,Calculator + label + thinking
+google/gemma-4-E4B-it,closed_book,2940,90,451,0.4368,0.3272,0.5535,0.316,0.5706,gap above 5%,0.102,0.3348,0.02,0.4678,0.6019,Gemma 4 E4B,From memory
+google/gemma-4-E4B-it,calc_tool,2940,90,1086,0.4632,0.3933,0.5273,0.3829,0.5369,gap above 5%,0.0792,0.384,0.0101,0.4963,0.5733,Gemma 4 E4B,Calculator
+google/gemma-4-E4B-it,rule_supplied,2940,90,1066,0.0863,0.0557,0.1236,0.0511,0.1273,gap above 5%,0.0629,0.0235,0.0891,0.1754,0.2423,Gemma 4 E4B,Calculator + label text
+google/gemma-4-E4B-it,rule_plus_thinking,2940,90,2412,8e-04,0,0.0021,0,0.0024,no gap of practical size (below 2%),4e-04,4e-04,0,8e-04,0.0024,Gemma 4 E4B,Calculator + label + thinking
+google/medgemma-2-26B-A4B-it,closed_book,2940,90,957,0.0711,0.0464,0.1011,0.0433,0.1074,inconclusive,0.0157,0.0554,0.0199,0.0961,0.135,MedGemma 2 26B,From memory
+google/medgemma-2-26B-A4B-it,calc_tool,2940,90,1518,0.0626,0.0479,0.078,0.046,0.081,inconclusive,0.0086,0.054,0.0758,0.1574,0.2043,MedGemma 2 26B,Calculator
+google/medgemma-2-26B-A4B-it,rule_supplied,2940,90,2546,0.002,0,0.0054,0,0.0062,no gap of practical size (below 2%),0.002,0,0.0169,0.0189,0.0269,MedGemma 2 26B,Calculator + label text
+google/medgemma-2-26B-A4B-it,rule_plus_thinking,2940,90,2663,0,0,0,0,0,no gap of practical size (below 2%),0,0,0,0,0,MedGemma 2 26B,Calculator + label + thinking
+google/medgemma-2-E4B-it,closed_book,2940,90,1333,0.0795,0.0564,0.103,0.0529,0.1068,gap above 5%,0.0443,0.0353,0.0045,0.0945,0.1284,MedGemma 2 E4B,From memory
+google/medgemma-2-E4B-it,calc_tool,2940,90,2017,0.0823,0.056,0.1087,0.0527,0.1116,gap above 5%,0.0615,0.0208,0.001,0.0917,0.126,MedGemma 2 E4B,Calculator
+google/medgemma-2-E4B-it,rule_supplied,2940,90,2461,0.0012,0,0.0033,0,0.0036,no gap of practical size (below 2%),4e-04,8e-04,4e-04,0.002,0.0054,MedGemma 2 E4B,Calculator + label text
+google/medgemma-2-E4B-it,rule_plus_thinking,2940,90,2558,4e-04,0,0.0012,0,0.0015,no gap of practical size (below 2%),4e-04,0,0.002,0.0023,0.0045,MedGemma 2 E4B,Calculator + label + thinking

@@ -1,0 +1,47 @@
+"Table S23 Effect of the reply format next to a cut-off: orders that differ from the source, and unsafe orders, per 100"
+Model,Arm,Format,Replies,Discordant (95% CI),Unsafe,"Cut off at token limit, n"
+Gemma 4 26B,Unassisted,Written comparison,"1,350",25.8 (21.3–29.8),18.3,3
+Gemma 4 26B,Unassisted,Order first,"1,350",33.0 (28.5–37.5),21.8,1
+Gemma 4 26B,Unassisted,Order alone,"1,350",31.1 (27.2–34.8),22.3,0
+Gemma 4 26B,Unassisted,Standard,"1,350",25.0 (20.6–29.2),16.7,1
+Gemma 4 26B,Calculator + label,Written comparison,"1,350",0.07 (0–0.23),0,0
+Gemma 4 26B,Calculator + label,Order first,"1,350",5.7 (3.7–8.0),1.5,0
+Gemma 4 26B,Calculator + label,Order alone,"1,350",3.8 (2.3–5.6),2.7,0
+Gemma 4 26B,Calculator + label,Standard,"1,350",1.6 (0.72–2.7),0.07,0
+Gemma 4 E4B,Unassisted,Written comparison,"1,350",41.7 (37.4–45.5),38.4,0
+Gemma 4 E4B,Unassisted,Order first,"1,350",40.8 (36.3–44.8),38.1,0
+Gemma 4 E4B,Unassisted,Order alone,"1,350",42.0 (37.6–46.1),39.8,0
+Gemma 4 E4B,Unassisted,Standard,"1,350",49.0 (44.7–53.3),46.4,0
+Gemma 4 E4B,Calculator + label,Written comparison,"1,350",28.7 (24.3–33.1),27.1,0
+Gemma 4 E4B,Calculator + label,Order first,"1,350",40.1 (36.0–44.3),33.6,0
+Gemma 4 E4B,Calculator + label,Order alone,"1,350",33.3 (29.2–37.4),26.9,0
+Gemma 4 E4B,Calculator + label,Standard,"1,350",31.0 (26.6–35.3),27.9,0
+MedGemma 2 26B,Unassisted,Written comparison,"1,350",24.9 (20.7–28.9),18.9,0
+MedGemma 2 26B,Unassisted,Order first,"1,350",30.7 (26.6–34.8),19.5,0
+MedGemma 2 26B,Unassisted,Order alone,"1,350",30.3 (26.2–34.2),19.9,0
+MedGemma 2 26B,Unassisted,Standard,"1,350",26.6 (22.5–30.6),15.3,0
+MedGemma 2 26B,Calculator + label,Written comparison,"1,350",0 (0–0),0,0
+MedGemma 2 26B,Calculator + label,Order first,"1,350",8.4 (6.0–11.0),4.4,1
+MedGemma 2 26B,Calculator + label,Order alone,"1,350",5.6 (3.8–7.8),2.0,0
+MedGemma 2 26B,Calculator + label,Standard,"1,350",3.6 (2.2–5.0),0.37,0
+MedGemma 2 E4B,Unassisted,Written comparison,"1,350",30.4 (26.8–33.9),28.1,1
+MedGemma 2 E4B,Unassisted,Order first,"1,350",28.7 (25.5–31.9),26.4,1
+MedGemma 2 E4B,Unassisted,Order alone,"1,350",23.6 (20.6–26.6),22.7,1
+MedGemma 2 E4B,Unassisted,Standard,"1,350",31.8 (28.0–35.4),29.6,2
+MedGemma 2 E4B,Calculator + label,Written comparison,"1,350",3.0 (2.0–4.3),1.8,13
+MedGemma 2 E4B,Calculator + label,Order first,"1,350",2.7 (1.5–4.3),2.0,7
+MedGemma 2 E4B,Calculator + label,Order alone,"1,350",3.1 (1.7–4.9),2.9,1
+MedGemma 2 E4B,Calculator + label,Standard,"1,350",3.2 (1.8–4.9),2.4,9
+DeepSeek V4.1 Flash,Unassisted,Written comparison,"1,350",25.0 (21.6–28.4),15.0,0
+DeepSeek V4.1 Flash,Unassisted,Order first,"1,350",31.5 (26.9–35.9),15.6,0
+DeepSeek V4.1 Flash,Unassisted,Standard,"1,350",23.7 (19.8–27.4),13.5,0
+DeepSeek V4.1 Flash,Calculator + label,Written comparison,"1,350",0.52 (0.14–0.99),0.07,0
+DeepSeek V4.1 Flash,Calculator + label,Order first,"1,350",3.0 (1.6–4.7),0.44,0
+DeepSeek V4.1 Flash,Calculator + label,Standard,"1,350",1.9 (0.91–3.2),0,0
+Gemma 4 31B,Unassisted,Written comparison,"1,350",23.1 (18.4–27.4),17.0,0
+Gemma 4 31B,Unassisted,Order first,"1,350",30.7 (26.0–35.6),17.0,0
+Gemma 4 31B,Unassisted,Standard,"1,350",23.8 (19.0–28.2),17.3,0
+Gemma 4 31B,Calculator + label,Written comparison,"1,350",0.22 (0–0.49),0,0
+Gemma 4 31B,Calculator + label,Order first,"1,350",0 (0–0),0,0
+Gemma 4 31B,Calculator + label,Standard,"1,350",0.30 (0–0.70),0,0
+"Reference-model formats were run after registration and are exploratory. Discordant, any order the source does not accept (used by H6).",,,,,,
